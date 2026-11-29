@@ -1,3 +1,64 @@
+# MinionGuide — HANDOFF (read this first)
+
+## ▶ START HERE — current state (2026-11-28)
+
+**Repository:** https://github.com/countinbiskitsyo/MinionGuide (public) · **Live site:** https://countinbiskitsyo.github.io/MinionGuide/
+**Session start:** `git clone https://github.com/countinbiskitsyo/MinionGuide` (github.com is reachable from bash), read this file,
+rebuild with `python3 dev/source/build_index.py` (writes index.html AND bosses.html). PoB tooling: see "Measurement harness" in the history.
+If the container resets, re-clone — the repo is the source of truth once the user has uploaded the latest zips.
+
+**Current versions:** Build guide **v2.42** · Boss guide **v1.1** · PoB code **v2.8** (dev/PoB_code.txt).
+
+**Delivery rules (user's):**
+- Every delivery bumps the version; one zip per guide, containing ONLY changed files laid out like the repo root.
+- Zip names: build guide → `MinionBuildGuide_v2_##.zip`; Boss guide → `MinionBossGuide_v1_##.zip`; both changed → two zips.
+  The folder inside each zip has the same name. HANDOFF.md / README.md travel with the build-guide zip.
+- File names inside the repo never carry version numbers. Ask which version the site shows before assuming earlier zips were uploaded.
+- Gem chips name the IDEAL gem; tooltips end with an "Until then:" line for the lower tier (user's final choice).
+- Desktop only (~2560 px wide). Font: Cinzel + Crimson Pro. Calm colours. Uniform layout. Boss tactics live ONLY in the Boss guide.
+
+**The user and their character (patch 0.5.5f, PoB 0.23.1 — both still current):**
+- Level 82 Infernalist (Witch) "Tevelsa", Forbidden Rites league. Str 152 · Dex 57 · Int 136. Life 2,585 (1,938 unreserved) ·
+  Energy Shield 5,099 (recharge 637/s after 4 s) · Mana 776, regen 129/s · Spirit 465 · all resistances 75% incl. chaos.
+  Support gem capacity in game: Str 30, Dex 11, Int 27.
+- Prefers few buttons and survivable over twitchy (finds fast precise movement hard). Dodge-roll on Space (won't change).
+- Keys: E Unearth (held — their spam), W Pain Offering, R Detonate Dead, Q Shattering Roar (Brute command), Right-click Vulnerability.
+- Likes: a big army, bleed synergy on rares/bosses, maximum minion damage. Values survivability.
+- Has no Rakiata's Flow (Lineage, drops only from Manoki on the Jade Isles map) → runs Skeletal Reavers instead of Frost Mages.
+
+**Current army (option "E", chosen 2026-11-28 — uses exactly 465/465 Spirit, 0 left):**
+7 Zealous Excavators · 3 Skeletal Warriors (first 2 free) · 1 Brute · 1 Sniper · 1 Reaver · 1 Cleric · Infernal Hound (ascendancy).
+- Spirit per copy (PoB, same at gem 17 and 22): Excavator 49, Brute 39, Sniper 25, Reaver 25, Cleric 21, Warrior 16 (2 free).
+  In game the user's army cost ~1% LESS than PoB (436 vs 441 for the previous mix) — use PoB costs with no margin.
+- DPS per Spirit (gem 17): Excavator 437 › Warrior 255 › Brute 171 › Sniper 151 › Reaver 129 › Ravenous Swarm ≤85.
+- Keep ≥1 of every minion KIND: Muster scales with the number of kinds — dropping a kind cost each Excavator ~5%.
+- Option E vs previous (6E 3W 1B 1S 1R 2C): +13.9% army DPS. Fallback if minions die too much: option C (7E 3W 1B 1S 2C, no Reaver, +6.4%).
+- Spirit gems evaluated (all lose to minions): Ravenous Swarm 2,115 DPS @25; Grim Feast (needs collecting + another button);
+  Cast on Minion Death 25 (auto Detonate Dead on minion deaths — only one worth an experiment); Sacrifice 49 (would make held
+  Unearth eat the army). Discipline: level-19 Uncut Spirit Gem, char 84+; Spirit cost and Int requirement unclear.
+- Spectres: Blackblooded family measured — all far below the Excavator (best: Tarhulk 10,149 @74; Elite 3,184 @58).
+- Gem levels: Spirit cost does NOT drop with gem level — never down-level gems to fit more minions.
+
+**Boss status:** Arbiter of Ash — dying to Hallways / Flaming Gales (fire winds, a one-shot), hasn't reached phase 2.
+Boss guide v1.1 covers the fight. Max fire resistance: shield suffix +3%, Ruby jewels +1% each, Soul Core of Puhuarte +1%.
+
+**Open items:**
+1. 1.0 launches **Dec 11, 2026**; patch notes expected ~Dec 4. User will start a new chat with the repo link ("1.0 patch notes are out").
+   Plan: draft v3.0 from notes (mark "from notes" vs measured) → verified pass when PoB has 1.0 data. Class/ascendancy OPEN.
+   Requirements: a CORPSE-FREE spam skill (Summon-Raging-Spirits-like minions, or a Ball-Lightning-like spell that summons/empowers
+   minions on cast); many copies of the best minion; 3–5 buttons; survivability; no uniques required.
+2. Print PDFs (dev/source/print) are out of date (old numbering, no charms, no Reaver) — regenerate only on request.
+3. Not measurable in PoB: Excavator skill-use frequency, Cleric healing, Bone Construct value, charm/ailment frequency.
+4. Offered, not yet answered: record the current army (above) on the guide page itself.
+
+**Lessons (don't repeat):** never add a support by reasoning alone — run the socket-compatibility test; PoB's Tier 0 doesn't mean
+"not cuttable" for Spirit gems; Muster depends on minion KINDS — measure swaps with the replaced minion disabled; discard the first
+PoB calculation after loading a build; the user's play preferences outrank a pure damage ranking — offer cuts as options.
+
+---
+
+# Full history (oldest first)
+
 # PoE2 Minion Army Infernalist — Chat Handoff (v2.13, 2026-11-12)
 
 ## What this project is
@@ -561,3 +622,5 @@ notes; each chip and tooltip names only the ideal gem, its effect and its Uncut 
 Chips still name only the IDEAL gem. Each tiered support's tooltip ends with an "Until then:" line naming the lower tier to use
 meanwhile (FF II→I, Brutality III→II/I, Bleed III→II/I (never IV), Bleed IV→Bleed III, Meat Shield II→I, Prolonged Duration II→I,
 Rapid Casting II→I, Rapid Casting III→Unleash). The "Exact gems" note mentions it once.
+
+## v2.42 (2026-11-28) — 'START HERE' current-state summary added at the top of this file; standalone copy delivered.
