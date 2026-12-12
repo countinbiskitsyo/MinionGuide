@@ -1,59 +1,63 @@
 # MinionGuide — HANDOFF (read this first)
 
-## ▶ START HERE — current state (2026-11-28)
+## ▶ START HERE — current state (2026-12-11)
 
 **Repository:** https://github.com/countinbiskitsyo/MinionGuide (public) · **Live site:** https://countinbiskitsyo.github.io/MinionGuide/
-**Session start:** `git clone https://github.com/countinbiskitsyo/MinionGuide` (github.com is reachable from bash), read this file,
-rebuild with `python3 dev/source/build_index.py` (writes index.html AND bosses.html). PoB tooling: see "Measurement harness" in the history.
-If the container resets, re-clone — the repo is the source of truth once the user has uploaded the latest zips.
+**Session start:** `git clone https://github.com/countinbiskitsyo/MinionGuide`, read this file, rebuild with `python3 dev/source/build_index.py`.
+Ask which version the site shows before assuming earlier zips were uploaded.
 
-**Current versions:** Build guide **v2.42** · Boss guide **v1.1** · PoB code **v2.8** (dev/PoB_code.txt).
+**Current versions:** Guide **v3.2** (PoE2 1.0, Druid / Shaman; the Boss guide is now a TAB inside index.html) · PoB code **v3.1**.
 
-**Delivery rules (user's):**
-- Every delivery bumps the version; one zip per guide, containing ONLY changed files laid out like the repo root.
-- Zip names: build guide → `MinionBuildGuide_v2_##.zip`; Boss guide → `MinionBossGuide_v1_##.zip`; both changed → two zips.
-  The folder inside each zip has the same name. HANDOFF.md / README.md travel with the build-guide zip.
-- File names inside the repo never carry version numbers. Ask which version the site shows before assuming earlier zips were uploaded.
-- Gem chips name the IDEAL gem; tooltips end with an "Until then:" line for the lower tier (user's final choice).
-- Desktop only (~2560 px wide). Font: Cinzel + Crimson Pro. Calm colours. Uniform layout. Boss tactics live ONLY in the Boss guide.
+**Delivery rules (user's):** every delivery bumps the version; one zip per guide with ONLY changed files laid out like the repo root;
+one zip `MinionBuildGuide_v3_##.zip` (folder inside = zip name) — since v3.2 the Boss guide is part of the same page, so there is
+no separate Boss guide zip or version any more. File names never carry versions. Gem chips name the IDEAL gem; tooltips end with "Until then:".
+Desktop only (~2560 px). Cinzel + Crimson Pro, calm colours. Boss tactics only in the Boss guide. Short bulleted changelog before each zip.
+End every chat reply with a horizontal rule + "▶ **NEXT (you):** …" line (user preference).
 
-**The user and their character (patch 0.5.5f, PoB 0.23.1 — both still current):**
-- Level 82 Infernalist (Witch) "Tevelsa", Forbidden Rites league. Str 152 · Dex 57 · Int 136. Life 2,585 (1,938 unreserved) ·
-  Energy Shield 5,099 (recharge 637/s after 4 s) · Mana 776, regen 129/s · Spirit 465 · all resistances 75% incl. chaos.
-  Support gem capacity in game: Str 30, Dex 11, Int 27.
-- Prefers few buttons and survivable over twitchy (finds fast precise movement hard). Dodge-roll on Space (won't change).
-- Keys: E Unearth (held — their spam), W Pain Offering, R Detonate Dead, Q Shattering Roar (Brute command), Right-click Vulnerability.
-- Likes: a big army, bleed synergy on rares/bosses, maximum minion damage. Values survivability.
-- Has no Rakiata's Flow (Lineage, drops only from Manoki on the Jade Isles map) → runs Skeletal Reavers instead of Frost Mages.
+**The user:** goes by Adam. 1.0 goal: the most efficient MASS summoner — many minions, lots of Spirit, survivability. Not tied to a class.
+Chose **Druid / Shaman** for 1.0 (2026-12-11) after the measured class comparison below. Keys: E spam, W, R, Q, Right-click; Space = dodge.
+Wants a CORPSE-FREE spam skill → solved: Raging Spirits spawned by Ember Fusillade.
 
-**Current army (option "E", chosen 2026-11-28 — uses exactly 465/465 Spirit, 0 left):**
-7 Zealous Excavators · 3 Skeletal Warriors (first 2 free) · 1 Brute · 1 Sniper · 1 Reaver · 1 Cleric · Infernal Hound (ascendancy).
-- Spirit per copy (PoB, same at gem 17 and 22): Excavator 49, Brute 39, Sniper 25, Reaver 25, Cleric 21, Warrior 16 (2 free).
-  In game the user's army cost ~1% LESS than PoB (436 vs 441 for the previous mix) — use PoB costs with no margin.
-- DPS per Spirit (gem 17): Excavator 437 › Warrior 255 › Brute 171 › Sniper 151 › Reaver 129 › Ravenous Swarm ≤85.
-- Keep ≥1 of every minion KIND: Muster scales with the number of kinds — dropping a kind cost each Excavator ~5%.
-- Option E vs previous (6E 3W 1B 1S 1R 2C): +13.9% army DPS. Fallback if minions die too much: option C (7E 3W 1B 1S 2C, no Reaver, +6.4%).
-- Spirit gems evaluated (all lose to minions): Ravenous Swarm 2,115 DPS @25; Grim Feast (needs collecting + another button);
-  Cast on Minion Death 25 (auto Detonate Dead on minion deaths — only one worth an experiment); Sacrifice 49 (would make held
-  Unearth eat the army). Discipline: level-19 Uncut Spirit Gem, char 84+; Spirit cost and Int requirement unclear.
-- Spectres: Blackblooded family measured — all far below the Excavator (best: Tarhulk 10,149 @74; Elite 3,184 @58).
-- Gem levels: Spirit cost does NOT drop with gem level — never down-level gems to fit more minions.
+**Class comparison (PoB 1.0, identical gear, only the ascendancy node changes; baseline Spirit 280, EHP 2,612):**
+Shaman Sacred Flow +120 Spirit (3 empty charm slots), no EHP cost · Infernalist Beidat's Will +101 Spirit but 33% Life reserved (EHP −25%);
+Infernal Hounds ×3 + Demon Magus cost 0 Spirit (3 Hounds ≈ 120 Spirit of Brutes) · Master at Arms +28 · Tactician +22 · Spirit Walker +10 ·
+Lich / Blood Mage / Smith +0 · Invoker −94 (no Spirit from equipment). Druid start has the most minion notables within 20 points (41).
 
-**Boss status:** Arbiter of Ash — dying to Hallways / Flaming Gales (fire winds, a one-shot), hasn't reached phase 2.
-Boss guide v1.1 covers the fight. Max fire resistance: shield suffix +3%, Ruby jewels +1% each, Soul Core of Puhuarte +1%.
+**v3.1 build (measured with BOTH local PoB fixes; example gear: Hallowed Sceptre +40 Spirit +2 minion levels, Vile Robe, Spirit amulet,
+3-charm-slot belt; level 95):** Spirit 397/400 · ES 4,955 · Life 1,554 · EHP 6,224 · Int 169/157 · Dex 22/20 · mana regen 47/s.
+Army ≈ 133,116 DPS: 6× Skeletal Brute 8,718 each (41 Spirit; Muster, FF II, Pure Brutality, Heavy Swing, Heft) ·
+Raging Spirits 4,555 each × 12 alive (limit 12, 7.9 s; 27 Spirit; FF II, Muster, Elemental Penetration, Fire Attunement,
+Elemental Armament II) fed by Ember Fusillade (37 mana/cast, 2 spirits/cast) · Ravenous Swarm 8,077 per swarm (PoB counts 1 of 5) ·
+1× Zealous Excavator 9,670 (54; Muster kind) · Sniper 4,583 (26) · Warrior 3,817 (0) · Cleric (17).
+Buttons: Pain Offering +47%, Vulnerability +12%, Intimidate +10%, DD 11,777. Ascendancy Sacred Flow → Reactive Growth (+9% EHP) → Avatar (+0.2%,
+not modelled) → Turning of the Seasons (+4% army). Tree: 26 phases / 123 points (greedy, score ln(army incl. RS uptime from mana)+ln(EHP));
+excluded Mind Over Matter and Gigantic Following (fewer minions). Attribute nodes: first 26 Int, next 3 Dex, rest Str.
+v3.0 → v3.1 on the corrected basis: army +29%, EHP −13%.
+
+**KEY 1.0 PoB BUGS (fixed locally in `dev/pob_harness/pob_1_0_fixes.patch`):** (1) Muster's 1.0 stat isn't mapped (0 effect upstream);
+(2) spectre "Hidden Level Scaling" (Data.lua SpectreBeastDamageFixup, ×3.1 at gem 20) is applied to ALL damage — 1.0 applies it to base
+physical attack damage only, so upstream PoB overstates SPELL spectres ~3× (Excavator 28.5k → 9.2k). Patch: ModFlag.Attack on that mod.
 
 **Open items:**
-1. 1.0 launches **Dec 11, 2026**; patch notes expected ~Dec 4. User will start a new chat with the repo link ("1.0 patch notes are out").
-   Plan: draft v3.0 from notes (mark "from notes" vs measured) → verified pass when PoB has 1.0 data. Class/ascendancy OPEN.
-   Requirements: a CORPSE-FREE spam skill (Summon-Raging-Spirits-like minions, or a Ball-Lightning-like spell that summons/empowers
-   minions on cast); many copies of the best minion; 3–5 buttons; survivability; no uniques required.
-2. Print PDFs (dev/source/print) are out of date (old numbering, no charms, no Reaver) — regenerate only on request.
-3. Not measurable in PoB: Excavator skill-use frequency, Cleric healing, Bone Construct value, charm/ailment frequency.
-4. Offered, not yet answered: record the current army (above) on the guide page itself.
+1. Re-check both PoB bugs when PoB releases; drop the patch once fixed upstream.
+2. In game: Ravenous Swarm 5× damage? Raging Spirits limit 12 / uptime at your mana; Archon of Undeath (tree) doubling the limit?
+3. Avatar of Evolution vs Wisdom of the Maji; Hunter's Talisman / Elevore helmet / extra-charm-slot belts (+40 Spirit each).
+4. Uniques surveyed from PoB data (some 1.0 uniques missing in PoB): Enfolding Dawn +100 Spirit, Sacrosanctum +1–2 RS limit,
+   Carrion Call (minion res = yours), Thunderstep Undead reservation, Matsya 50% less reservation (staff). None required.
+5. Boss guide fight notes are 0.5.5 (Arbiter); print PDFs still 0.5.5.
+6. Blackbark Demolisher reads very high but attackTime 0 in data and low community rating — excluded.
 
-**Lessons (don't repeat):** never add a support by reasoning alone — run the socket-compatibility test; PoB's Tier 0 doesn't mean
-"not cuttable" for Spirit gems; Muster depends on minion KINDS — measure swaps with the replaced minion disabled; discard the first
-PoB calculation after loading a build; the user's play preferences outrank a pure damage ranking — offer cuts as options.
+**Measurement harness (PoB 1.0):** `git clone https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2` (dev; commit dcfa74d used).
+PoB now uses LuaJIT syntax extensions (`?.`, `|x| ->`, `continue`, `+=`): build LuaJIT commit 2460b3ff (the one in PoB's Dockerfile) —
+stock apt LuaJIT fails. lua-utf8 0.1.6 built against /usr/include/luajit-2.1. Apply pob_1_0_fixes.patch. Scripts in `dev/pob_harness/`
+(run.lua wrapper; base.lua gear/setup; combo.lua exhaustive 5-support search; spec.lua all-spectre survey; treeopt.lua greedy tree;
+final.lua + report2.lua numbers; export.lua PoB code with checkpoints; make_guide.py writes the guide data; tree_order.log = tree order). Paths inside are absolute
+(/home/claude/work, /home/claude/pob2) — adjust. Spectre groups: set skillMinion/skillMinionSkill explicitly. Per-skill Spirit =
+activeSkill.skillData.SpiritReservedBase. Run long jobs with setsid nohup … < /dev/null &.
+
+**Lessons (don't repeat):** never add a support by reasoning alone — run the compatibility test; Tier 0 ≠ uncuttable (Elemental
+Penetration, Sniper show 0); Muster depends on minion KINDS; discard the first PoB calc after loading; the user's play preferences
+outrank pure damage — offer options; check PoB's own data for broken 1.0 stats before trusting a support's measured 1.00×.
 
 ---
 
@@ -624,3 +628,24 @@ meanwhile (FF II→I, Brutality III→II/I, Bleed III→II/I (never IV), Bleed I
 Rapid Casting II→I, Rapid Casting III→Unleash). The "Exact gems" note mentions it once.
 
 ## v2.42 (2026-11-28) — 'START HERE' current-state summary added at the top of this file; standalone copy delivered.
+
+## v3.0 + PoB code v3.0 (2026-12-11) — 1.0 rebuild: Druid / Shaman
+Measured in PoB-PoE2 dev (1.0 tree + gems, 2026-12-11) with the Muster patch. Class comparison, support optimiser (greedy 5 slots,
+metric DPS per Spirit, Tier>0 non-Lineage supports), spectre survey (all spectres with a spawn location × every skill, bare),
+greedy tree. Page: new data for every section, Dex legend + .aD style, checklist storage key → v3 (poe2-minion-checklist-v3, Gist file
+poe2-minion-checklist-v3.json) so 0.5.5 ticks don't carry into the new character. 77 checkboxes. Harness committed under dev/pob_harness/.
+
+## v3.1 + Boss guide v1.2 + PoB code v3.1 (2026-12-11) — corrected spectre damage, Brute + Raging Spirits army
+Found PoB's 1.0 spectre spell bug (above). Army re-ranked by DPS per Spirit with an exhaustive 5-of-top-14 support search:
+Raging Spirits ≫ Ravenous Swarm > Brute (197) > Excavator (170) > Sniper (163) > Vaal Guard (112). Army = 6 Brutes + RS + Swarm + 1 Excavator
+(Muster kind) + Sniper + Warrior + Cleric. Tree re-optimised with RS uptime limited by mana regeneration. Keystones all measured (none better).
+Unique survey added to gear notes. Boss guide v1.2: no charms, E = Ember, RS weak vs a fire boss, Frost Mage line removed.
+Page: tree title shows the phase count from data. Checkbox keys kept (gemN indices unchanged per gem); storage key still v3.
+
+## v3.2 (2026-12-11) — Boss guide merged into the main page as a tab
+index.html has two tabs: "Build guide" (sections ①–⑦) and "Boss guide" (boss chapters). Boss content lives in
+dev/source/boss_sections.html (plain section markup, injected at __BOSS__ by build_index.py); bosses_template.html is retired.
+bosses.html is now a tiny redirect to index.html#bosses (old links keep working). Tab choice remembered in localStorage 'mg-tab';
+#bosses opens the boss tab. Expand/Collapse all act on the visible tab; Hide collected and the progress bar hide on the boss tab.
+Boss collapse state now shares 'mg-sections-v1'. Tested in headless Chrome: tab switch, nav, collapse, memory, redirect, no JS errors.
+Future bosses: add <section class="sec …"> chapters to boss_sections.html (ids must not clash with build section ids).

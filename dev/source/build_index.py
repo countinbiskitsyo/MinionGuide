@@ -14,12 +14,10 @@ gn=[n for n in re.findall(r'<div class="note[^"]*">.*?</div>',d['gear'],re.S) if
 d['gearNotes']='<div class="notes" style="margin-top:0;margin-bottom:12px">'+''.join(gn)+'</div>'
 d['pob']=rd('..','PoB_code.txt').strip()
 d['desc']=json.loads(rd('gem_descriptions.json'))             # in-game gem descriptions (tooltips)
-out=t.replace('__DATA__',json.dumps(d,ensure_ascii=False).replace('</','<\\/'))
+out=t.replace('__BOSS__',rd('boss_sections.html')).replace('__DATA__',json.dumps(d,ensure_ascii=False).replace('</','<\\/'))
 open(os.path.join(H,'..','..','index.html'),'w',encoding='utf-8').write(out)
 print('index.html written',len(out))
 
-# Boss guide page: same look — copy the main template's <style> block into bosses_template.html
-st=t[t.find('<style>')+7:t.find('</style>')]
-bt=rd('bosses_template.html').replace('__STYLE__',st)
-open(os.path.join(H,'..','..','bosses.html'),'w',encoding='utf-8').write(bt)
-print('bosses.html written',len(bt))
+# bosses.html: old link target — now just forwards to the Boss guide tab
+open(os.path.join(H,'..','..','bosses.html'),'w',encoding='utf-8').write('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=index.html#bosses"><title>MinionGuide — Boss guide</title></head><body><a href="index.html#bosses">Boss guide</a></body></html>\n')
+print('bosses.html (redirect) written')

@@ -1,276 +1,34 @@
 [
  {
-  "key": "gem0:skill:Bind Spectre",
-  "name": "Bind Spectre",
-  "kind": "spirit",
-  "spirit": "49",
-  "sub": "→ Zealous Excavator · Act 4 · minion skill 1 (Orb Explosion)",
-  "sup": [
-   [
-    "Concentrated Area",
-    "int",
-    null,
-    null,
-    null,
-    "The Orb Explosion is an area hit: a smaller area that deals more damage. Part of the best measured set — no swap beat it. Gem tier 1: cut it from an Uncut Support Gem of level 1+."
-   ],
-   [
-    "Feeding Frenzy I",
-    "int",
-    null,
-    null,
-    "Feeding Frenzy II",
-    "More minion damage (they also take more). In every minion's best measured set. Feeding Frenzy II: same +30% more minion damage as I, but your minions take 15% more damage instead of 20%. Gem tier 4: cut it from an Uncut Support Gem of level 4+. Until then: Feeding Frenzy I."
-   ],
-   [
-    "Bleed III",
-    "str",
-    "not IV",
-    null,
-    "Bleed III",
-    "Causes bleeding: extra damage, and keeps enemies bleeding so your melee minions' Bleed IV and Bloodlust work. Not Bleed IV here (−11%): it can't cause bleeding and only boosts melee hits. Bleed III: 100% chance to cause bleeding. Gem tier 5: cut it from an Uncut Support Gem of level 5+. Until then: Bleed II (or I) — never Bleed IV in this slot."
-   ],
-   [
-    "Muster",
-    "int",
-    null,
-    null,
-    null,
-    "More damage for each different kind of reviving minion you have summoned — you run 5 kinds. Gem tier 3: cut it from an Uncut Support Gem of level 3+."
-   ],
-   [
-    "Heft",
-    "str",
-    null,
-    null,
-    null,
-    "Raises the maximum damage of each physical hit. Gem tier 5: cut it from an Uncut Support Gem of level 5+."
-   ]
-  ],
-  "note": "2.6× the Vaal Guard on the same setup. For mapping: Nymph Wasp (Ashen Forest, Interlude · skill 3) does 65% of the damage at 2.3× the speed, 48 Spirit. ⚠ Not Bleed IV here: it can't cause bleeding and only boosts melee hits — 11% less on this spectre, and your melee minions rely on this Bleed to keep enemies bleeding."
- },
- {
-  "key": "gem1:skill:Skeletal Brute",
+  "key": "gem3:skill:Skeletal Brute",
   "name": "Skeletal Brute",
   "kind": "spirit",
-  "spirit": "39",
+  "spirit": "41",
+  "sub": "×6 — your main army · Q = Shattering Roar",
   "sup": [
-   [
-    "Feeding Frenzy I",
-    "int",
-    null,
-    null,
-    "Feeding Frenzy II",
-    "More minion damage (they also take more). In every minion's best measured set. Feeding Frenzy II: same +30% more minion damage as I, but your minions take 15% more damage instead of 20%. Gem tier 4: cut it from an Uncut Support Gem of level 4+. Until then: Feeding Frenzy I."
-   ],
-   [
-    "Bleed IV",
-    "str",
-    null,
-    null,
-    null,
-    "Melee only: hits bleeding enemies harder. Can't cause bleeding itself — your Spectre, Sniper and Detonate Dead do that. Stacks with Bloodlust. With Bloodlust: 1.12× Brute damage. Gem tier 5: cut it from an Uncut Support Gem of level 5+. Until then: Bleed III."
-   ],
-   [
-    "Brutality III",
-    "str",
-    null,
-    null,
-    "Brutality III",
-    "More physical damage at the expense of other damage types. Brutality III adds a 20% chance for hits to ignore physical damage reduction over II. Gem tier 5: cut it from an Uncut Support Gem of level 5+. Until then: Brutality II (or I)."
-   ],
-   [
-    "Bloodlust",
-    "str",
-    null,
-    null,
-    null,
-    "Melee: more damage against bleeding enemies. Stacks with Bleed IV. Needs enemies already bleeding."
-   ],
    [
     "Muster",
     "int",
     null,
     null,
     null,
-    "More damage for each different kind of reviving minion you have summoned — you run 5 kinds. Gem tier 3: cut it from an Uncut Support Gem of level 3+."
-   ]
-  ],
-  "note": "1.12× Brute damage from Bleed IV + Bloodlust (they replace Bleed III and Heavy Swing). Both need enemies already bleeding — the Spectre, Sniper and Detonate Dead keep Bleed III for that. Its Shattering Roar command (Q) is a boss and rare button: Intimidate = +10% army damage.",
-  "tier": "Gem tier 13 — cut it from an Uncut Skill Gem of level 13+."
- },
- {
-  "key": "gem2:Skeletal Reaver",
-  "name": "Skeletal Reaver",
-  "kind": "spirit",
-  "spirit": "25",
-  "sub": "replaces the Frost Mage until you have Rakiata's Flow",
-  "tier": "Gem tier 9 — cut it from an Uncut Skill Gem of level 9+.",
-  "sup": [
+    "More damage for each different kind of reviving Undead minion — you run 5 kinds (Brute, Sniper, Warrior, Cleric, spectre): 1.35×. Gem tier 3: cut it from an Uncut Support Gem of level 3+."
+   ],
    [
-    "Feeding Frenzy I",
-    "int",
-    null,
-    null,
     "Feeding Frenzy II",
-    "More minion damage (they also take more). In every minion's best measured set. Feeding Frenzy II: same +30% more minion damage as I, but your minions take 15% more damage instead of 20%. Gem tier 4: cut it from an Uncut Support Gem of level 4+. Until then: Feeding Frenzy I."
-   ],
-   [
-    "Muster",
     "int",
     null,
     null,
     null,
-    "More damage for each different kind of reviving minion you have summoned — you run 5 kinds. Gem tier 3: cut it from an Uncut Support Gem of level 3+."
+    "35% more minion damage; they take 30% more damage. In every minion's best measured set. Gem tier 4: cut it from an Uncut Support Gem of level 4+. Until then: Feeding Frenzy I."
    ],
    [
-    "Brutality III",
-    "str",
-    null,
-    null,
-    "Brutality III",
-    "More physical damage at the expense of other damage types. The Reaver is physical melee. Brutality III adds a 20% chance for hits to ignore physical damage reduction over II. Gem tier 5: cut it from an Uncut Support Gem of level 5+. Until then: Brutality II (or I)."
-   ],
-   [
-    "Bleed IV",
+    "Pure Brutality",
     "str",
     null,
     null,
     null,
-    "Melee only: hits bleeding enemies harder. Can't cause bleeding itself — your Spectre, Sniper and Detonate Dead do that. Stacks with Bloodlust. Beats Heavy Swing here by 7%. Gem tier 5: cut it from an Uncut Support Gem of level 5+. Until then: Bleed III."
-   ],
-   [
-    "Bloodlust",
-    "str",
-    null,
-    null,
-    null,
-    "Melee: more damage against bleeding enemies. Stacks with Bleed IV."
-   ]
-  ],
-  "alt": {
-   "key": "gem2:skill:Skeletal Frost Mage",
-   "name": "Skeletal Frost Mage",
-   "kind": "spirit",
-   "tier": "Gem tier 5 — cut it from an Uncut Skill Gem of level 5+.",
-   "text": "only once you have Rakiata's Flow (a rare Lineage gem from Manoki, the Chosen on the Jade Isles map): then 6,249 DPS for 32 Spirit — better per Spirit than the Reaver (195 vs 180) — plus its Ice Armour command. Supports: Rakiata's Flow, Feeding Frenzy, Cold Attunement, Elemental Focus, Muster. Without Rakiata's Flow it does only 2,491."
-  },
-  "note": "4,490 DPS for 25 Spirit — 2.3× the Frost Mage without Rakiata's Flow (2,491 for 32), and 7 Spirit cheaper per copy. Melee, so Bleed IV and Bloodlust stack on it."
- },
- {
-  "key": "gem3:skill:Skeletal Sniper",
-  "name": "Skeletal Sniper",
-  "kind": "spirit",
-  "spirit": "25",
-  "sup": [
-   [
-    "Feeding Frenzy I",
-    "int",
-    null,
-    null,
-    "Feeding Frenzy II",
-    "More minion damage (they also take more). In every minion's best measured set. Feeding Frenzy II: same +30% more minion damage as I, but your minions take 15% more damage instead of 20%. Gem tier 4: cut it from an Uncut Support Gem of level 4+. Until then: Feeding Frenzy I."
-   ],
-   [
-    "Brutality III",
-    "str",
-    null,
-    null,
-    "Brutality III",
-    "More physical damage at the expense of other damage types. Brutality III adds a 20% chance for hits to ignore physical damage reduction over II. Gem tier 5: cut it from an Uncut Support Gem of level 5+. Until then: Brutality II (or I)."
-   ],
-   [
-    "Bleed III",
-    "str",
-    "not IV",
-    null,
-    "Bleed III",
-    "Causes bleeding: extra damage, and keeps enemies bleeding so your melee minions' Bleed IV and Bloodlust work. Not Bleed IV here (−18%): it can't cause bleeding and only boosts melee hits. Bleed III: 100% chance to cause bleeding. Gem tier 5: cut it from an Uncut Support Gem of level 5+. Until then: Bleed II (or I) — never Bleed IV in this slot."
-   ],
-   [
-    "Heft",
-    "str",
-    null,
-    null,
-    null,
-    "Raises the maximum damage of each physical hit. Gem tier 5: cut it from an Uncut Support Gem of level 5+."
-   ],
-   [
-    "Muster",
-    "int",
-    null,
-    null,
-    null,
-    "More damage for each different kind of reviving minion you have summoned — you run 5 kinds. Gem tier 3: cut it from an Uncut Support Gem of level 3+."
-   ]
-  ],
-  "note": "⚠ Not Bleed IV here: it can't cause bleeding and only boosts melee hits — 18% less on this ranged minion, and your melee minions rely on this Bleed to keep enemies bleeding. Skip its Gas Arrow command — about 1% of your damage.",
-  "tier": "Gem tier 1 — cut it from any Uncut Skill Gem."
- },
- {
-  "key": "gem4:skill:Skeletal Warrior",
-  "name": "Skeletal Warrior",
-  "kind": "spirit",
-  "spirit": "0",
-  "sub": "first 2 free",
-  "sup": [
-   [
-    "Feeding Frenzy I",
-    "int",
-    null,
-    null,
-    "Feeding Frenzy II",
-    "More minion damage (they also take more). In every minion's best measured set. Feeding Frenzy II: same +30% more minion damage as I, but your minions take 15% more damage instead of 20%. Gem tier 4: cut it from an Uncut Support Gem of level 4+. Until then: Feeding Frenzy I."
-   ],
-   [
-    "Muster",
-    "int",
-    null,
-    null,
-    null,
-    "Replaced Hulking Minions: 1.19× Warrior damage. Muster scales with your 5 minion kinds; Hulking is a flat 20%. The cost: Hulking's +20% Life — see the card note for a way to keep it. Gem tier 3: cut it from an Uncut Support Gem of level 3+."
-   ],
-   [
-    "Brutality III",
-    "str",
-    null,
-    null,
-    "Brutality III",
-    "More physical damage at the expense of other damage types. The cheapest slot to give up for Hulking Minions (−2.4% damage). Brutality III adds a 20% chance for hits to ignore physical damage reduction over II. Gem tier 5: cut it from an Uncut Support Gem of level 5+. Until then: Brutality II (or I)."
-   ],
-   [
-    "Bleed IV",
-    "str",
-    null,
-    null,
-    null,
-    "Melee only: hits bleeding enemies harder. Can't cause bleeding itself — your Spectre, Sniper and Detonate Dead do that. Stacks with Bloodlust. Gem tier 5: cut it from an Uncut Support Gem of level 5+. Until then: Bleed III."
-   ],
-   [
-    "Bloodlust",
-    "str",
-    null,
-    null,
-    null,
-    "Melee: more damage against bleeding enemies. Stacks with Bleed IV. Needs enemies already bleeding."
-   ]
-  ],
-  "note": "1.42× Warrior damage over the old set: Muster replaces Hulking Minions; Bleed IV + Bloodlust replace Heavy Swing + Bleed III. Want tougher Warriors? Hulking Minions instead of Brutality: +20% Life for only −2.4% damage (Int — needs 1 attribute node).",
-  "tier": "Not cut from uncut gems — granted by Rattling, Lupine and Ochre sceptre bases."
- },
- {
-  "key": "gem5:skill:Summon Infernal Hound",
-  "name": "Summon Infernal Hound",
-  "kind": "skill",
-  "sub": "from Loyal Hellhound",
-  "sup": [
-   [
-    "Loyalty",
-    "int",
-    null,
-    null,
-    null,
-    "Defensive: the Hound takes 10% of the hits aimed at you. Kept even though Muster would add more Hound damage. Gem tier 2: cut it from an Uncut Support Gem of level 2+."
+    "Gain extra Physical damage, less elemental (the 1.0 name of Brutality III). Gem tier 5: cut it from an Uncut Support Gem of level 5+. Until then: Brutality II (or I)."
    ],
    [
     "Heavy Swing",
@@ -278,56 +36,7 @@
     null,
     null,
     null,
-    "Melee: more physical damage, slower attacks. Gem tier 4: cut it from an Uncut Support Gem of level 4+."
-   ],
-   [
-    "Brutality II",
-    "str",
-    null,
-    null,
-    "Brutality III",
-    "More physical damage at the expense of other damage types. Brutality III adds a 20% chance for hits to ignore physical damage reduction over II. Gem tier 5: cut it from an Uncut Support Gem of level 5+. Until then: Brutality II (or I)."
-   ],
-   [
-    "Bleed IV",
-    "str",
-    null,
-    null,
-    null,
-    "Melee only: hits bleeding enemies harder. Can't cause bleeding itself — your Spectre, Sniper and Detonate Dead do that. Stacks with Bloodlust. With Bloodlust: 1.24× Hound damage. Gem tier 5: cut it from an Uncut Support Gem of level 5+. Until then: Bleed III."
-   ],
-   [
-    "Bloodlust",
-    "str",
-    null,
-    null,
-    null,
-    "Melee: more damage against bleeding enemies. Stacks with Bleed IV. Needs enemies already bleeding."
-   ]
-  ],
-  "note": "1.24× Hound damage (Bleed IV + Bloodlust replace Heft + Bleed III). Keep Loyalty — it takes 10% of the hits aimed at you. PoB can't store supports on the Hound — socket them in game.",
-  "tier": "Granted by the Loyal Hellhound Ascendancy node."
- },
- {
-  "key": "gem6:skill:Detonate Dead",
-  "name": "Detonate Dead",
-  "kind": "skill",
-  "sup": [
-   [
-    "Brutality III",
-    "str",
-    null,
-    null,
-    "Brutality III",
-    "More physical damage at the expense of other damage types. Brutality III adds a 20% chance for hits to ignore physical damage reduction over II. Gem tier 5: cut it from an Uncut Support Gem of level 5+. Until then: Brutality II (or I)."
-   ],
-   [
-    "Bleed III",
-    "str",
-    "not IV",
-    null,
-    "Bleed III",
-    "Causes bleeding: extra damage, and keeps enemies bleeding so your melee minions' Bleed IV and Bloodlust work. Not Bleed IV here (−15%): it can't cause bleeding and only boosts melee hits. Bleed III: 100% chance to cause bleeding. Gem tier 5: cut it from an Uncut Support Gem of level 5+. Until then: Bleed II (or I) — never Bleed IV in this slot."
+    "Slower, much harder melee hits — a net gain for the Brute and the swarms. Gem tier 4: cut it from an Uncut Support Gem of level 4+."
    ],
    [
     "Heft",
@@ -335,216 +44,321 @@
     null,
     null,
     null,
-    "Raises the maximum damage of each physical hit. Gem tier 5: cut it from an Uncut Support Gem of level 5+."
-   ],
-   [
-    "Concentrated Area",
-    "int",
-    "1.30×",
-    null,
-    null,
-    "Detonate Dead explodes in an area: smaller area, more damage — 1.30×. Int: needs 1 attribute node switched from Str. Gem tier 1: cut it from an Uncut Support Gem of level 1+."
-   ],
-   [
-    "Rapid Casting III",
-    "int",
-    "1.27–1.36×",
-    null,
-    null,
-    "Casts faster for each different spell you've cast recently: 1.27× with 3, 1.36× with 4. Beats Rapid Casting II (1.18×). Int. Gem tier 5: cut it from an Uncut Support Gem of level 5+. Until then: Unleash (1.20×)."
-   ],
-   [
-    "Unleash",
-    "int",
-    "1.20×",
-    "or",
-    null,
-    "Fallback for slot 5 if you rarely cast 3+ different spells: 1.20×. Int. Gem tier 1: cut it from an Uncut Support Gem of level 1+."
+    "Raises the maximum damage of physical hits. Gem tier 5: cut it from an Uncut Support Gem of level 5+."
    ]
   ],
-  "note": "+37% on top of the army. First three: 1.80×. Slots 4–5 are Int (no Str support helps): Concentrated Area 1.30×, then Rapid Casting III — it speeds up per different spell you've cast recently: 1.27× with 3, 1.36× with 4 (Unearth, Pain Offering, Detonate Dead, Vulnerability). If you rarely cast 3+ different spells, use Unleash (1.20×). Rapid Casting II is weaker than both (1.18×). ⚠ Not Bleed IV here: Detonate Dead isn't melee, so Bleed IV loses 15% and stops it causing bleeding.",
-  "tier": "Gem tier 7 — cut it from an Uncut Skill Gem of level 7+."
+  "note": "8,718 DPS each, 52,309 for all 6 (41 Spirit each) — the best Spirit-for-damage minion you can stack in 1.0 (exhaustive support search). Every spare 41 Spirit = one more Brute. Their command (Q) has a 3 s cooldown: Intimidate = +10% army damage. Gem tier 13."
  },
  {
-  "key": "gem7:skill:Pain Offering",
-  "name": "Pain Offering",
-  "kind": "skill",
+  "key": "gem1:skill:Raging Spirits",
+  "name": "Raging Spirits",
+  "kind": "spirit",
+  "spirit": "27",
+  "sub": "spawned by your fire spells — no corpses",
   "sup": [
    [
-    "Sacrificial Offering",
-    "int",
-    "1.06×",
-    null,
-    null,
-    "Pain Offering sacrifices some of your Life per cast for a stronger buff: 1.06× army damage. Stacks with Danse Macabre (1.13× together). Gem tier 3: cut it from an Uncut Support Gem of level 3+."
-   ],
-   [
-    "Danse Macabre",
-    "int",
-    "1.06×",
-    null,
-    null,
-    "Stronger buff, and it also targets one extra skeleton: 1.06×. Stacks with Sacrificial Offering. Gem tier 2: cut it from an Uncut Support Gem of level 2+."
-   ],
-   [
-    "Minion Mastery",
-    "int",
-    "1.01×",
-    null,
-    null,
-    "+1 level to Pain Offering: 1.01×. Gem tier 5: cut it from an Uncut Support Gem of level 5+."
-   ]
-  ],
-  "note": "Use both Offering supports — they stack: 1.13× army damage together, 1.14× with Minion Mastery. Sacrificial Offering costs some of your Life per cast; Danse Macabre also targets one extra skeleton. Nothing else measurably helps, so slots 4–5 are free.",
-  "tier": "Gem tier 5 — cut it from an Uncut Skill Gem of level 5+."
- },
- {
-  "key": "gem8:skill:Vulnerability",
-  "name": "Vulnerability",
-  "kind": "skill",
-  "sup": [
-   [
-    "Prolonged Duration II",
-    "str",
-    null,
-    null,
-    "Prolonged Duration II",
-    "Longer curse duration. Str — no attribute node needed. PoB can't score curse supports. Gem tier 3: cut it from an Uncut Support Gem of level 3+. Until then: Prolonged Duration I."
-   ],
-   [
-    "Heightened Curse",
+    "Feeding Frenzy II",
     "int",
     null,
     null,
     null,
-    "A stronger curse. Int. PoB can't score curse supports. Gem tier 1: cut it from an Uncut Support Gem of level 1+."
-   ],
-   [
-    "Ritualistic Curse",
-    "int",
-    null,
-    null,
-    null,
-    "A bigger curse area, but slower to apply. Int. Gem tier 3: cut it from an Uncut Support Gem of level 3+."
-   ],
-   [
-    "Focused Curse",
-    "int",
-    null,
-    null,
-    null,
-    "Curses enemies faster after casting. Int. Gem tier 2: cut it from an Uncut Support Gem of level 2+."
-   ]
-  ],
-  "alt": {
-   "key": "gem8:Despair",
-   "name": "Despair",
-   "kind": "skill",
-   "text": "use instead if enemies resist physical damage",
-   "tier": "Gem tier 9 — cut it from an Uncut Skill Gem of level 9+."
-  },
-  "note": "+7% army damage. Curse supports change strength, area or duration — PoB can't score them. Your right-click button — rares and bosses only.",
-  "tier": "Gem tier 7 — cut it from an Uncut Skill Gem of level 7+."
- },
- {
-  "key": "gem9:skill:Unearth",
-  "name": "Unearth",
-  "kind": "skill",
-  "sub": "your spam button",
-  "sup": [
-   [
-    "Bleed IV",
-    "str",
-    "1.22×",
-    null,
-    null,
-    "Bone Constructs are melee: Melee only: hits bleeding enemies harder. Can't cause bleeding itself — your Spectre, Sniper and Detonate Dead do that. Stacks with Bloodlust. Gem tier 5: cut it from an Uncut Support Gem of level 5+. Until then: Bleed III."
-   ],
-   [
-    "Bloodlust",
-    "str",
-    "1.22×",
-    null,
-    null,
-    "Melee: more damage against bleeding enemies. Stacks with Bleed IV. Needs enemies already bleeding."
-   ],
-   [
-    "Brutality III",
-    "str",
-    "1.21×",
-    null,
-    "Brutality III",
-    "More physical damage at the expense of other damage types. Brutality III adds a 20% chance for hits to ignore physical damage reduction over II. Gem tier 5: cut it from an Uncut Support Gem of level 5+. Until then: Brutality II (or I)."
-   ],
-   [
-    "Heft",
-    "str",
-    "1.18×",
-    null,
-    null,
-    "Raises the maximum damage of each physical hit. Gem tier 5: cut it from an Uncut Support Gem of level 5+."
+    "35% more minion damage; they take 30% more damage. In every minion's best measured set. Gem tier 4: cut it from an Uncut Support Gem of level 4+. Until then: Feeding Frenzy I."
    ],
    [
     "Muster",
     "int",
-    "1.33×",
     null,
     null,
-    "More damage for each different kind of reviving minion you have summoned — you run 5 kinds. Int. Gem tier 3: cut it from an Uncut Support Gem of level 3+."
+    null,
+    "More damage for each different kind of reviving Undead minion — you run 5 kinds (Brute, Sniper, Warrior, Cleric, spectre): 1.35×. Gem tier 3: cut it from an Uncut Support Gem of level 3+."
+   ],
+   [
+    "Elemental Penetration",
+    "int",
+    null,
+    null,
+    null,
+    "Hits penetrate elemental resistances (replaces the old Fire/Cold/Lightning Penetration gems)."
+   ],
+   [
+    "Fire Attunement",
+    "str",
+    null,
+    null,
+    null,
+    "Extra Fire damage for a fire-converting minion. Gem tier 1: cut it from an Uncut Support Gem of level 1+."
+   ],
+   [
+    "Elemental Armament II",
+    "str",
+    null,
+    null,
+    null,
+    "More elemental attack damage — the spirits' hits are mostly fire. Gem tier 2: cut it from an Uncut Support Gem of level 2+. Until then: Elemental Armament I."
    ]
   ],
-  "note": "Your spam button. Consumes corpses → temporary Bone Constructs: 7% of your damage, plus extra bodies that soak hits and pull enemies off you (PoB can't value that). On bosses corpses are scarce — save them for Detonate Dead, then spam Unearth once they pile up. Bleed IV and Bloodlust stack here too.",
-  "tier": "Gem tier 1 — cut it from any Uncut Skill Gem."
+  "note": "Each fire spell you cast spawns up to 2. Limit 12, 7.9 s each (the tree adds +2 limit and duration). 4,555 DPS per spirit → about 54,658 with 12.0 alive at your mana regeneration — your best damage per Spirit by far. Gem tier 4."
  },
  {
-  "key": "gem10:Skeletal Cleric",
-  "name": "Skeletal Cleric",
+  "key": "gem2:skill:Ember Fusillade",
+  "name": "Ember Fusillade",
+  "kind": "skill",
+  "spirit": null,
+  "sub": "your spam button (E) — feeds Raging Spirits",
+  "sup": [],
+  "note": "Fire spell, 37 mana per cast. Hold it: every cast spawns 2 Raging Spirits. Mana regeneration, not cast speed, is what limits you. Gem tier 5."
+ },
+ {
+  "key": "gem4:skill:Ravenous Swarm",
+  "name": "Ravenous Swarm",
   "kind": "spirit",
-  "spirit": "16",
-  "sub": "uses your spare Spirit (20)",
+  "spirit": "27",
+  "sub": "3–5 permanent swarms, untargetable",
   "sup": [
    [
-    "Meat Shield II",
-    "str",
-    "1.67×",
+    "Feeding Frenzy II",
+    "int",
     null,
-    "Meat Shield II",
-    "The Cleric deals no damage, so Meat Shield's damage penalty costs nothing — and it takes much less damage: 1.67× survival. Meat Shield II: 40% less damage taken. Gem tier 3: cut it from an Uncut Support Gem of level 3+. Until then: Meat Shield I."
+    null,
+    null,
+    "35% more minion damage; they take 30% more damage. In every minion's best measured set. Gem tier 4: cut it from an Uncut Support Gem of level 4+. Until then: Feeding Frenzy I."
    ],
    [
-    "Rapid Casting II",
+    "Concentrated Area",
     "int",
-    "1.11× casts",
     null,
-    "Rapid Casting II",
-    "The Cleric casts Heal and Resurrect 11% more often (1.79 → 1.99 casts/s). Rapid Casting III does nothing here — it counts your recent spells, not the Cleric's. Int. Rapid Casting II: 20% faster casting. Gem tier 4: cut it from an Uncut Support Gem of level 4+. Until then: Rapid Casting I."
+    null,
+    null,
+    "Smaller area, more area damage — the hit is an area explosion. Gem tier 1: cut it from an Uncut Support Gem of level 1+."
    ],
+   [
+    "Heavy Swing",
+    "str",
+    null,
+    null,
+    null,
+    "Slower, much harder melee hits — a net gain for the Brute and the swarms. Gem tier 4: cut it from an Uncut Support Gem of level 4+."
+   ],
+   [
+    "Heft",
+    "str",
+    null,
+    null,
+    null,
+    "Raises the maximum damage of physical hits. Gem tier 5: cut it from an Uncut Support Gem of level 5+."
+   ],
+   [
+    "Rapid Attacks II",
+    "dex",
+    null,
+    null,
+    null,
+    "More attack speed for the minion. Gem tier 4: cut it from an Uncut Support Gem of level 4+. Until then: Rapid Attacks I."
+   ]
+  ],
+  "note": "8,077 DPS per swarm in PoB, which counts only one; you get 5 at gem level 17+ (unverified in game — guides call it utility). Breaks armour and poisons. Not Undead. Gem tier 4."
+ },
+ {
+  "key": "gem5:skill:Skeletal Sniper",
+  "name": "Skeletal Sniper",
+  "kind": "spirit",
+  "spirit": "26",
+  "sub": "Muster kind",
+  "sup": [
+   [
+    "Feeding Frenzy II",
+    "int",
+    null,
+    null,
+    null,
+    "35% more minion damage; they take 30% more damage. In every minion's best measured set. Gem tier 4: cut it from an Uncut Support Gem of level 4+. Until then: Feeding Frenzy I."
+   ],
+   [
+    "Muster",
+    "int",
+    null,
+    null,
+    null,
+    "More damage for each different kind of reviving Undead minion — you run 5 kinds (Brute, Sniper, Warrior, Cleric, spectre): 1.35×. Gem tier 3: cut it from an Uncut Support Gem of level 3+."
+   ],
+   [
+    "Pure Brutality",
+    "str",
+    null,
+    null,
+    null,
+    "Gain extra Physical damage, less elemental (the 1.0 name of Brutality III). Gem tier 5: cut it from an Uncut Support Gem of level 5+. Until then: Brutality II (or I)."
+   ],
+   [
+    "Heft",
+    "str",
+    null,
+    null,
+    null,
+    "Raises the maximum damage of physical hits. Gem tier 5: cut it from an Uncut Support Gem of level 5+."
+   ],
+   [
+    "Rapid Attacks II",
+    "dex",
+    null,
+    null,
+    null,
+    "More attack speed for the minion. Gem tier 4: cut it from an Uncut Support Gem of level 4+. Until then: Rapid Attacks I."
+   ]
+  ],
+  "note": "4,583 DPS for 26 Spirit, plus +7% to every Muster minion as a separate kind."
+ },
+ {
+  "key": "gem0:skill:Summon Spectre",
+  "name": "Summon Spectre",
+  "kind": "spirit",
+  "spirit": "54",
+  "sub": "→ 1 Zealous Excavator · Act 4 The Excavation · skill 1 (Orb Explosion) · Muster kind",
+  "sup": [
+   [
+    "Muster",
+    "int",
+    null,
+    null,
+    null,
+    "More damage for each different kind of reviving Undead minion — you run 5 kinds (Brute, Sniper, Warrior, Cleric, spectre): 1.35×. Gem tier 3: cut it from an Uncut Support Gem of level 3+."
+   ],
+   [
+    "Feeding Frenzy II",
+    "int",
+    null,
+    null,
+    null,
+    "35% more minion damage; they take 30% more damage. In every minion's best measured set. Gem tier 4: cut it from an Uncut Support Gem of level 4+. Until then: Feeding Frenzy I."
+   ],
+   [
+    "Concentrated Area",
+    "int",
+    null,
+    null,
+    null,
+    "Smaller area, more area damage — the hit is an area explosion. Gem tier 1: cut it from an Uncut Support Gem of level 1+."
+   ],
+   [
+    "Controlled Destruction",
+    "int",
+    null,
+    null,
+    null,
+    "30% more spell hit damage — the monster's skill is a spell. Gem tier 1: cut it from an Uncut Support Gem of level 1+."
+   ],
+   [
+    "Chaos Attunement",
+    "int",
+    null,
+    null,
+    null,
+    "Gain 20% of damage as extra Chaos damage. Gem tier 3: cut it from an Uncut Support Gem of level 3+."
+   ]
+  ],
+  "note": "Only one: 9,670 DPS for 54 Spirit, but it's the 5th Muster kind (+7% to everything with Muster). 1.0 cut spectre SPELL damage — PoB doesn't apply that yet and shows ~3× too much for spell spectres; these numbers include the fix. Very slow (movement 11)."
+ },
+ {
+  "key": "gem6:skill:Skeletal Warrior",
+  "name": "Skeletal Warrior",
+  "kind": "spirit",
+  "spirit": "0",
+  "sub": "free from the Hallowed / Rattling sceptre · Muster kind",
+  "sup": [
+   [
+    "Chaos Attunement",
+    "int",
+    null,
+    null,
+    null,
+    "Gain 20% of damage as extra Chaos damage. Gem tier 3: cut it from an Uncut Support Gem of level 3+."
+   ],
+   [
+    "Feeding Frenzy II",
+    "int",
+    null,
+    null,
+    null,
+    "35% more minion damage; they take 30% more damage. In every minion's best measured set. Gem tier 4: cut it from an Uncut Support Gem of level 4+. Until then: Feeding Frenzy I."
+   ],
+   [
+    "Muster",
+    "int",
+    null,
+    null,
+    null,
+    "More damage for each different kind of reviving Undead minion — you run 5 kinds (Brute, Sniper, Warrior, Cleric, spectre): 1.35×. Gem tier 3: cut it from an Uncut Support Gem of level 3+."
+   ],
+   [
+    "Lightning Attunement",
+    "dex",
+    null,
+    null,
+    null,
+    "Extra Lightning damage. Gem tier 1: cut it from an Uncut Support Gem of level 1+."
+   ],
+   [
+    "Rapid Attacks II",
+    "dex",
+    null,
+    null,
+    null,
+    "More attack speed for the minion. Gem tier 4: cut it from an Uncut Support Gem of level 4+. Until then: Rapid Attacks I."
+   ]
+  ],
+  "note": "3,817 DPS for 0 Spirit. Front-line bodies."
+ },
+ {
+  "key": "gem7:skill:Skeletal Cleric",
+  "name": "Skeletal Cleric",
+  "kind": "spirit",
+  "spirit": "17",
+  "sub": "heals and revives · Muster kind",
+  "sup": [
    [
     "Elemental Army",
     "int",
-    "1.36×",
     null,
     null,
-    "More elemental resistance for the Cleric: 1.36× survival. Int. Gem tier 1: cut it from an Uncut Support Gem of level 1+."
-   ],
-   [
-    "Hulking Minions",
-    "int",
-    "1.19×",
     null,
-    null,
-    "More Life and size; doesn't raise the Cleric's Spirit cost: 1.19× survival. Int. Gem tier 4: cut it from an Uncut Support Gem of level 4+."
+    "Higher elemental resistances for the Cleric so it stays alive to heal. Gem tier 1: cut it from an Uncut Support Gem of level 1+."
    ],
    [
     "Minion Mastery",
     "int",
-    "1.09×",
     null,
     null,
-    "+1 level for the Cleric: 1.09× survival. Int. Gem tier 5: cut it from an Uncut Support Gem of level 5+."
+    null,
+    "+1 level for the Cleric (more Life and healing). Gem tier 5: cut it from an Uncut Support Gem of level 5+."
    ]
   ],
-  "note": "Meat Shield is right here: it cuts the Cleric's damage (which it doesn't need) and the damage it takes. Infernal Legion is out — it sets the Cleric itself on fire. Rapid Casting makes it heal and resurrect more often. Hulking Minions doesn't raise its Spirit cost. Survival multipliers are the Cleric's own (PoB can't value healing). All five supports verified to fit its socket.",
-  "tier": "Gem tier 13 — cut it from an Uncut Skill Gem of level 13+."
+  "note": "No damage and PoB can't value healing — here as the cheapest Muster kind (+7% to every Muster minion for 17 Spirit). Gem tier 13."
+ },
+ {
+  "key": "gem8:skill:Pain Offering",
+  "name": "Pain Offering",
+  "kind": "skill",
+  "spirit": null,
+  "sub": "W — targets a skeleton, no corpse",
+  "sup": [],
+  "note": "Biggest button: +47% army damage. Gem tier 5."
+ },
+ {
+  "key": "gem9:skill:Vulnerability",
+  "name": "Vulnerability",
+  "kind": "skill",
+  "spirit": null,
+  "sub": "Right-click — rares and bosses",
+  "sup": [],
+  "note": "+12% army damage. Gem tier 7."
+ },
+ {
+  "key": "gem10:skill:Detonate Dead",
+  "name": "Detonate Dead",
+  "kind": "skill",
+  "spirit": null,
+  "sub": "R — optional; every corpse is yours",
+  "sup": [],
+  "note": "11,777 DPS. A fire spell, so it spawns Raging Spirits too. Skip it if you want 4 buttons. Gem tier 7."
  }
 ]

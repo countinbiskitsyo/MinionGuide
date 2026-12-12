@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>MinionGuide — Minion Army Infernalist v2.42</title>
+<title>MinionGuide — Minion Army Shaman v3.2</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
@@ -115,6 +115,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--focus);outline-offs
 .gS{color:var(--skill)} .gP{color:var(--spirit)} .gA{color:var(--aura)} .gU{color:var(--int)} .gL{color:var(--lin)}
 .pill{display:inline-block;font-size:13px;font-weight:700;border:1px solid var(--gold);color:var(--goldtext);border-radius:10px;padding:0 8px;margin-left:4px;white-space:nowrap}
 .aS{color:var(--str);font-weight:700;font-style:normal} .aI{color:var(--int);font-weight:700;font-style:normal}
+.aD{color:var(--dex);font-weight:700;font-style:normal}
 .tgrid{column-gap:28px}
 @media (min-width:1500px){ .tgrid{column-count:2} }
 .tgrid .row{break-inside:avoid}
@@ -149,19 +150,37 @@ dialog input{width:100%;font:inherit;font-size:16px;padding:8px 10px;border-radi
 .drow{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .dmsg{font-size:15px;margin:0 0 4px} .dnote{font-size:13px;color:var(--muted);margin:10px 0 0}
 @media (prefers-reduced-motion: reduce){*{transition:none!important}}
+
+.atk{display:grid;grid-template-columns:minmax(180px,26%) 1fr;gap:4px 14px;padding:9px 0;border-top:1px solid var(--line)}
+.atk:first-of-type{border-top:0}
+.atk b.n{font-family:Cinzel,Georgia,serif;font-size:15.5px}
+.atk .tag{display:inline-block;font-size:12px;font-weight:700;border-radius:8px;padding:0 7px;margin-top:3px}
+.tag.kill{background:color-mix(in srgb,var(--alert) 22%,transparent);color:var(--alert)}
+.tag.tank{background:color-mix(in srgb,var(--good) 22%,transparent);color:var(--good)}
+.tag.phys{background:color-mix(in srgb,var(--muted) 22%,transparent);color:var(--muted)}
+.ref ul{margin:4px 0 4px 20px;padding:0}
+
+
+[hidden]{display:none!important}
+.tabs{display:flex;gap:8px;margin:14px 0 0}
+.tabs button{font-family:Cinzel,Georgia,serif;font-size:16px;font-weight:700;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-bottom:0;border-radius:12px 12px 0 0;padding:8px 22px;cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--ink);color:var(--bg)}
+.tabs button:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.bossintro{margin:12px 0 0}.bossfoot{font-size:13px;color:var(--muted);margin:16px 0 0}
+body.boss #hideBtn,body.boss .total{display:none}
 </style>
 </head>
 <body>
 <div class="wrap">
   <header class="hero">
-    <h1>Minion Army Witch — Infernalist</h1>
-    <p>Patch 0.5.5 guide and checklist (still current for 0.5.5f). Tick each gem, support, ascendancy point and tree phase as you get it.</p>
-    <span class="ver">v2.42 · 2026-11-28 · PoB code v2.8</span>
+    <h1>Minion Army Druid — Shaman</h1>
+    <p>Path of Exile 2 1.0 guide and checklist. Tick each gem, support, ascendancy point and tree phase as you get it.</p>
+    <span class="ver">v3.2 · 2026-12-11 · PoB code v3.1</span>
     <div class="total"><div class="label"><span id="totText">Collected 0 of 0</span><span id="totPct">0%</span></div><div class="bar"><i id="totBar"></i></div></div>
   </header>
+  <div class="tabs" role="tablist" aria-label="Guide"><button type="button" role="tab" id="tabBuild" aria-selected="true" aria-controls="main">Build guide</button><button type="button" role="tab" id="tabBoss" aria-selected="false" aria-controls="bossMain" data-tip="Fight-by-fight boss tactics for this build.">Boss guide</button></div>
   <nav class="top" aria-label="Sections">
-    <div class="navscroll" id="nav"></div>
-    <a class="tog" href="bosses.html" style="text-decoration:none" data-tip="Fight-by-fight boss tactics, on a separate page.">Boss guide →</a>
+    <div class="navscroll" id="nav"></div><div class="navscroll" id="bossNav" hidden></div>
     <button class="tog" id="pobBtn" type="button" aria-expanded="false" aria-controls="pobPanel" data-tip="Show the Path of Building code with a Copy button.">PoB code</button>
     <button class="tog" id="openAll" type="button" data-tip="Open every section.">Expand all</button>
     <button class="tog" id="closeAll" type="button" data-tip="Close every section. The page remembers what you leave open.">Collapse all</button>
@@ -170,12 +189,15 @@ dialog input{width:100%;font:inherit;font-size:16px;padding:8px 10px;border-radi
   </nav>
   <div class="status" id="status" role="status">Saved on this device only.</div>
   <div class="pobpanel" id="pobPanel" hidden>
-    <div class="pobtop"><b>Path of Building code</b><span class="meta">Import/Export Build → paste into the import box → Import. Final tree, 4 levelling checkpoints (≈ Lv 22 / 43 / 60 / 77, tree dropdown) and the full gem loadout. Hound supports can't be stored in PoB — socket them in game.</span><button type="button" class="tog" id="copyPob">Copy PoB code</button><span class="meta" id="pobMsg"></span></div>
+    <div class="pobtop"><b>Path of Building code</b><span class="meta">Import/Export Build → paste into the import box → Import. Final tree, 4 levelling checkpoints (tree dropdown) and the full gem loadout. Gear is an example — replace it.</span><button type="button" class="tog" id="copyPob">Copy PoB code</button><span class="meta" id="pobMsg"></span></div>
     <textarea id="pobText" readonly rows="3" aria-label="Path of Building code"></textarea>
   </div>
   <main id="main"></main>
+  <main id="bossMain" hidden>
+__BOSS__
+  </main>
   <div class="foot">
-    <p>Measured in Path of Building 0.23.1 · fan-made, not affiliated with Grinding Gear Games</p>
+    <p>Measured in Path of Building PoE2 1.0 (dev, 2026-12-11) with two 1.0 fixes applied · fan-made, not affiliated with Grinding Gear Games</p>
     <button class="danger" id="resetBtn" type="button">Clear all ticks</button>
   </div>
 </div>
@@ -193,7 +215,7 @@ dialog input{width:100%;font:inherit;font-size:16px;padding:8px 10px;border-radi
 <script>
 (function(){
 const D=JSON.parse(document.getElementById('guide-data').textContent);
-const LS='poe2-minion-checklist-v1', LSC='mg-sections-v1';
+const LS='poe2-minion-checklist-v3', LSC='mg-sections-v1';
 let checks={}; let updatedAt=0;
 try{const s=JSON.parse(localStorage.getItem(LS)||'null'); if(s&&s.checks){checks=s.checks; updatedAt=s.updatedAt||0;}}catch(e){}
 let closed={}; try{closed=JSON.parse(localStorage.getItem(LSC)||'null')||null;}catch(e){closed=null}
@@ -217,13 +239,13 @@ function section(id,cvar,title,width,html,opts){
 const notes=a=>a&&a.length?`<div class="notes">${a.join('')}</div>`:'';
 // ① Gem loadout
 section('gems','--c1','Gem loadout','w-full',(()=>{
-  const leg=`<div class="legend glegend"><span><b style="background:var(--skill)"></b>Skill gem</span><span><b style="background:var(--spirit)"></b>Reserves Spirit</span><span><b style="background:var(--aura)"></b>Spirit gem</span><span><b style="background:var(--str)"></b>Str support</span><span><b style="background:var(--int)"></b>Int support</span><span><b style="background:var(--lin)"></b>Lineage (1 per build)</span></div>`;
+  const leg=`<div class="legend glegend"><span><b style="background:var(--skill)"></b>Skill gem</span><span><b style="background:var(--spirit)"></b>Reserves Spirit</span><span><b style="background:var(--aura)"></b>Spirit gem</span><span><b style="background:var(--str)"></b>Str support</span><span><b style="background:var(--int)"></b>Int support</span><span><b style="background:var(--dex)"></b>Dex support</span><span><b style="background:var(--lin)"></b>Lineage (1 per build)</span></div>`;
   const cards=D.gems.map(g=>{
     const r=g.key.match(/^gem(\d+):/)[1];
     const DS=D.desc||{};
     const sup=g.sup.map(s=>(s[3]==='or'?'<span class="or" data-tip="Use one of these two.">or</span>':'')+chip(`gem${r}:${s[0]}`,s[4]||s[0],s[1],s[2],false,{d:DS[s[0]]||'',w:s[5]||'',x:s[2]||''})).join('');
     const alt=g.alt?`<div class="galt"><span class="lbl">Alternative</span>${chip(g.alt.key,g.alt.name,g.alt.kind,null,true,{d:DS[g.alt.name]||'',w:g.alt.text+(g.alt.tier?' '+g.alt.tier:'')})}<span>${esc(g.alt.text)}</span></div>`:'';
-    return `<div class="gcard" data-row><div class="ghead">${chip(g.key,g.name,g.kind,null,true,{d:DS[g.name]||'',w:(g.sub?g.sub+'. ':'')+(g.spirit&&g.spirit!=='0'?'Reserves '+g.spirit+' Spirit (after your tree\'s 22% reservation efficiency).':'Reserves no Spirit.')+' Ticking any of its supports ticks this too.'+(g.tier?' '+g.tier:'')})}${g.sub?`<span class="gsub">${esc(g.sub)}</span>`:''}${g.spirit&&g.spirit!=='0'?`<span class="spirit" data-tip="Spirit this gem reserves, after your tree's 22% minion reservation efficiency.">${esc(g.spirit)} Spirit</span>`:''}</div><div class="gsup">${sup}</div>${alt}${g.note?`<div class="gnote">${esc(g.note)}</div>`:''}</div>`;
+    return `<div class="gcard" data-row><div class="ghead">${chip(g.key,g.name,g.kind,null,true,{d:DS[g.name]||'',w:(g.sub?g.sub+'. ':'')+(g.spirit&&g.spirit!=='0'?'Reserves '+g.spirit+' Spirit (after your tree\'s 12% minion reservation efficiency).':'Reserves no Spirit.')+' Ticking any of its supports ticks this too.'+(g.tier?' '+g.tier:'')})}${g.sub?`<span class="gsub">${esc(g.sub)}</span>`:''}${g.spirit&&g.spirit!=='0'?`<span class="spirit" data-tip="Spirit this gem reserves, after your tree's 12% minion reservation efficiency.">${esc(g.spirit)} Spirit</span>`:''}</div><div class="gsup">${sup}</div>${alt}${g.note?`<div class="gnote">${esc(g.note)}</div>`:''}</div>`;
   }).join('');
   return leg+`<div class="ggrid">${cards}</div>`+notes(D.gemNotes);
 })(),{check:true,nav:'Gems',sub:'Every skill gem and support is a checkbox. Diamond colour = gem type. Multipliers in a chip are measured gains.'});
@@ -236,7 +258,7 @@ section('spectres','--c3','Spectres by act','w-half',D.lev.map(r=>{
   const k='lev:'+strip(r[0]);
   return `<div class="row" data-row><button type="button" class="tick" role="checkbox" aria-checked="false" aria-label="${esc(strip(r[0])+' spectre')}" data-key="${esc(k)}" data-tip="Tick once you have bound this spectre.">${TICK}</button><div class="head"><b>${r[0]}</b><span class="meta">${r[2]}</span></div><div class="detail">${r[1]}</div></div>`;}).join('')+notes(D.levNotes.filter(n=>!/PoB code/.test(n))),{check:true,nav:'Spectres',sub:'Tick each spectre once you have bound it.'});
 // ⑤ Tree
-section('tree','--c5','Passive tree — 25 phases','w-full',`<div class="tgrid">${D.tree.map((r,i)=>`<div class="row" data-row><button type="button" class="tick" role="checkbox" aria-checked="false" aria-label="Phase ${i+1}, points ${esc(strip(r[1]))}" data-key="tree:${i+1}" data-tip="Tick once every point in this phase is allocated.">${TICK}</button><div class="head"><b>${r[0]}</b><span class="meta">points ${r[1]}</span></div><div class="detail">${r[2]}</div></div>`).join('')}</div>`+notes(D.treeNotes),{check:true,nav:'Tree',sub:'Allocate top to bottom. Tick a phase once all its points are in.'});
+section('tree','--c5',`Passive tree — ${D.tree.length} phases`,'w-full',`<div class="tgrid">${D.tree.map((r,i)=>`<div class="row" data-row><button type="button" class="tick" role="checkbox" aria-checked="false" aria-label="Phase ${i+1}, points ${esc(strip(r[1]))}" data-key="tree:${i+1}" data-tip="Tick once every point in this phase is allocated.">${TICK}</button><div class="head"><b>${r[0]}</b><span class="meta">points ${r[1]}</span></div><div class="detail">${r[2]}</div></div>`).join('')}</div>`+notes(D.treeNotes),{check:true,nav:'Tree',sub:'Allocate top to bottom. Tick a phase once all its points are in.'});
 // ⑥ Gear targets (merged)
 section('gear','--c6','Gear targets — every slot','w-full',`<div class="ref gt">${D.gearNotes}${D.gearTargets}</div>`,{nav:'Gear'});
 // ⑦ ⑧
@@ -255,8 +277,23 @@ function saveClosed(){ const m={}; document.querySelectorAll('section.sec').forE
 function setOpen(sec,open){ sec.classList.toggle('closed',!open); sec.querySelector('.shead').setAttribute('aria-expanded',open?'true':'false'); }
 main.addEventListener('click',e=>{ const h=e.target.closest('.shead'); if(!h) return; const s=h.parentElement; setOpen(s,s.classList.contains('closed')); saveClosed(); });
 nav.addEventListener('click',e=>{ const a=e.target.closest('a'); if(!a) return; const s=document.getElementById(a.getAttribute('href').slice(1)); if(s&&s.classList.contains('closed')){ setOpen(s,true); saveClosed(); } });
-document.getElementById('openAll').addEventListener('click',()=>{document.querySelectorAll('section.sec').forEach(s=>setOpen(s,true)); saveClosed();});
-document.getElementById('closeAll').addEventListener('click',()=>{document.querySelectorAll('section.sec').forEach(s=>setOpen(s,false)); saveClosed();});
+const bossMain=document.getElementById('bossMain'), bossNav=document.getElementById('bossNav');
+const vis=()=>bossMain.hidden?main:bossMain;
+document.getElementById('openAll').addEventListener('click',()=>{vis().querySelectorAll('section.sec').forEach(s=>setOpen(s,true)); saveClosed();});
+document.getElementById('closeAll').addEventListener('click',()=>{vis().querySelectorAll('section.sec').forEach(s=>setOpen(s,false)); saveClosed();});
+// boss tab
+const bsecs=[...bossMain.querySelectorAll('section.sec')];
+bsecs.forEach(s=>{ if(closed&&closed[s.id]) setOpen(s,false); });
+bossMain.addEventListener('click',e=>{ const h=e.target.closest('.shead'); if(!h) return; const s=h.parentElement; setOpen(s,s.classList.contains('closed')); saveClosed(); });
+bossNav.innerHTML=bsecs.map(s=>`<a href="#${s.id}" style="--c:${s.style.getPropertyValue('--c')}">${s.querySelector('.n').textContent} ${esc(s.querySelector('h2').textContent.replace(/^[①-⑨]/,'').split(' — ')[0])}</a>`).join('');
+bossNav.addEventListener('click',e=>{ const a=e.target.closest('a'); if(!a) return; const s=document.getElementById(a.getAttribute('href').slice(1)); if(s&&s.classList.contains('closed')){ setOpen(s,true); saveClosed(); } });
+const tabB=document.getElementById('tabBuild'), tabX=document.getElementById('tabBoss');
+function showTab(boss,save){ main.hidden=boss; bossMain.hidden=!boss; nav.hidden=boss; bossNav.hidden=!boss; document.body.classList.toggle('boss',boss);
+  tabB.setAttribute('aria-selected',boss?'false':'true'); tabX.setAttribute('aria-selected',boss?'true':'false');
+  if(save){ try{localStorage.setItem('mg-tab',boss?'boss':'build');}catch(e){} } }
+tabB.addEventListener('click',()=>showTab(false,true)); tabX.addEventListener('click',()=>showTab(true,true));
+let startBoss=location.hash==='#bosses'; if(!location.hash){ try{startBoss=localStorage.getItem('mg-tab')==='boss';}catch(e){} }
+showTab(startBoss,false);
 // checklist
 const boxes=[...document.querySelectorAll('[role=checkbox][data-key]')];
 function paint(){
@@ -304,11 +341,11 @@ window.addEventListener('scroll',hideTip,{passive:true});
 
 paint();
 // ---------- GitHub Gist sync ----------
-const API='https://api.github.com', FILE='poe2-minion-checklist.json', TK='poe2-gh-token', GK='poe2-gh-gist';
+const API='https://api.github.com', FILE='poe2-minion-checklist-v3.json', TK='poe2-gh-token', GK='poe2-gh-gist';
 let token=null, gistId=null; try{token=localStorage.getItem(TK); gistId=localStorage.getItem(GK);}catch(e){}
 const H=()=>({'Authorization':'Bearer '+token,'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'});
 async function gh(path,opts){ const r=await fetch(API+path,Object.assign({cache:'no-store',headers:H()},opts||{})); if(!r.ok){const e=new Error('GitHub '+r.status); e.status=r.status; throw e;} return r.status===204?null:r.json(); }
-const body=()=>JSON.stringify({checks,updatedAt,app:'poe2-minion-checklist',version:1},null,1);
+const body=()=>JSON.stringify({checks,updatedAt,app:'poe2-minion-checklist',version:3},null,1);
 async function findOrCreate(){
   if(gistId){ try{ return await gh('/gists/'+gistId); }catch(e){ if(e.status!==404) throw e; gistId=null; } }
   for(let page=1;page<=5;page++){ const list=await gh('/gists?per_page=100&page='+page); const hit=list.find(g=>g.files&&g.files[FILE]); if(hit){ gistId=hit.id; break; } if(list.length<100) break; }

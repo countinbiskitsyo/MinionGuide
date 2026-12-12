@@ -1,0 +1,142 @@
+import json,os,re,html
+TREELOG='/home/claude/work/treeF.log'
+NINT=int(os.environ.get('NINT','25'))
+R=json.load(open('/home/claude/work/numbers.json'))
+DESC=json.load(open('/home/claude/work/desc.json'))
+SRC='/home/claude/MinionGuide/dev/source'
+G=R['groups'];P=R['player']
+f0=lambda x:f"{round(x):,}"
+pct=lambda x:f"+{(x-1)*100:.0f}%"
+TIERS={"Elemental Armament II":2}
+TIER={"Muster":3,"Feeding Frenzy II":4,"Concentrated Area":1,"Controlled Destruction":1,"Chaos Attunement":3,"Fire Attunement":1,"Rapid Attacks II":4,"Pure Brutality":5,"Heavy Swing":4,"Heft":5,"Elemental Army":1,"Minion Mastery":5,"Lightning Attunement":1}
+UNTIL={"Feeding Frenzy II":"Feeding Frenzy I","Rapid Attacks II":"Rapid Attacks I","Pure Brutality":"Brutality II (or I)"}
+ATTR={"Muster":"int","Feeding Frenzy II":"int","Concentrated Area":"int","Controlled Destruction":"int","Chaos Attunement":"int","Elemental Penetration":"int","Fire Attunement":"str","Rapid Attacks II":"dex","Pure Brutality":"str","Heavy Swing":"str","Heft":"str","Elemental Army":"int","Minion Mastery":"int","Lightning Attunement":"dex"}
+WHY={"Muster":"More damage for each different kind of reviving Undead minion you have summoned — you run 5 kinds (Excavator, Brute, Sniper, Warrior, Cleric): 1.35×.",
+"Feeding Frenzy II":"35% more minion damage; they take 30% more damage. In every minion's best measured set.",
+"Concentrated Area":"Smaller area, more area damage — the hit is an area explosion.",
+"Controlled Destruction":"30% more spell hit damage — the monster's skill is a spell.",
+"Chaos Attunement":"Gain 20% of damage as extra Chaos damage.",
+"Elemental Penetration":"Hits penetrate elemental resistances (replaces the old Fire/Cold/Lightning Penetration gems).",
+"Fire Attunement":"Extra Fire damage for a fire-converting minion.",
+"Rapid Attacks II":"More attack speed for the minion.",
+"Pure Brutality":"Gain extra Physical damage, less elemental (the 1.0 name of Brutality III).",
+"Heavy Swing":"Slower, much harder melee hits — a net gain for the Brute and the swarms.",
+"Heft":"Raises the maximum damage of physical hits.",
+"Elemental Army":"Higher elemental resistances for the Cleric so it stays alive to heal.",
+"Minion Mastery":"+1 level for the Cleric (more Life and healing).",
+"Lightning Attunement":"Extra Lightning damage."}
+def sup(n,label=None):
+    w=WHY[n]
+    if n in TIER: w+=f" Gem tier {TIER[n]}: cut it from an Uncut Support Gem of level {TIER[n]}+."
+    if n in UNTIL: w+=f" Until then: {UNTIL[n]}."
+    return [n,ATTR[n],None,None,label,w]
+E=G['Zealous Excavator'];BR=G['Skeletal Brute'];RS=G['Raging Spirits'];RSA=R['rs']
+br_each=BR['dps'];br_sp=BR['spirit']//BR['count'];exc_each=E['dps'];exc_sp=E['spirit']
+UNTIL["Elemental Armament II"]="Elemental Armament I"
+ATTR["Elemental Armament II"]="str";TIER["Elemental Armament II"]=TIERS.get("Elemental Armament II",0) or None
+if not TIER["Elemental Armament II"]: del TIER["Elemental Armament II"]
+WHY["Elemental Armament II"]="More elemental attack damage — the spirits' hits are mostly fire."
+WHY["Muster"]="More damage for each different kind of reviving Undead minion — you run 5 kinds (Brute, Sniper, Warrior, Cleric, spectre): 1.35×."
+gems=[
+{"key":"gem3:skill:Skeletal Brute","name":"Skeletal Brute","kind":"spirit","spirit":str(br_sp),"sub":f"×{BR['count']} — your main army · Q = Shattering Roar",
+ "sup":[sup(s) for s in ["Muster","Feeding Frenzy II","Pure Brutality","Heavy Swing","Heft"]],
+ "note":f"{f0(br_each)} DPS each, {f0(br_each*BR['count'])} for all {BR['count']} ({br_sp} Spirit each) — the best Spirit-for-damage minion you can stack in 1.0 (exhaustive support search). Every spare {br_sp} Spirit = one more Brute. Their command (Q) has a 3 s cooldown: Intimidate = {pct(R['btn']['Intimidate'])} army damage. Gem tier 13."},
+{"key":"gem1:skill:Raging Spirits","name":"Raging Spirits","kind":"spirit","spirit":str(RS['spirit']),"sub":"spawned by your fire spells — no corpses",
+ "sup":[sup(s) for s in ["Feeding Frenzy II","Muster","Elemental Penetration","Fire Attunement","Elemental Armament II"]],
+ "note":f"Each fire spell you cast spawns up to 2. Limit {RSA['limit']}, {RSA['duration']:.1f} s each (the tree adds +2 limit and duration). {f0(RS['dps'])} DPS per spirit → about {f0(RS['dps']*RSA['alive'])} with {RSA['alive']:.1f} alive at your mana regeneration — your best damage per Spirit by far. Gem tier 4."},
+{"key":"gem2:skill:Ember Fusillade","name":"Ember Fusillade","kind":"skill","spirit":None,"sub":"your spam button (E) — feeds Raging Spirits",
+ "sup":[],"note":f"Fire spell, {R['Ember']['cost']} mana per cast. Hold it: every cast spawns 2 Raging Spirits. Mana regeneration, not cast speed, is what limits you. Gem tier 5."},
+{"key":"gem4:skill:Ravenous Swarm","name":"Ravenous Swarm","kind":"spirit","spirit":str(G['Ravenous Swarm']['spirit']),"sub":"3–5 permanent swarms, untargetable",
+ "sup":[sup(s) for s in ["Feeding Frenzy II","Concentrated Area","Heavy Swing","Heft","Rapid Attacks II"]],
+ "note":f"{f0(G['Ravenous Swarm']['dps'])} DPS per swarm in PoB, which counts only one; you get 5 at gem level 17+ (unverified in game — guides call it utility). Breaks armour and poisons. Not Undead. Gem tier 4."},
+{"key":"gem5:skill:Skeletal Sniper","name":"Skeletal Sniper","kind":"spirit","spirit":str(G['Skeletal Sniper']['spirit']),"sub":"Muster kind",
+ "sup":[sup(s) for s in ["Feeding Frenzy II","Muster","Pure Brutality","Heft","Rapid Attacks II"]],
+ "note":f"{f0(G['Skeletal Sniper']['dps'])} DPS for {G['Skeletal Sniper']['spirit']} Spirit, plus +7% to every Muster minion as a separate kind."},
+{"key":"gem0:skill:Summon Spectre","name":"Summon Spectre","kind":"spirit","spirit":str(exc_sp),"sub":"→ 1 Zealous Excavator · Act 4 The Excavation · skill 1 (Orb Explosion) · Muster kind",
+ "sup":[sup(s) for s in ["Muster","Feeding Frenzy II","Concentrated Area","Controlled Destruction","Chaos Attunement"]],
+ "note":f"Only one: {f0(exc_each)} DPS for {exc_sp} Spirit, but it's the 5th Muster kind (+7% to everything with Muster). 1.0 cut spectre SPELL damage — PoB doesn't apply that yet and shows ~3× too much for spell spectres; these numbers include the fix. Very slow (movement 11)."},
+{"key":"gem6:skill:Skeletal Warrior","name":"Skeletal Warrior","kind":"spirit","spirit":"0","sub":"free from the Hallowed / Rattling sceptre · Muster kind",
+ "sup":[sup(s) for s in ["Chaos Attunement","Feeding Frenzy II","Muster","Lightning Attunement","Rapid Attacks II"]],
+ "note":f"{f0(G['Skeletal Warrior']['dps'])} DPS for 0 Spirit. Front-line bodies."},
+{"key":"gem7:skill:Skeletal Cleric","name":"Skeletal Cleric","kind":"spirit","spirit":str(G['Skeletal Cleric']['spirit']),"sub":"heals and revives · Muster kind",
+ "sup":[sup(s) for s in ["Elemental Army","Minion Mastery"]],
+ "note":"No damage and PoB can't value healing — here as the cheapest Muster kind (+7% to every Muster minion for 17 Spirit). Gem tier 13."},
+{"key":"gem8:skill:Pain Offering","name":"Pain Offering","kind":"skill","spirit":None,"sub":"W — targets a skeleton, no corpse",
+ "sup":[],"note":f"Biggest button: {pct(R['btn']['Pain Offering'])} army damage. Gem tier 5."},
+{"key":"gem9:skill:Vulnerability","name":"Vulnerability","kind":"skill","spirit":None,"sub":"Right-click — rares and bosses",
+ "sup":[],"note":f"{pct(R['btn']['Vulnerability'])} army damage. Gem tier 7."},
+{"key":"gem10:skill:Detonate Dead","name":"Detonate Dead","kind":"skill","spirit":None,"sub":"R — optional; every corpse is yours",
+ "sup":[],"note":f"{f0(R['DD'])} DPS. A fire spell, so it spawns Raging Spirits too. Skip it if you want 4 buttons. Gem tier 7."},
+]
+json.dump(gems,open(f'{SRC}/gems.json','w'),ensure_ascii=False,indent=1)
+json.dump(DESC,open(f'{SRC}/gem_descriptions.json','w'),ensure_ascii=False,indent=1)
+gemNotes=[
+f'<div class="note">▸ <b>Spirit budget</b> (example gear, {P["Spirit"]} Spirit): {BR["count"]} Brutes {BR["spirit"]} → Excavator {exc_sp} → Raging Spirits {RS["spirit"]} → Swarm {G["Ravenous Swarm"]["spirit"]} → Sniper {G["Skeletal Sniper"]["spirit"]} → Cleric {G["Skeletal Cleric"]["spirit"]} → Warrior 0 = <b>{P["Reserved"]} of {P["Spirit"]}</b>. Every extra {br_sp} Spirit = one more Brute.</div>',
+'<div class="note alert">⚠ <b>Path of Building is behind on two 1.0 changes.</b> (1) Muster now counts only Undead kinds — PoB still uses the old rule, so it shows Muster doing nothing. (2) Spectre spells lost their hidden damage bonus — PoB still adds it (~3× too much for spell spectres like the Excavator). This guide\'s numbers are measured with both fixed.</div>',
+'<div class="note">▸ <b>How the army was chosen:</b> every minion gem got an exhaustive search over the 14 best supports (all 5-gem combinations), ranked by damage per Spirit. Raging Spirits ≫ Ravenous Swarm &gt; Brute &gt; Excavator &gt; Sniper &gt; Vaal Guard. Raging Spirits and the Swarm are one copy each, so the Spirit left over goes into Brutes.</div>',
+'<div class="note">▸ <b>Gone in 1.0:</b> Bleed I–IV, Brutality III (now Pure Brutality), Cold/Fire/Lightning Penetration (now Elemental Penetration). Meat Shield and Hulking Minions lost on every minion.</div>']
+asc=[["2","<b>Sacred Flow</b><br/><i>(via Flask Recovery)</i>","+40 Spirit for each <b>empty</b> charm slot. Belt with 3 charm slots = <b>+120 Spirit</b>; never equip a charm."],
+["4","<b>Reactive Growth</b><br/><i>(via 2 × Elemental Resistances)</i>",f"10% less elemental damage taken, plus more per matching Adaptation. Measured {pct(R['asc']['Reactive Growth'][1])} EHP."],
+["6","<b>Avatar of Evolution</b><br/><i>(via Elemental Resistances)</i>","5% of Physical taken as Fire, Cold and Lightning each; Adaptations last 5 s and are doubled. PoB can't model Adaptations — it reads only +0.4% EHP. Swap for <b>Wisdom of the Maji</b> if you run Bonded runes or idols."],
+["8","<b>Turning of the Seasons</b><br/><i>(via Elemental Damage)</i>",f"10% of damage as an extra random element; enemies in your Presence have Exposure (−30% resistances). Measured {pct(R['asc']['Turning of the Seasons'][0])} army damage."]]
+ascNotes=['<div class="note alert">⚠ <b>Never use charms.</b> Sacred Flow counts empty slots. More charm slots = more Spirit (+40 each, 6 max): Hunter\'s Talisman (tree notable), the Elevore helmet (+1–2) and belts with extra charm slots (Ingenuity, Zerphi\'s Genesis).</div>',
+'<div class="note lvl">▸ <b>Levelling:</b> points come from Trial of the Sekhemas and Trial of Chaos. Sacred Flow first — it\'s the most Spirit in the game for 2 points.</div>']
+lev=[["Act 1","<b>Bearer of Penitence</b> (or Burdened Wretch) — Cemetery of the Eternals · skill 1","bare 5.7 DPS/Spirit · 77 sp"],
+["Act 2","<b>Serpent Shaman</b> — Keth / The Lost City · skill 1","bare 6.4 · 84 sp"],
+["Act 3","<b>Vaal Guard</b> — Utzaal / Library of Kamasa · skill 2 (Grenade)","bare 8.7 · 50 sp"],
+["Act 4","<b>Zealous Excavator</b> — The Excavation · skill 1 — <b>keep one for good</b>","Muster kind · 54 sp"],
+["Act 5–6","No better spectre — keep the Excavator; Spirit goes to Brutes","—"]]
+levNotes=['<div class="note lvl">▸ <b>"bare"</b> = damage per Spirit with no supports on the same test character (1.0 spell fix applied), so rows compare fairly. Early on a spectre is your strongest single minion; at the end you keep exactly one, for Muster.</div>',
+'<div class="note lvl">▸ <b>Early acts:</b> equip any <b>Sceptre</b> first (100 Spirit, free Skeletal Warriors). Add <b>Raging Spirits</b> as soon as you have it (tier 4) and cast any fire spell — it is your corpse-free damage from the start. Brutes come at gem tier 13.</div>',
+'<div class="note">▸ <b>Interludes are gone in 1.0.</b> Vaal Guards are the spectre most 1.0 launch guides use; they can cost frame rate in big packs.</div>']
+SKIP={'Blackflame Covenant','Gigantic Following'}
+tree=[];rows=[l.split('\t') for l in open(TREELOG) if re.match(r'^\d+\t',l)]
+rows=[r for r in rows if r[3] not in SKIP]
+prev=0
+for r in rows:
+    st,pts,_,name=r[:4];sd=r[9].strip() if len(r)>9 else ''
+    pts=int(pts);tree.append([f"<b>{prev+1}–{pts}</b>" if pts>prev+1 else f"<b>{pts}</b>",f"{prev+1}–{pts}" if pts>prev+1 else str(pts),f"<b>{html.escape(name)}</b> — {html.escape(sd.replace(' / ','; '))}"])
+    prev=pts
+treeNotes=[f'<div class="note alert">⚠ <b>Attribute nodes:</b> the first <span class="aI">{NINT} → Int</span>, the next <span class="aD">3 → Dex</span>, the rest <span class="aS">Str</span>. Your gems need {P["ReqInt"]} Int and {P["ReqDex"]} Dex.</div>',
+f'<div class="note">▸ Order is measured: each step takes the notable with the best gain per point (army damage × Effective HP, with Raging Spirits limited by your mana regeneration). Final: <b>{P["ES"]:,} ES, {P["Life"]:,} Life, {P["Spirit"]} Spirit, {P["ManaRegen"]:.0f} mana/s</b>. Left out on purpose: <b>Mind Over Matter</b> (halves the mana Raging Spirits need) and <b>Gigantic Following</b> (+8% damage for 2 fewer Brutes).</div>']
+rot=f'''<div class="section-body"><p class="sub" style="margin-top:0">Buttons: <b>E</b> Ember Fusillade (hold) · <b>W</b> Pain Offering · <b>R</b> Detonate Dead · <b>Q</b> Shattering Roar · <b>Right-click</b> Vulnerability. Space stays your dodge-roll.</p>
+<div class="two"><div><b>Mapping — 2–3 buttons</b><ol><li><b>Hold E</b> while you move — Ember Fusillade spawns Raging Spirits (up to {RSA['limit']}, no corpses).</li><li><b>W</b> — Pain Offering on packs: {pct(R['btn']['Pain Offering'])} army damage.</li><li><b>R</b> — Detonate Dead on corpse piles (optional).</li></ol></div>
+<div><b>Bossing — all 5</b><ol><li><b>Q + W</b> to open — Intimidate ({pct(R['btn']['Intimidate'])}) and Pain Offering.</li><li><b>Right-click</b> — Vulnerability ({pct(R['btn']['Vulnerability'])}).</li><li><b>Hold E</b> — keeps your Raging Spirits on the boss; there are no corpses to fight over any more.</li><li><b>R</b> once minions or adds leave corpses.</li></ol><p style="margin:4px 0 0">Too much at once? Drop Vulnerability first, then Detonate Dead.</p></div></div>
+<div class="note alert">⚠ <b>Mana:</b> Ember costs {R['Ember']['cost']} mana per cast; each cast spawns 2 that live {RSA['duration']:.1f} s, so about {RSA['limit']/2/RSA['duration']:.1f} casts per second keeps all {RSA['limit']} up. The tree regenerates {P['ManaRegen']:.0f}/s — get mana regeneration on rings and amulet (amulet rolls up to 69%) so you can hold E.</div>
+<div class="note">▸ <b>Staying alive:</b> Energy Shield is your main pool ({P['ES']:,}). Let the Brutes walk in first — they are your front line; the Raging Spirits ignore aggro and can't be targeted.</div></div>'''
+st=R['stat']
+def srow(i,army=True):
+    m,a,e=st[i];v=a if army else e;return f"<li>{html.escape(m)} — {v:.2f}×</li>"
+stat=f'''<div class="section-body"><div class="two"><div><b>Army damage</b><ol>{srow(0)}{srow(2)}{srow(1)}{srow(3)}</ol></div><div><b>Survivability (EHP)</b><ol>{srow(7,False)}{srow(4,False)}{srow(8,False)}{srow(5,False)}{srow(9,False)}{srow(6,False)}</ol></div></div>
+<div class="note">▸ <b>+30 Spirit</b> is half an Excavator: 1.08× now, a whole extra Excavator every {exc_sp} Spirit. <b>Minion maximum Life: 0 in PoB</b> (it can't measure minion deaths) — still useful if minions die often.</div>
+<div class="note">▸ Measured in PoB 1.0 on the finished tree with the example gear: Spirit {P['Spirit']}, ES {P['ES']:,}, Life {P['Life']:,}, EHP {round(P['EHP']):,}. The example gear has low resistances, so absolute EHP is low; the ranking holds.</div></div>'''
+gear='<div class="note">▸ <b>Optional unique upgrades</b> (none required): <b>Elevore</b> helmet (+1–2 charm slots = +40–80 Spirit), <b>Enfolding Dawn</b> body (+100 Spirit), <b>Sacrosanctum</b> body (+1–2 Raging Spirit limit), <b>Carrion Call</b> focus (minions get your resistances), <b>Thunderstep</b> boots (20–30% Undead reservation efficiency), <b>Matsya</b> staff (all skills reserve 50% less Spirit — but you lose the sceptre).</div><div class="note">▸ <b>Belt:</b> must have <b>3 charm slots</b> — Sacred Flow turns each empty one into +40 Spirit.</div><div class="note">▸ <b>+Minion levels</b> roll on Sceptre (up to +4), Amulet (+3) and Helmet (+2): 1.14× army each level. <b>Flat Spirit</b> rolls on Body Armour and Amulet; <b>% Spirit</b> (up to 38%) on the Sceptre.</div>'
+d=json.load(open(f'{SRC}/checklist_data.json'))
+d.update(titles={"①":"GEM LOADOUT","②":"ASCENDANCY","③":"SPECTRES BY ACT","④":"PASSIVE TREE","⑤":"GEAR TARGETS","⑥":"HOW TO PLAY","⑦":"STAT PRIORITY"},asc=asc,ascNotes=ascNotes,gems=[],gemNotes=gemNotes,lev=lev,levNotes=levNotes,tree=tree,treeNotes=treeNotes,gear=gear,rot=rot,stat=stat)
+json.dump(d,open(f'{SRC}/checklist_data.json','w'),ensure_ascii=False,indent=1)
+def slot(name,rows):
+    return '<div class="slot"><div class="sh">'+name+'</div><table><colgroup><col style="width:15%"/><col style="width:4%"/><col style="width:41%"/><col/></colgroup>'+''.join(f'<tr><td><span class="pri" style="background:{c[0]};color:{c[1]}">{p}</span></td><td>{a}</td><td><b>{s}</b></td><td class="why">{w}</td></tr>' for (p,a,s,w) in rows for c in [PRI[p]])+'</table></div>'
+PRI={"ARMY SIZE":("#E8D5F0","#4a1a5c"),"DAMAGE":("#D6E4F0","#1a3a5c"),"YOUR EHP":("#FBE3E3","#7a1a1a"),"UTILITY":("#F5F0E1","#6b5a4a")}
+lv=f"{st[0][1]:.2f}×"; es=f"{st[4][2]:.2f}×"; res=f"{st[7][2]:.2f}×"; sp=f"{st[1][1]:.2f}×"; md=f"{st[2][1]:.2f}×"
+frag=('<div class="legend"><b>Priority:</b> <span class="pri" style="background:#E8D5F0;color:#4a1a5c">ARMY SIZE</span> <span class="pri" style="background:#D6E4F0;color:#1a3a5c">DAMAGE</span> <span class="pri" style="background:#FBE3E3;color:#7a1a1a">YOUR EHP</span> <span class="pri" style="background:#F5F0E1;color:#6b5a4a">UTILITY</span> · <b>P</b> prefix · <b>S</b> suffix — multipliers measured in PoB 1.0 on the finished tree.</div>'
+'<div class="note lvlnote">▸ <b>While levelling:</b> Spirit and minion levels first, then resistances, then Energy Shield once the tree\'s ES block is in (~point 28).</div>'
++slot('Sceptre',[("ARMY SIZE","P","% increased Spirit (up to 38%)","More Spirit = more Excavators"),("DAMAGE","S","+# to Level of all Minion Skills (up to +4)",f"{lv} per level"),("UTILITY","S","% increased Mana Regeneration","Holds E (Ember)")])
++slot('Body Armour',[("ARMY SIZE","P","+# to Spirit",f"+30 = {sp}"),("YOUR EHP","P","+# max Energy Shield / % ES",f"+100 ES = {es}; Ancient Aegis adds 60% body ES"),("YOUR EHP","S","Resistances",f"+30% all = {res}")])
++slot('Helmet',[("DAMAGE","S","+# to Level of all Minion Skills (up to +2)",f"{lv} per level"),("YOUR EHP","P","+# max Energy Shield","Ruinic Helm turns helmet Armour into ES too")])
++slot('Amulet',[("DAMAGE","S","+# to Level of all Minion Skills (up to +3)",f"{lv} per level"),("ARMY SIZE","P","+# to Spirit","Half an Excavator per 30"),("UTILITY","S","% increased Mana Regeneration (up to 69%)","Best mana slot")])
++slot('Belt',[("ARMY SIZE","—","Has 3 Charm Slots (implicit)","+120 Spirit through Sacred Flow — required"),("YOUR EHP","—","Life / Resistances","")])
++slot('Gloves · Boots',[("YOUR EHP","P","+# max Energy Shield",""),("YOUR EHP","S","Resistances",f"{res} for +30% all"),("UTILITY","S","Movement Speed (boots)","")])
++slot('Rings',[("YOUR EHP","S","Resistances",""),("UTILITY","S","% increased Mana Regeneration",""),("UTILITY","S","+Int / +Dex","Covers 157 Int / 20 Dex if attribute nodes fall short")])
++slot('Jewels',[("DAMAGE","P","Minion damage / attack and cast speed",f"40% minion damage = {md}"),("YOUR EHP","P","% maximum Energy Shield","")]))
+open(f'{SRC}/gear_targets_fragment.html','w').write(frag)
+t=open(f'{SRC}/checklist_template.html').read()
+rep=[('<title>MinionGuide — Minion Army Shaman v3.0</title>','<title>MinionGuide — Minion Army Shaman v3.1</title>'),
+('<span class="ver">v3.0 · 2026-12-11 · PoB code v3.0</span>','<span class="ver">v3.1 · 2026-12-11 · PoB code v3.1</span>'),
+('Measured in Path of Building PoE2 1.0 (dev, 2026-12-11) · fan-made','Measured in Path of Building PoE2 1.0 (dev, 2026-12-11) with two 1.0 fixes applied · fan-made')]
+for a,b in rep:
+    if a not in t: print('MISSING',a[:70])
+    t=t.replace(a,b)
+t=re.sub(r'Final tree, 4 levelling checkpoints \(.*?\)[^<]*','Final tree, 4 levelling checkpoints (tree dropdown) and the full gem loadout. Gear is an example — replace it.',t)
+open(f'{SRC}/checklist_template.html','w').write(t)
+import shutil;shutil.copy('/home/claude/work/PoB_code.txt',f'{SRC}/../PoB_code.txt')
+print('ok',len(tree),'phases')

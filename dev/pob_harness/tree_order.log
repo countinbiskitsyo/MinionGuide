@@ -1,0 +1,28 @@
+start score=17.4437 army=18719 ehp=2011
+1	8	57967	Sturdy Mind	score=17.5878	army=21102	ehp=2061	spirit=400	copies=5.70	+30 to maximum Mana / 14% increased Mana Regeneration Rate
+2	10	25429	Grounded in the Earth	score=17.6763	army=23055	ehp=2061	spirit=400	copies=5.70	16% increased Stun Threshold / 16% increased Skill Effect Duration
+3	13	5777	Natural Essence	score=17.7884	army=23453	ehp=2266	spirit=400	copies=5.70	16% increased Armour / 16% increased maximum Energy Shield / 20% increased Elemental Ailment Threshold
+4	22	34553	Emboldening Lead	score=18.1108	army=31454	ehp=2332	spirit=400	copies=5.70	Minions deal 30% increased Damage if you've Hit Recently
+5	27	27491	Heavy Buffer	score=18.3237	army=31454	ehp=2885	spirit=400	copies=5.70	40% increased maximum Energy Shield / 5% of Damage taken bypasses Energy Shield
+6	35	30720	Entropic Incarnation	score=18.5588	army=36709	ehp=3127	spirit=400	copies=5.70	Minions have +13% to Chaos Resistance / Minions Gain 10% of Physical Damage as Chaos Damage
+7	42	1546	Spiral into Depression	score=18.7232	army=36709	ehp=3686	spirit=400	copies=5.70	3% increased Movement Speed / 25% increased Armour / 25% increased maximum Energy Shield
+8	44	8397	Empowering Remains	score=18.7670	army=38353	ehp=3686	spirit=400	copies=5.70	40% increased Spell Damage if a Minion has been killed Recently
+9	46	6898	Guardian of the Wilds	score=18.8065	army=39787	ehp=3697	spirit=400	copies=5.70	Gain 5% of Damage as Extra Damage of a random Element / 10% increased Damage / +5 to Strength and Intelligence
+10	54	47420	Expendable Army	score=18.9763	army=46447	ehp=3753	spirit=400	copies=5.70	Temporary Minion Skills have +2 to Limit of Minions summoned / 20% increased Minion Duration
+11	61	33240	Lord of Horrors	score=19.2434	army=60497	ehp=3763	spirit=400	copies=6.73	12% increased Reservation Efficiency of Minion Skills
+12	65	44299	Enhanced Barrier	score=19.4004	army=60497	ehp=4403	spirit=400	copies=6.73	25% increased maximum Energy Shield / 5% of Maximum Life Converted to Energy Shield
+13	72	48565	Bringer of Order	score=19.5950	army=73072	ehp=4428	spirit=400	copies=6.73	20% increased Damage / Minions deal 20% increased Damage
+14	79	5728	Ancient Aegis	score=19.7554	army=73072	ehp=5199	spirit=400	copies=6.73	60% increased Armour from Equipped Body Armour / 60% increased Energy Shield from Equipped Body Armour
+15	81	31175	Grip of Evil	score=19.7842	army=75203	ehp=5199	spirit=400	copies=6.73	Minions have 40% increased Critical Damage Bonus
+16	83	23078	Holy Protector	score=19.8127	army=77381	ehp=5199	spirit=400	copies=6.73	Minions have 25% increased maximum Life / 10% increased Block chance
+17	91	62230	Patient Barrier	score=19.9381	army=78583	ehp=5803	spirit=400	copies=6.73	50% increased maximum Energy Shield / 20% slower start of Energy Shield Recharge
+18	93	11376	Necrotic Touch	score=19.9656	army=80777	ehp=5803	spirit=400	copies=6.73	Enemies your Undead Minions Critically Hit have 75% reduced Life Regeneration Rate for 4 seconds
+19	97	35560	At your Command	score=20.0190	army=85204	ehp=5803	spirit=400	copies=6.73	Minions deal 10% increased Damage with Command Skills for each different type of Persistent Minion in your Presence
+20	102	26926	Archon of Undeath	score=20.0796	army=90533	ehp=5803	spirit=400	copies=6.73	15% chance to gain Archon of Undeath when you use a Command skill
+21	110	55180	Relentless Fallen	score=20.1696	army=98446	ehp=5839	spirit=400	copies=6.73	3% increased Movement Speed / Minions have 20% increased Movement Speed / Minions have 8% increased Attack and Cast Speed
+22	113	49088	Armed Force	score=20.2105	army=102563	ehp=5839	spirit=400	copies=6.73	Minions deal 30% increased Physical Damage
+23	116	9642	Dampening Shield	score=20.2419	army=102563	ehp=6025	spirit=400	copies=6.73	28% increased maximum Energy Shield / Add 12% of maximum Energy Shield to your Stun Threshold / Add 12% of maximum Energy Shield to your Ailment Threshold
+24	118	2254	Pure Energy	score=20.2629	army=102615	ehp=6149	spirit=400	copies=6.73	30% increased maximum Energy Shield / +10 to Intelligence
+25	122	3215	Melding	score=20.3085	army=99850	ehp=6615	spirit=400	copies=6.73	40% increased maximum Energy Shield / 10% reduced maximum Mana
+26	123	61027	Mana Blessing	score=20.3358	army=102615	ehp=6615	spirit=400	copies=6.73	+20 to maximum Mana / 20% increased Mana Regeneration Rate
+ALLOC 30834,29432,6006,50720,33240,48552,4456,27491,1855,53396,54521,23382,35560,34493,61027,517,19240,17394,57967,49088,30720,3443,22783,4140,8983,2254,7424,47168,17501,15809,11376,59362,36286,33722,54964,31238,14439,38105,57710,41130,14666,31890,59093,28950,47931,50423,44495,48030,38827,11672,14033,59795,49593,8737,40200,21081,62677,16204,95,5728,34553,61525,37974,65328,15885,49256,4725,55888,37594,64370,35535,5777,61983,58646,25429,11679,26926,39037,63469,4061,28022,14548,30979,22331,23078,55180,47420,15358,10156,9065,44733,10320,40783,41511,50104,46358,31175,38103,9642,8397,44299,62230,46554,32474,50816,61722,1546,62523,48565,3041,45530,59376,41838,45885,43979,1433,61842,4345,13855,752,3215,54036,46654,34058,25745,38856,44951,36994,62436,50216,14598,6898,50837

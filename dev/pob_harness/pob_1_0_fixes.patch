@@ -1,0 +1,47 @@
+diff --git a/src/Data/Skills/sup_int.lua b/src/Data/Skills/sup_int.lua
+index 847831f..f03d405 100644
+--- a/src/Data/Skills/sup_int.lua
++++ b/src/Data/Skills/sup_int.lua
+@@ -7436,6 +7436,9 @@ skills["SupportMusterPlayer"] = {
+ 				["support_varied_troops_damage_+%_final_per_different_persistent_ominion"] = {
+ 					mod("MinionModifier", "LIST", { mod = mod("Damage", "MORE", nil, 0, 0, { type = "Multiplier", actor = "parent", var = "PersistentMinionTypes" }) }),
+ 				},
++				["support_undead_minion_damage_+%_final_per_different_persistent_undead_minion"] = {
++					mod("MinionModifier", "LIST", { mod = mod("Damage", "MORE", nil, 0, 0, { type = "Multiplier", actor = "parent", var = "UndeadReviveMinionTypes" }) }),
++				},
+ 			},
+ 			baseFlags = {
+ 			},
+diff --git a/src/Modules/CalcPerform.lua b/src/Modules/CalcPerform.lua
+index 9d8454d..a429a63 100644
+--- a/src/Modules/CalcPerform.lua
++++ b/src/Modules/CalcPerform.lua
+@@ -1167,7 +1167,7 @@ local function initMinionModDB(env, activeSkill)
+ 	minion.modDB:NewMod("ProjectileCount", "BASE", 1, "Base")
+ 	minion.modDB:NewMod("PhysicalHeavyStunBuildup", "MORE", data.monsterConstants["physical_hit_damage_stun_multiplier_+%_final_from_ot"], "Physical Damage")
+ 	minion.modDB:NewMod("EnemyHeavyStunBuildup", "MORE", data.monsterConstants["melee_hit_damage_stun_multiplier_+%_final_from_ot"], "Melee Damage", ModFlag.Melee)
+-	minion.modDB:NewMod("Damage", "MORE", minion.hiddenDamageFixup * 100, "Hidden Level Scaling")
++	minion.modDB:NewMod("Damage", "MORE", minion.hiddenDamageFixup * 100, "Hidden Level Scaling", ModFlag.Attack)
+ 	for _, mod in ipairs(minion.minionData.modList) do
+ 		minion.modDB:AddMod(mod)
+ 	end
+@@ -1353,6 +1353,7 @@ function calcs.perform(env, skipEHP)
+ 	end
+ 
+ 	local minionTypeCount, ammoTypeCount, grenadeTypeCount = 0, 0, 0
++	local undeadType, undeadTypeCount = {}, 0
+ 	local minionCount, minionType, ammoType, grenadeType = { }, { }, { }, { }
+ 	for _, activeSkill in ipairs(env.player.activeSkillList) do
+ 		local skillFlags
+@@ -1471,6 +1472,11 @@ function calcs.perform(env, skipEHP)
+ 			minionType[activeSkill.activeEffect.grantedEffect.id] = true
+ 		end
+ 		env.modDB.multipliers["PersistentMinionTypes"] = minionTypeCount
++		if activeSkill.activeEffect.grantedEffect and activeSkill.skillTypes[SkillType.CreatesUndeadMinion] and activeSkill.skillTypes[SkillType.Persistent] and not activeSkill.skillTypes[SkillType.Buff] then
++			undeadType = undeadType or {}
++			if not undeadType[activeSkill.activeEffect.grantedEffect.id] then undeadType[activeSkill.activeEffect.grantedEffect.id]=true undeadTypeCount=(undeadTypeCount or 0)+1 end
++		end
++		env.modDB.multipliers["UndeadReviveMinionTypes"] = undeadTypeCount or 0
+ 		if activeSkill.skillTypes[SkillType.CrossbowAmmoSkill] and not ammoType[activeSkill.activeEffect.grantedEffect.id] then
+ 			ammoTypeCount = ammoTypeCount + 1
+ 			ammoType[activeSkill.activeEffect.grantedEffect.id] = true
