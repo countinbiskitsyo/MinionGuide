@@ -27,6 +27,8 @@ The page has two tabs: **Build guide** and **Boss guide** (fight-by-fight tactic
 - **PoB code** — opens the Path of Building code with a one-click Copy button (final tree, 4 levelling checkpoints, full gem loadout).
 - **Expand all / Collapse all**, **Hide collected**, and **Sync**.
 
+**New league kit ⤓** (page footer): at the start of a new league or patch, download it and send it to Claude. It holds the full re-evaluation procedure ([dev/LEAGUE_START.md](dev/LEAGUE_START.md)) and a snapshot of the current build.
+
 ## Syncing (optional)
 
 Ticks are saved in your browser automatically. **Sync** also backs them up to your own GitHub account, so they survive clearing your browser and work on other devices: tap **Sync** and paste a GitHub token that has only the `gist` permission. Your ticks are kept in a secret Gist on your account; the token stays in your browser and never goes into this repository.

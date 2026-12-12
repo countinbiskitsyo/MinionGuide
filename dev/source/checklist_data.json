@@ -48,7 +48,8 @@
   "<div class=\"note\">▸ <b>Spirit budget</b> (example gear, 400 Spirit): 6 Brutes 246 → Excavator 54 → Raging Spirits 27 → Swarm 27 → Sniper 26 → Cleric 17 → Warrior 0 = <b>397 of 400</b>. Every extra 41 Spirit = one more Brute.</div>",
   "<div class=\"note alert\">⚠ <b>Path of Building is behind on two 1.0 changes.</b> (1) Muster now counts only Undead kinds — PoB still uses the old rule, so it shows Muster doing nothing. (2) Spectre spells lost their hidden damage bonus — PoB still adds it (~3× too much for spell spectres like the Excavator). This guide's numbers are measured with both fixed.</div>",
   "<div class=\"note\">▸ <b>How the army was chosen:</b> every minion gem got an exhaustive search over the 14 best supports (all 5-gem combinations), ranked by damage per Spirit. Raging Spirits ≫ Ravenous Swarm &gt; Brute &gt; Excavator &gt; Sniper &gt; Vaal Guard. Raging Spirits and the Swarm are one copy each, so the Spirit left over goes into Brutes.</div>",
-  "<div class=\"note\">▸ <b>Gone in 1.0:</b> Bleed I–IV, Brutality III (now Pure Brutality), Cold/Fire/Lightning Penetration (now Elemental Penetration). Meat Shield and Hulking Minions lost on every minion.</div>",
+  "<div class=\"note\">▸ <b>Four buttons, measured:</b> E Ember Fusillade (Raging Spirits), W Pain Offering (+48%), Q Shattering Roar (+10%), Right-click Vulnerability (+12%). Also tested and dropped: every other curse (Despair, Elemental Weakness, Enfeeble, Temporal Chains: +5% at most), Blasphemy to auto-cast the curse (60 Spirit = 1½ fewer Brutes, net −3%), all marks and warcries, Bone and Soul Offering, Detonate Dead, and every Spirit buff (none adds minion damage).</div>",
+  "<div class=\"note\">▸ <b>Gone in 1.0:</b> Bleed I–IV, Brutality III (now Pure Brutality), Cold/Fire/Lightning Penetration (now Elemental Penetration). Meat Shield lost on every minion; Hulking Minions only wins on the free Warrior.</div>",
   "<div class=\"note\">▸ <b>Small \"Lv\" tags</b> = the earliest character level you can use a gem. Skill gems: the level the gem's tier requires (an Uncut Skill Gem of that level must drop first). Supports (~): the area level where that tier of Uncut Support Gem starts dropping (1 / 16 / 33 / 45 / 55 for tiers 1–5, pre-1.0 data — Acts 5–6 may shift it).</div>"
  ],
  "lev": [
@@ -85,141 +86,143 @@
  ],
  "tree": [
   [
-   "<b>1–8</b>",
-   "1–8",
-   "<b>Sturdy Mind</b> — +30 to maximum Mana; 14% increased Mana Regeneration Rate"
+   "<b>1–12</b>",
+   "1–12",
+   "<b>Spiral into Depression</b> — 3% increased Movement Speed; 25% increased Armour; 25% increased maximum Energy Shield<br/><span class=\"sub\">also: Armour and Energy Shield ×5, 6 attribute</span>"
   ],
   [
-   "<b>9–10</b>",
-   "9–10",
-   "<b>Grounded in the Earth</b> — 16% increased Stun Threshold; 16% increased Skill Effect Duration"
+   "<b>13–19</b>",
+   "13–19",
+   "<b>Emboldening Lead</b> — Minions deal 30% increased Damage if you&#x27;ve Hit Recently<br/><span class=\"sub\">also: Spell and Minion Damage ×2, 4 attribute</span>"
   ],
   [
-   "<b>11–13</b>",
-   "11–13",
-   "<b>Natural Essence</b> — 16% increased Armour; 16% increased maximum Energy Shield; 20% increased Elemental Ailment Threshold"
+   "<b>20–21</b>",
+   "20–21",
+   "<b>Natural Essence</b> — 16% increased Armour; 16% increased maximum Energy Shield; 20% increased Elemental Ailment Threshold<br/><span class=\"sub\">also: Armour and Energy Shield</span>"
   ],
   [
-   "<b>14–22</b>",
-   "14–22",
-   "<b>Emboldening Lead</b> — Minions deal 30% increased Damage if you&#x27;ve Hit Recently"
+   "<b>22–26</b>",
+   "22–26",
+   "<b>Heavy Buffer</b> — 40% increased maximum Energy Shield; 5% of Damage taken bypasses Energy Shield<br/><span class=\"sub\">also: Energy Shield ×2, 2 attribute</span>"
   ],
   [
-   "<b>23–27</b>",
-   "23–27",
-   "<b>Heavy Buffer</b> — 40% increased maximum Energy Shield; 5% of Damage taken bypasses Energy Shield"
+   "<b>27–29</b>",
+   "27–29",
+   "<b>Mind Over Matter</b> — All Damage is taken from Mana before Life; 50% less Mana Recovery Rate<br/><span class=\"sub\">also: 2 attribute</span>"
   ],
   [
-   "<b>28–35</b>",
-   "28–35",
-   "<b>Entropic Incarnation</b> — Minions have +13% to Chaos Resistance; Minions Gain 10% of Physical Damage as Chaos Damage"
+   "<b>30–38</b>",
+   "30–38",
+   "<b>Lord of Horrors</b> — 12% increased Reservation Efficiency of Minion Skills<br/><span class=\"sub\">also: Minion Damage ×4, Minion Resistances, 3 attribute</span>"
   ],
   [
-   "<b>36–42</b>",
-   "36–42",
-   "<b>Spiral into Depression</b> — 3% increased Movement Speed; 25% increased Armour; 25% increased maximum Energy Shield"
+   "<b>39–43</b>",
+   "39–43",
+   "<b>Enhanced Barrier</b> — 25% increased maximum Energy Shield; 5% of Maximum Life Converted to Energy Shield<br/><span class=\"sub\">also: Minion Damage, Energy Shield ×2, 1 attribute</span>"
   ],
   [
-   "<b>43–44</b>",
-   "43–44",
-   "<b>Empowering Remains</b> — 40% increased Spell Damage if a Minion has been killed Recently"
+   "<b>44–51</b>",
+   "44–51",
+   "<b>Bringer of Order</b> — 20% increased Damage; Minions deal 20% increased Damage<br/><span class=\"sub\">also: Sentinels ×4, 3 attribute</span>"
   ],
   [
-   "<b>45–46</b>",
-   "45–46",
-   "<b>Guardian of the Wilds</b> — Gain 5% of Damage as Extra Damage of a random Element; 10% increased Damage; +5 to Strength and Intelligence"
+   "<b>52–60</b>",
+   "52–60",
+   "<b>Expendable Army</b> — Temporary Minion Skills have +2 to Limit of Minions summoned; 20% increased Minion Duration<br/><span class=\"sub\">also: Sentinels, Minion Damage ×2, Energy Shield ×4, Minion Damage and Duration</span>"
   ],
   [
-   "<b>47–54</b>",
-   "47–54",
-   "<b>Expendable Army</b> — Temporary Minion Skills have +2 to Limit of Minions summoned; 20% increased Minion Duration"
+   "<b>61–67</b>",
+   "61–67",
+   "<b>Ancient Aegis</b> — 60% increased Armour from Equipped Body Armour; 60% increased Energy Shield from Equipped Body Armour<br/><span class=\"sub\">also: Armour and Energy Shield ×3, 3 attribute</span>"
   ],
   [
-   "<b>55–61</b>",
-   "55–61",
-   "<b>Lord of Horrors</b> — 12% increased Reservation Efficiency of Minion Skills"
+   "<b>68–74</b>",
+   "68–74",
+   "<b>Grip of Evil</b> — Minions have 40% increased Critical Damage Bonus<br/><span class=\"sub\">also: Minion Damage ×3, Minion Critical Damage, 2 attribute</span>"
   ],
   [
-   "<b>62–65</b>",
-   "62–65",
-   "<b>Enhanced Barrier</b> — 25% increased maximum Energy Shield; 5% of Maximum Life Converted to Energy Shield"
+   "<b>75–81</b>",
+   "75–81",
+   "<b>Melding</b> — 40% increased maximum Energy Shield; 10% reduced maximum Mana<br/><span class=\"sub\">also: Energy Shield ×2, 4 attribute</span>"
   ],
   [
-   "<b>66–72</b>",
-   "66–72",
-   "<b>Bringer of Order</b> — 20% increased Damage; Minions deal 20% increased Damage"
+   "<b>82–87</b>",
+   "82–87",
+   "<b>Relentless Fallen</b> — 3% increased Movement Speed; Minions have 20% increased Movement Speed; Minions have 8% increased Attack and Cast Speed<br/><span class=\"sub\">also: Minion Damage, Minion Revive Speed ×2, Minion Life and Minion Revive Speed, 1 attribute</span>"
   ],
   [
-   "<b>73–79</b>",
-   "73–79",
-   "<b>Ancient Aegis</b> — 60% increased Armour from Equipped Body Armour; 60% increased Energy Shield from Equipped Body Armour"
-  ],
-  [
-   "<b>80–81</b>",
-   "80–81",
-   "<b>Grip of Evil</b> — Minions have 40% increased Critical Damage Bonus"
-  ],
-  [
-   "<b>82–83</b>",
-   "82–83",
-   "<b>Holy Protector</b> — Minions have 25% increased maximum Life; 10% increased Block chance"
-  ],
-  [
-   "<b>84–91</b>",
-   "84–91",
-   "<b>Patient Barrier</b> — 50% increased maximum Energy Shield; 20% slower start of Energy Shield Recharge"
+   "<b>88–91</b>",
+   "88–91",
+   "<b>Armed Force</b> — Minions deal 30% increased Physical Damage<br/><span class=\"sub\">also: Minion Damage ×2, Minion Stun Buildup</span>"
   ],
   [
    "<b>92–93</b>",
    "92–93",
-   "<b>Necrotic Touch</b> — Enemies your Undead Minions Critically Hit have 75% reduced Life Regeneration Rate for 4 seconds"
+   "<b>Dampening Shield</b> — 28% increased maximum Energy Shield; Add 12% of maximum Energy Shield to your Stun Threshold; Add 12% of maximum Energy Shield to your Ailment Threshold<br/><span class=\"sub\">also: Stun and Ailment Threshold from Energy Shield</span>"
   ],
   [
-   "<b>94–97</b>",
-   "94–97",
-   "<b>At your Command</b> — Minions deal 10% increased Damage with Command Skills for each different type of Persistent Minion in your Presence"
+   "<b>94–95</b>",
+   "94–95",
+   "<b>Pure Energy</b> — 30% increased maximum Energy Shield; +10 to Intelligence<br/><span class=\"sub\">also: Stun and Ailment Threshold from Energy Shield</span>"
   ],
   [
-   "<b>98–102</b>",
-   "98–102",
-   "<b>Archon of Undeath</b> — 15% chance to gain Archon of Undeath when you use a Command skill"
+   "<b>96–103</b>",
+   "96–103",
+   "<b>Patient Barrier</b> — 50% increased maximum Energy Shield; 20% slower start of Energy Shield Recharge<br/><span class=\"sub\">also: Energy Shield, Intelligence, 5 attribute</span>"
   ],
   [
-   "<b>103–110</b>",
-   "103–110",
-   "<b>Relentless Fallen</b> — 3% increased Movement Speed; Minions have 20% increased Movement Speed; Minions have 8% increased Attack and Cast Speed"
+   "<b>104–105</b>",
+   "104–105",
+   "<b>Necrotised Flesh</b> — Minions have 40% increased maximum Life; Minions have 10% reduced Life Recovery rate<br/><span class=\"sub\">also: Minion Damage</span>"
   ],
   [
-   "<b>111–113</b>",
-   "111–113",
-   "<b>Armed Force</b> — Minions deal 30% increased Physical Damage"
+   "<b>106–106</b>",
+   "106–106",
+   "<b>Silent Guardian</b> — 20% increased Elemental Ailment Threshold; Minions have +20% to all Elemental Resistances"
   ],
   [
-   "<b>114–116</b>",
-   "114–116",
-   "<b>Dampening Shield</b> — 28% increased maximum Energy Shield; Add 12% of maximum Energy Shield to your Stun Threshold; Add 12% of maximum Energy Shield to your Ailment Threshold"
+   "<b>107–109</b>",
+   "107–109",
+   "<b>All Natural</b> — +5% to all Elemental Resistances; 30% increased Elemental Damage<br/><span class=\"sub\">also: Speed with Elemental Skills, Elemental</span>"
   ],
   [
-   "<b>117–118</b>",
-   "117–118",
-   "<b>Pure Energy</b> — 30% increased maximum Energy Shield; +10 to Intelligence"
+   "<b>110–112</b>",
+   "110–112",
+   "<b>Living Death</b> — Minions have +22% to all Elemental Resistances; Minions have +3% to all Maximum Elemental Resistances<br/><span class=\"sub\">also: Minion Resistances ×2</span>"
   ],
   [
-   "<b>119–122</b>",
-   "119–122",
-   "<b>Melding</b> — 40% increased maximum Energy Shield; 10% reduced maximum Mana"
+   "<b>113–116</b>",
+   "113–116",
+   "<b>Holy Protector</b> — Minions have 25% increased maximum Life; 10% increased Block chance<br/><span class=\"sub\">also: Minion Life ×3</span>"
   ],
   [
-   "<b>123</b>",
-   "123",
-   "<b>Mana Blessing</b> — +20 to maximum Mana; 20% increased Mana Regeneration Rate"
+   "<b>117–120</b>",
+   "117–120",
+   "<b>Crystalline Flesh</b> — Minions have +20% to all Elemental Resistances; Minions have +5% to all Maximum Elemental Resistances<br/><span class=\"sub\">also: Minion Stun Buildup, Minion Revive Speed ×2</span>"
+  ],
+  [
+   "<b>121–121</b>",
+   "121–121",
+   "<b>Left Hand of Darkness</b> — Attacks Gain 5% of Damage as extra Chaos Damage; Minions have 20% additional Physical Damage Reduction; Minions have +23% to Chaos Resistance"
+  ],
+  [
+   "<b>122–122</b>",
+   "122–122",
+   "<b>Dead can Dance</b> — Minions have 25% increased maximum Life; Minions have 25% increased Evasion Rating"
+  ],
+  [
+   "<b>123–123</b>",
+   "123–123",
+   "<b>Small nodes</b> — Minion Life and Chaos Resistance"
   ]
  ],
  "treeNotes": [
-  "<div class=\"note alert\">⚠ <b>Attribute nodes:</b> the first <span class=\"aI\">26 → Int</span>, the next <span class=\"aD\">3 → Dex</span>, the rest <span class=\"aS\">Str</span>. Your gems need 157 Int and 20 Dex.</div>",
-  "<div class=\"note\">▸ Order is measured: each step takes the notable with the best gain per point (army damage × Effective HP, with Raging Spirits limited by your mana regeneration). Final: <b>4,955 ES, 1,554 Life, 400 Spirit, 47 mana/s</b>. Left out on purpose: <b>Mind Over Matter</b> (halves the mana Raging Spirits need) and <b>Gigantic Following</b> (+8% damage for 2 fewer Brutes).</div>"
+  "<div class=\"note alert\">⚠ <b>Attribute nodes:</b> the first <span class=\"aI\">26 → Int</span>, the next <span class=\"aD\">1 → Dex</span>, the rest <span class=\"aS\">Str</span>. Your gems need 157 Int and 10 Dex.</div>",
+  "<div class=\"note\">▸ <b>How this tree was found:</b> a first pass took notables in order of gain per point; then a search removed each notable (with the path that only led to it) and refilled the freed points with whatever scored best — every notable, keystone and ~2,000 relevant small nodes within 8 points — keeping a swap only if army damage × your Effective HP × √(minion Effective HP) went up, until a full pass found nothing. Many notables lost to plain minion-damage and Energy Shield small nodes. Final: <b>5,182 ES, 1,544 Life, 400 Spirit</b>. The phase order is the best gain-per-point order through the final tree.</div>",
+  "<div class=\"note\">▸ <b>Minion survival (new in v3.6):</b> the earlier trees scored minion defence as 0, so the Brutes had 3,143 EHP and 8% fire resistance — they die in endgame maps, and a dead minion does no damage. Seven minion-defence notables (<b>Necrotised Flesh, Holy Protector, Dead can Dance, Living Death, Silent Guardian, Crystalline Flesh, Left Hand of Darkness</b>) replace Insightfulness and some ES nodes: Brute EHP <b>18,272</b> (×5.8), fire res 83%, chaos 30%; Raging Spirits 3,827 EHP (×5.8). Cost: about −15% army damage on paper and −11% of your EHP. Weighting minion EHP higher only kept trading your own ES away, so this is the balanced point.</div>",
+  "<div class=\"note\">▸ <b>Notables PoB can't measure</b> (checked by hand): <b>Gravedigger</b> (1 pt off the tree, revive 15% faster + 2% Life per revive) and <b>Restless Dead</b> (2 pts, revive 25% faster) — take them if Brutes still die often, in place of the last small ES nodes. Skipped: <b>Hidden Hand / Endless Dance</b> (Puppet Master stacks only from Command skills — your one command has a 3 s cooldown), <b>Archon of Undeath</b> (15% chance per command), <b>Lust for Sacrifice</b> (needs two Offerings = a 5th button), <b>Commanding Rage</b> (11 pts away, needs Rage), <b>Necrotic Touch</b> (only stops enemy regeneration).</div>"
  ],
  "gear": "<div class=\"note\">▸ <b>Optional unique upgrades</b> (none required): <b>Elevore</b> helmet (+1–2 charm slots = +40–80 Spirit), <b>Enfolding Dawn</b> body (+100 Spirit), <b>Sacrosanctum</b> body (+1–2 Raging Spirit limit), <b>Carrion Call</b> focus (minions get your resistances), <b>Thunderstep</b> boots (20–30% Undead reservation efficiency), <b>Matsya</b> staff (all skills reserve 50% less Spirit — but you lose the sceptre).</div><div class=\"note\">▸ <b>Belt:</b> must have <b>3 charm slots</b> — Sacred Flow turns each empty one into +40 Spirit.</div><div class=\"note\">▸ <b>+Minion levels</b> roll on Sceptre (up to +4), Amulet (+3) and Helmet (+2): 1.14× army each level. <b>Flat Spirit</b> rolls on Body Armour and Amulet; <b>% Spirit</b> (up to 38%) on the Sceptre.</div>",
- "rot": "<div class=\"section-body\"><p class=\"sub\" style=\"margin-top:0\">Buttons: <b>E</b> Ember Fusillade (hold) · <b>W</b> Pain Offering · <b>R</b> Detonate Dead · <b>Q</b> Shattering Roar · <b>Right-click</b> Vulnerability. Space stays your dodge-roll.</p>\n<div class=\"two\"><div><b>Mapping — 2–3 buttons</b><ol><li><b>Hold E</b> while you move — Ember Fusillade spawns Raging Spirits (up to 12, no corpses).</li><li><b>W</b> — Pain Offering on packs: +47% army damage.</li><li><b>R</b> — Detonate Dead on corpse piles (optional).</li></ol></div>\n<div><b>Bossing — all 5</b><ol><li><b>Q + W</b> to open — Intimidate (+10%) and Pain Offering.</li><li><b>Right-click</b> — Vulnerability (+12%).</li><li><b>Hold E</b> — keeps your Raging Spirits on the boss; there are no corpses to fight over any more.</li><li><b>R</b> once minions or adds leave corpses.</li></ol><p style=\"margin:4px 0 0\">Too much at once? Drop Vulnerability first, then Detonate Dead.</p></div></div>\n<div class=\"note alert\">⚠ <b>Mana:</b> Ember costs 37 mana per cast; each cast spawns 2 that live 7.9 s, so about 0.8 casts per second keeps all 12 up. The tree regenerates 47/s — get mana regeneration on rings and amulet (amulet rolls up to 69%) so you can hold E.</div>\n<div class=\"note\">▸ <b>Staying alive:</b> Energy Shield is your main pool (4,955). Let the Brutes walk in first — they are your front line; the Raging Spirits ignore aggro and can't be targeted.</div></div>",
- "stat": "<div class=\"section-body\"><div class=\"two\"><div><b>Army damage</b><ol><li>+1 to Level of all Minion Skills — 1.14×</li><li>Minions deal 40% increased Damage — 1.09×</li><li>+30 to Spirit — 1.05×</li><li>Minions have 10% increased Attack and Cast Speed — 1.07×</li></ol></div><div><b>Survivability (EHP)</b><ol><li>+30% to all Elemental Resistances — 1.23×</li><li>+100 to maximum Energy Shield — 1.10×</li><li>+30% to Chaos Resistance — 1.07×</li><li>40% increased maximum Energy Shield — 1.05×</li><li>+100 to Strength — 1.04×</li><li>+100 to maximum Life — 1.02×</li></ol></div></div>\n<div class=\"note\">▸ <b>+30 Spirit</b> is half an Excavator: 1.08× now, a whole extra Excavator every 54 Spirit. <b>Minion maximum Life: 0 in PoB</b> (it can't measure minion deaths) — still useful if minions die often.</div>\n<div class=\"note\">▸ Measured in PoB 1.0 on the finished tree with the example gear: Spirit 400, ES 4,955, Life 1,554, EHP 6,224. The example gear has low resistances, so absolute EHP is low; the ranking holds.</div></div>"
+ "rot": "<div class=\"section-body\"><p class=\"sub\" style=\"margin-top:0\">Four buttons: <b>E</b> Ember Fusillade (hold) · <b>W</b> Pain Offering · <b>Q</b> Shattering Roar · <b>Right-click</b> Vulnerability. Space stays your dodge-roll. Everything else runs by itself.</p>\n<div class=\"two\"><div><b>Mapping — 2 buttons</b><ol><li><b>Hold E</b> while you move — every cast spawns 2 Raging Spirits (up to 12, no corpses).</li><li><b>W</b> — Pain Offering on packs: +48% army damage.</li></ol></div>\n<div><b>Bossing — all 4</b><ol><li><b>Q + W</b> to open — Intimidate (+10%) and Pain Offering.</li><li><b>Right-click</b> — Vulnerability (+12%).</li><li><b>Hold E</b> — keeps the spirits on the boss.</li><li>Refresh <b>W</b> and <b>Q</b> when they drop.</li></ol></div></div>\n<div class=\"note\">▸ <b>Mana is not a problem:</b> keep Ember Fusillade at gem level 5 (6 mana per cast). About 1.0 casts a second keeps all 12 spirits up; you regenerate 14 mana a second.</div>\n<div class=\"note\">▸ <b>Staying alive:</b> Energy Shield is your main pool (5,182). Let the Brutes walk in first — they are your front line (18,272 EHP each); Raging Spirits and swarms can't be targeted.</div></div>",
+ "stat": "<div class=\"section-body\"><div class=\"two\"><div><b>Army damage</b><ol><li>+1 to Level of all Minion Skills — 1.14×</li><li>Minions deal 40% increased Damage — 1.09×</li><li>+30 to Spirit — 1.05×</li><li>Minions have 10% increased Attack and Cast Speed — 1.07×</li></ol></div><div><b>Survivability (EHP)</b><ol><li>+30% to all Elemental Resistances — 1.25×</li><li>+100 to maximum Energy Shield — 1.09×</li><li>+30% to Chaos Resistance — 1.06×</li><li>40% increased maximum Energy Shield — 1.05×</li><li>+100 to Strength — 1.04×</li><li>+100 to maximum Life — 1.02×</li></ol></div></div>\n<div class=\"note\">▸ <b>+30 Spirit</b> is half an Excavator: 1.08× now, a whole extra Excavator every 54 Spirit. <b>Minion Life and resistances</b> don't show in army damage (PoB can't count deaths) — the tree already covers minion defence; gear needs none.</div>\n<div class=\"note\">▸ Measured in PoB 1.0 on the finished tree with the example gear: Spirit 400, ES 5,182, Life 1,544, EHP 7,385. The example gear has low resistances, so absolute EHP is low; the ranking holds.</div></div>"
 }

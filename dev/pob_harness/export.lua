@@ -14,7 +14,7 @@ for ci,cp in ipairs(CPS) do cp[2]=cp[1]
  setClass("Druid","Shaman",cp[3])
  local s=B.spec local k=0
  for _,o in ipairs(ORDER) do if o[1]<=cp[2] then local n=s.nodes[o[3]] if n and not n.alloc then s:AllocNode(n,n.path) end
-  for id,nn in pairs(s.allocNodes) do if nn.isAttribute and not nn._set then k=k+1 nn._set=true s:SwitchAttributeNode(id,k<=(NINT or 25) and 3 or (k<=(NINT or 25)+3 and 2 or 1)) end end
+  for id,nn in pairs(s.allocNodes) do if nn.isAttribute and not nn._set then k=k+1 nn._set=true s:SwitchAttributeNode(id,k<=(NINT or 25) and 3 or (k<=(NINT or 25)+(NDEX or 3) and 2 or 1)) end end
   s:BuildAllDependsAndPaths() end end
  s.title=cp[4]
  local o=calc()

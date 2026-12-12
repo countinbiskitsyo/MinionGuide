@@ -12,7 +12,7 @@ B.mainSocketGroup=Gi
 local function score()
  B.mainSocketGroup=RGi local orr=calc() local mr=orr.Minion or {}
  local rdps=math.max(mr.TotalDPS or 0,mr.CombinedDPS or 0)
- local casts=math.min(2.5,(orr.ManaRegenRecovery or 0)/37)
+ local casts=math.min(2.5,(orr.ManaRegenRecovery or 0)/(EMBERCOST or 6))
  local alive=math.min(orr.ActiveMinionLimit or 10, 2*casts*(orr.Duration or 5))
  B.mainSocketGroup=Gi
  local o=calc() local m=o.Minion or {}

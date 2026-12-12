@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>MinionGuide — Minion Army Shaman v3.3</title>
+<title>MinionGuide — Minion Army Shaman v3.6</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
@@ -176,7 +176,7 @@ body.boss #hideBtn,body.boss .total{display:none}
   <header class="hero">
     <h1>Minion Army Druid — Shaman</h1>
     <p>Path of Exile 2 1.0 guide and checklist. Tick each gem, support, ascendancy point and tree phase as you get it.</p>
-    <span class="ver">v3.3 · 2026-12-11 · PoB code v3.1</span>
+    <span class="ver">v3.6 · 2026-12-12 · PoB code v3.4</span>
     <div class="total"><div class="label"><span id="totText">Collected 0 of 0</span><span id="totPct">0%</span></div><div class="bar"><i id="totBar"></i></div></div>
   </header>
   <div class="tabs" role="tablist" aria-label="Guide"><button type="button" role="tab" id="tabBuild" aria-selected="true" aria-controls="main">Build guide</button><button type="button" role="tab" id="tabBoss" aria-selected="false" aria-controls="bossMain" data-tip="Fight-by-fight boss tactics for this build.">Boss guide</button></div>
@@ -199,6 +199,7 @@ __BOSS__
   </main>
   <div class="foot">
     <p>Measured in Path of Building PoE2 1.0 (dev, 2026-12-11) with two 1.0 fixes applied · fan-made, not affiliated with Grinding Gear Games</p>
+    <button class="tog" id="kitBtn" type="button" data-tip="Starting a new league or patch? Download this file and send it to Claude: it holds the full re-evaluation procedure plus a snapshot of the current build.">New league kit ⤓</button>
     <button class="danger" id="resetBtn" type="button">Clear all ticks</button>
   </div>
 </div>
@@ -320,6 +321,26 @@ main.addEventListener('click',e=>{const b=e.target.closest('[role=checkbox][data
   changed();});
 const hideBtn=document.getElementById('hideBtn');
 hideBtn.addEventListener('click',()=>{const on=hideBtn.getAttribute('aria-pressed')!=='true'; hideBtn.setAttribute('aria-pressed',on); document.body.classList.toggle('hide-done',on); hideBtn.textContent=on?'Show all':'Hide collected';});
+
+document.getElementById('kitBtn').addEventListener('click',()=>{
+  const tx=h=>String(h||'').replace(/<br\s*\/?>/gi,'\n').replace(/<[^>]+>/g,'').replace(/&amp;/g,'&').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&#x27;|&#39;/g,"'").replace(/&quot;/g,'"').replace(/[ \t]+/g,' ').trim();
+  const ver=(document.querySelector('.ver')||{}).textContent||'';
+  const L=[];
+  L.push('# MinionGuide — New league kit','','Generated '+new Date().toISOString().slice(0,10)+' from the guide page ('+ver.trim()+').','Site: https://countinbiskitsyo.github.io/MinionGuide/ · Repo: https://github.com/countinbiskitsyo/MinionGuide','');
+  L.push('Hi Claude — a new league/patch has started. Follow the procedure below, starting from scratch. The current build is attached only as a reference point to beat, not as something to keep.','','---','',D.league||'','---','','# Snapshot of the current build (reference only)','');
+  L.push('## '+document.querySelector('header h1').textContent,'');
+  L.push('### Gems (skill · Spirit · supports)');
+  (D.gems||[]).forEach(g=>{L.push('- **'+g.name+'**'+(g.spirit?' ('+g.spirit+' Spirit)':'')+(g.sub?' — '+tx(g.sub):''));
+    if(g.sup&&g.sup.length) L.push('  - supports: '+g.sup.map(s=>s[0]).join(', '));
+    if(g.note) L.push('  - '+tx(g.note));});
+  L.push('','### Ascendancy order'); (D.asc||[]).forEach(a=>L.push('- '+tx(a[1]).replace(/\n/g,' ')+' — '+tx(a[2])));
+  L.push('','### Passive tree phases'); (D.tree||[]).forEach(r=>L.push('- '+tx(r[1])+': '+tx(r[2]).replace(/\n/g,' ')));
+  L.push('','### Notes'); [].concat(D.gemNotes||[],D.treeNotes||[],D.ascNotes||[]).forEach(n=>L.push('- '+tx(n)));
+  L.push('','### PoB code (previous league)','','```',D.pob||'','```','');
+  const n=Object.values(checks).filter(Boolean).length; L.push('Checklist progress when exported: '+n+' ticks.');
+  const blob=new Blob([L.join('\n')],{type:'text/markdown'}); const a=document.createElement('a');
+  a.href=URL.createObjectURL(blob); a.download='MinionGuide_new_league_kit.md'; document.body.appendChild(a); a.click(); a.remove(); setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+});
 const resetBtn=document.getElementById('resetBtn'); let armed=null;
 resetBtn.addEventListener('click',()=>{ if(!armed){resetBtn.classList.add('arm'); resetBtn.textContent='Click again to clear every tick'; armed=setTimeout(()=>{armed=null;resetBtn.classList.remove('arm');resetBtn.textContent='Clear all ticks';},4000); return;}
   clearTimeout(armed); armed=null; resetBtn.classList.remove('arm'); resetBtn.textContent='Clear all ticks'; checks={}; changed(); });

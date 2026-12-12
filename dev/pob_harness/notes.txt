@@ -1,4 +1,4 @@
-MinionGuide v3.1 - Druid / Shaman mass summoner (PoE2 1.0)
+MinionGuide v3.4 - Druid / Shaman mass summoner (PoE2 1.0)
 Measured in PoB-PoE2 dev (2026-12-11) with two local 1.0 fixes:
  1) Muster counts Undead kinds (PoB still uses the old stat).
  2) Spectre hidden damage scaling applies to attacks only (1.0 bugfix) - PoB overstates spell spectres ~3x.
@@ -6,7 +6,7 @@ Gear here is an EXAMPLE (sceptre, robe, amulet, 3-charm-slot belt) - replace wit
 
 Army: 6x Skeletal Brute, Raging Spirits (spawned by casting Ember Fusillade), Ravenous Swarm,
 1x Zealous Excavator (Muster kind), Skeletal Sniper, Skeletal Warrior (sceptre), Skeletal Cleric.
-Buttons: E hold Ember Fusillade - W Pain Offering - R Detonate Dead - Q Shattering Roar - Right-click Vulnerability.
+Buttons (4): E hold Ember Fusillade (gem level 5) - W Pain Offering - Q Shattering Roar - Right-click Vulnerability.
 Ascendancy: Sacred Flow > Reactive Growth > Avatar of Evolution > Turning of the Seasons. Keep charm slots EMPTY.
-Attribute nodes: first 26 Int, next 3 Dex, rest Str.
+Attribute nodes: first 20 Int, next 1 Dex, rest Str.
 Tree dropdown: 4 levelling checkpoints + final.

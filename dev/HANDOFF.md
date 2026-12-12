@@ -1,12 +1,16 @@
 # MinionGuide — HANDOFF (read this first)
 
-## ▶ START HERE — current state (2026-12-11)
+## ▶ START HERE — current state (2026-12-12)
 
 **Repository:** https://github.com/countinbiskitsyo/MinionGuide (public) · **Live site:** https://countinbiskitsyo.github.io/MinionGuide/
 **Session start:** `git clone https://github.com/countinbiskitsyo/MinionGuide`, read this file, rebuild with `python3 dev/source/build_index.py`.
 Ask which version the site shows before assuming earlier zips were uploaded.
 
-**Current versions:** Guide **v3.3** (PoE2 1.0, Druid / Shaman; the Boss guide is now a TAB inside index.html) · PoB code **v3.1**.
+**Current versions:** Guide **v3.6** (PoE2 1.0, Druid / Shaman; the Boss guide is now a TAB inside index.html) · PoB code **v3.4**.
+
+**NEW LEAGUE / NEW PATCH:** follow `dev/LEAGUE_START.md` step by step (full re-evaluation: class, army, supports, buttons, tree incl.
+minion survival and notables PoB can't measure). Adam's page has a **New league kit ⤓** button (page footer, next to Clear all ticks) that
+downloads that procedure plus a snapshot of the current build and PoB code — he sends it at the start of each league.
 
 **Delivery rules (user's):** every delivery bumps the version; one zip per guide with ONLY changed files laid out like the repo root;
 one zip `MinionBuildGuide_v3_##.zip` (folder inside = zip name) — since v3.2 the Boss guide is part of the same page, so there is
@@ -15,7 +19,7 @@ Desktop only (~2560 px). Cinzel + Crimson Pro, calm colours. Boss tactics only i
 End every chat reply with a horizontal rule + "▶ **NEXT (you):** …" line (user preference).
 
 **The user:** goes by Adam. 1.0 goal: the most efficient MASS summoner — many minions, lots of Spirit, survivability. Not tied to a class.
-Chose **Druid / Shaman** for 1.0 (2026-12-11) after the measured class comparison below. Keys: E spam, W, R, Q, Right-click; Space = dodge.
+Chose **Druid / Shaman** for 1.0 (2026-12-11) after the measured class comparison below. HARD RULE: at most 4 buttons (E Ember, W Pain Offering, Q Shattering Roar, Right-click Vulnerability); Space = dodge.
 Wants a CORPSE-FREE spam skill → solved: Raging Spirits spawned by Ember Fusillade.
 
 **Class comparison (PoB 1.0, identical gear, only the ascendancy node changes; baseline Spirit 280, EHP 2,612):**
@@ -655,3 +659,40 @@ Small muted "Lv N" tag on each skill / support chip (gems.json: gem field "lv", 
 Skill gems: character level required at gem level = tier (PoB levels[tier].levelRequirement; Bind Spectre tier 7 → 22, Brute/Cleric 13 → 52).
 Supports: "~Lv" = area level where that Uncut Support Gem tier starts dropping, 1/16/33/45/55 for tiers 1–5 (pre-1.0 community data,
 re-check for the 6-act campaign). After regenerating gems.json with make_guide.py, run dev/pob_harness/add_levels.py.
+
+## v3.4 + PoB code v3.2 (2026-12-12) — 4 buttons, full skill/Spirit-gem survey, Mind Over Matter back
+User: no Witch carry-overs, ≤4 buttons. Surveyed ALL 586 skill gems (allgems via PoB); measured every curse (cast and in Blasphemy),
+every Tier>0 Spirit buff, offerings, warcries and marks against the army (cand.lua; +500 Spirit headroom, cost converted to lost Brutes).
+Results: Pain Offering +49%, Vulnerability +12%, Intimidate (Q) +10%, Sniper's Mark +4%; other curses ≤ +5%; Blasphemy+Vuln +7% but
+60 Spirit → net −3%; NO Spirit buff adds minion damage (defensive ones like Barkskin/Time of Need aren't modelled by PoB; Ghost Dance scales
+with evasion — not for us). Detonate Dead dropped → 4 buttons. Ember Fusillade kept at GEM LEVEL 5 = 6 mana/cast (37 at lvl 20) — cheapest
+fire spell per cast of 12; mana no longer limits Raging Spirits, so the tree re-run (treeopt4, EMBERCOST 6) took Mind Over Matter again.
+Warrior supports re-searched exhaustively (free Spirit): Muster, FF II, Hulking Minions, Pure Brutality, Heavy Swing (4,239 vs 3,825).
+Numbers: army 126,810 (−5% vs v3.3), EHP 8,238 (+32%), ES 5,961, Life 1,546, Spirit 397/400,
+mana regen 17.3/s (MoM halves it; RS needs ~6/s). Raging Spirits 12 alive, 6.3 s. Attribute nodes: first 20 Int, next 1 Dex, rest Str.
+Not checked: Raise Zombie / Unearth / Tame Beast (buttons or corpse-based); Sacrifice, Cast on Minion Death automation ideas.
+Generation order: report2.lua → export.lua → make_guide.py (env NINT, NDEX) → add_levels.py → build_index.py.
+
+## v3.5 + PoB code v3.3 (2026-12-12) — exhaustive tree search
+treeswap2.lua: hill-climb from a greedy tree. For each allocated notable/keystone: dealloc it, prune dangling non-notable leaves,
+refill freed points greedily (candidates: all notables/keystones + ~2,000 non-attribute small nodes with minion/Spirit/ES/Life/res/mana/
+reservation/armour/recovery text, path ≤ 8) using PoB's getMiscCalculator (addNodes override; ~20× faster than full recalcs; same picks).
+Accept only if full score ln(army)+ln(EHP) rises; repeat passes until none improves. Two runs: from tree G (A2) and tree F (B2).
+A2 (chosen): army 152,781 (+20% vs v3.4) and EHP 8,310 (+1%) — better on both. B2: +23% army, −5% EHP.
+Many notables replaced by small minion-damage / ES nodes. order.lua re-sequences the final node set into a levelling order (best
+gain/point within the set); make_guide.py groups small nodes into the next notable's phase (20 phases). Attribute nodes: first 24 Int.
+Known quirk: treeswap's restore() can drop attribute overrides, so its logged FINAL score is slightly low — always re-measure via final.lua.
+
+## v3.6 + PoB code v3.4 (2026-12-12) — minion survival + league-start procedure
+Audit (audit.lua): every minion-defence notable scored exactly 0 in v3.5 because the score had no minion-survival term; Brutes had
+3,143 EHP and 8% fire res. PoB can't model: Gravedigger, Restless Dead (revive speed), Hidden Hand / Endless Dance (Puppet Master,
+Command-skill stacks), Archon of Undeath (partial), Lust for Sacrifice (needs 2 Offerings), Commanding Rage, Necrotic Touch, Embrace the Night.
+treeswap3.lua: score + WMIN·ln(Brute minion TotalEHP). Runs WMIN 0.5 / 1 from A2 kept trading player ES away for more minion EHP
+(army 106k, EHP 6.4k, minion EHP 35–45k) — rejected. Chosen A3 = A2 + first accepted swap only (treeswap3s.lua STOP1 dumps it):
+−Insightfulness, +Necrotised Flesh, Holy Protector, Dead can Dance, Living Death, Silent Guardian, Crystalline Flesh, Left Hand of Darkness.
+Numbers: army 129,857 (−15% vs v3.5), EHP 7,384 (−11%), ES 5,182, Life 1,544, Spirit 397/400, Brute EHP 18,272 (×5.8), fire res 83%,
+chaos 30%, Raging Spirits EHP 3,827 (×5.8). Attribute nodes: first 26 Int, next 1 Dex, rest Str. 26 phases. tree_order.log = orderA3.log.
+Manual verdicts in the tree notes: Gravedigger/Restless Dead optional swaps; the rest skipped.
+report2.lua now writes R.minion (BruteEHP, BruteLife, BruteFire, BruteChaos, RSEHP). make_guide.py reads TREELOG env (default orderA3).
+dev/LEAGUE_START.md: permanent procedure for Claude. Page: "New league kit ⤓" button builds a Markdown file client-side
+(LEAGUE_START.md embedded via build_index.py as D.league + gems, ascendancy, tree phases, notes, PoB code, tick count).
