@@ -12,7 +12,8 @@
     null,
     null,
     null,
-    "More damage for each different kind of reviving Undead minion — you run 5 kinds (Brute, Sniper, Warrior, Cleric, spectre): 1.35×. Gem tier 3: cut it from an Uncut Support Gem of level 3+."
+    "More damage for each different kind of reviving Undead minion — you run 5 kinds (Brute, Sniper, Warrior, Cleric, spectre): 1.35×. Gem tier 3: cut it from an Uncut Support Gem of level 3+.",
+    "~Lv 33"
    ],
    [
     "Feeding Frenzy II",
@@ -20,7 +21,8 @@
     null,
     null,
     null,
-    "35% more minion damage; they take 30% more damage. In every minion's best measured set. Gem tier 4: cut it from an Uncut Support Gem of level 4+. Until then: Feeding Frenzy I."
+    "35% more minion damage; they take 30% more damage. In every minion's best measured set. Gem tier 4: cut it from an Uncut Support Gem of level 4+. Until then: Feeding Frenzy I.",
+    "~Lv 45"
    ],
    [
     "Pure Brutality",
@@ -28,7 +30,8 @@
     null,
     null,
     null,
-    "Gain extra Physical damage, less elemental (the 1.0 name of Brutality III). Gem tier 5: cut it from an Uncut Support Gem of level 5+. Until then: Brutality II (or I)."
+    "Gain extra Physical damage, less elemental (the 1.0 name of Brutality III). Gem tier 5: cut it from an Uncut Support Gem of level 5+. Until then: Brutality II (or I).",
+    "~Lv 55"
    ],
    [
     "Heavy Swing",
@@ -36,7 +39,8 @@
     null,
     null,
     null,
-    "Slower, much harder melee hits — a net gain for the Brute and the swarms. Gem tier 4: cut it from an Uncut Support Gem of level 4+."
+    "Slower, much harder melee hits — a net gain for the Brute and the swarms. Gem tier 4: cut it from an Uncut Support Gem of level 4+.",
+    "~Lv 45"
    ],
    [
     "Heft",
@@ -44,10 +48,12 @@
     null,
     null,
     null,
-    "Raises the maximum damage of physical hits. Gem tier 5: cut it from an Uncut Support Gem of level 5+."
+    "Raises the maximum damage of physical hits. Gem tier 5: cut it from an Uncut Support Gem of level 5+.",
+    "~Lv 55"
    ]
   ],
-  "note": "8,718 DPS each, 52,309 for all 6 (41 Spirit each) — the best Spirit-for-damage minion you can stack in 1.0 (exhaustive support search). Every spare 41 Spirit = one more Brute. Their command (Q) has a 3 s cooldown: Intimidate = +10% army damage. Gem tier 13."
+  "note": "8,718 DPS each, 52,309 for all 6 (41 Spirit each) — the best Spirit-for-damage minion you can stack in 1.0 (exhaustive support search). Every spare 41 Spirit = one more Brute. Their command (Q) has a 3 s cooldown: Intimidate = +10% army damage. Gem tier 13.",
+  "lv": "Lv 52"
  },
  {
   "key": "gem1:skill:Raging Spirits",
@@ -62,7 +68,8 @@
     null,
     null,
     null,
-    "35% more minion damage; they take 30% more damage. In every minion's best measured set. Gem tier 4: cut it from an Uncut Support Gem of level 4+. Until then: Feeding Frenzy I."
+    "35% more minion damage; they take 30% more damage. In every minion's best measured set. Gem tier 4: cut it from an Uncut Support Gem of level 4+. Until then: Feeding Frenzy I.",
+    "~Lv 45"
    ],
    [
     "Muster",
@@ -70,7 +77,8 @@
     null,
     null,
     null,
-    "More damage for each different kind of reviving Undead minion — you run 5 kinds (Brute, Sniper, Warrior, Cleric, spectre): 1.35×. Gem tier 3: cut it from an Uncut Support Gem of level 3+."
+    "More damage for each different kind of reviving Undead minion — you run 5 kinds (Brute, Sniper, Warrior, Cleric, spectre): 1.35×. Gem tier 3: cut it from an Uncut Support Gem of level 3+.",
+    "~Lv 33"
    ],
    [
     "Elemental Penetration",
@@ -78,7 +86,8 @@
     null,
     null,
     null,
-    "Hits penetrate elemental resistances (replaces the old Fire/Cold/Lightning Penetration gems)."
+    "Hits penetrate elemental resistances (replaces the old Fire/Cold/Lightning Penetration gems).",
+    "~Lv 16"
    ],
    [
     "Fire Attunement",
@@ -86,7 +95,8 @@
     null,
     null,
     null,
-    "Extra Fire damage for a fire-converting minion. Gem tier 1: cut it from an Uncut Support Gem of level 1+."
+    "Extra Fire damage for a fire-converting minion. Gem tier 1: cut it from an Uncut Support Gem of level 1+.",
+    "~Lv 1"
    ],
    [
     "Elemental Armament II",
@@ -94,10 +104,12 @@
     null,
     null,
     null,
-    "More elemental attack damage — the spirits' hits are mostly fire. Gem tier 2: cut it from an Uncut Support Gem of level 2+. Until then: Elemental Armament I."
+    "More elemental attack damage — the spirits' hits are mostly fire. Gem tier 2: cut it from an Uncut Support Gem of level 2+. Until then: Elemental Armament I.",
+    "~Lv 16"
    ]
   ],
-  "note": "Each fire spell you cast spawns up to 2. Limit 12, 7.9 s each (the tree adds +2 limit and duration). 4,555 DPS per spirit → about 54,658 with 12.0 alive at your mana regeneration — your best damage per Spirit by far. Gem tier 4."
+  "note": "Each fire spell you cast spawns up to 2. Limit 12, 7.9 s each (the tree adds +2 limit and duration). 4,555 DPS per spirit → about 54,658 with 12.0 alive at your mana regeneration — your best damage per Spirit by far. Gem tier 4.",
+  "lv": "Lv 10"
  },
  {
   "key": "gem2:skill:Ember Fusillade",
@@ -106,7 +118,8 @@
   "spirit": null,
   "sub": "your spam button (E) — feeds Raging Spirits",
   "sup": [],
-  "note": "Fire spell, 37 mana per cast. Hold it: every cast spawns 2 Raging Spirits. Mana regeneration, not cast speed, is what limits you. Gem tier 5."
+  "note": "Fire spell, 37 mana per cast. Hold it: every cast spawns 2 Raging Spirits. Mana regeneration, not cast speed, is what limits you. Gem tier 5.",
+  "lv": "Lv 14"
  },
  {
   "key": "gem4:skill:Ravenous Swarm",
@@ -121,7 +134,8 @@
     null,
     null,
     null,
-    "35% more minion damage; they take 30% more damage. In every minion's best measured set. Gem tier 4: cut it from an Uncut Support Gem of level 4+. Until then: Feeding Frenzy I."
+    "35% more minion damage; they take 30% more damage. In every minion's best measured set. Gem tier 4: cut it from an Uncut Support Gem of level 4+. Until then: Feeding Frenzy I.",
+    "~Lv 45"
    ],
    [
     "Concentrated Area",
@@ -129,7 +143,8 @@
     null,
     null,
     null,
-    "Smaller area, more area damage — the hit is an area explosion. Gem tier 1: cut it from an Uncut Support Gem of level 1+."
+    "Smaller area, more area damage — the hit is an area explosion. Gem tier 1: cut it from an Uncut Support Gem of level 1+.",
+    "~Lv 1"
    ],
    [
     "Heavy Swing",
@@ -137,7 +152,8 @@
     null,
     null,
     null,
-    "Slower, much harder melee hits — a net gain for the Brute and the swarms. Gem tier 4: cut it from an Uncut Support Gem of level 4+."
+    "Slower, much harder melee hits — a net gain for the Brute and the swarms. Gem tier 4: cut it from an Uncut Support Gem of level 4+.",
+    "~Lv 45"
    ],
    [
     "Heft",
@@ -145,7 +161,8 @@
     null,
     null,
     null,
-    "Raises the maximum damage of physical hits. Gem tier 5: cut it from an Uncut Support Gem of level 5+."
+    "Raises the maximum damage of physical hits. Gem tier 5: cut it from an Uncut Support Gem of level 5+.",
+    "~Lv 55"
    ],
    [
     "Rapid Attacks II",
@@ -153,10 +170,12 @@
     null,
     null,
     null,
-    "More attack speed for the minion. Gem tier 4: cut it from an Uncut Support Gem of level 4+. Until then: Rapid Attacks I."
+    "More attack speed for the minion. Gem tier 4: cut it from an Uncut Support Gem of level 4+. Until then: Rapid Attacks I.",
+    "~Lv 45"
    ]
   ],
-  "note": "8,077 DPS per swarm in PoB, which counts only one; you get 5 at gem level 17+ (unverified in game — guides call it utility). Breaks armour and poisons. Not Undead. Gem tier 4."
+  "note": "8,077 DPS per swarm in PoB, which counts only one; you get 5 at gem level 17+ (unverified in game — guides call it utility). Breaks armour and poisons. Not Undead. Gem tier 4.",
+  "lv": "Lv 10"
  },
  {
   "key": "gem5:skill:Skeletal Sniper",
@@ -171,7 +190,8 @@
     null,
     null,
     null,
-    "35% more minion damage; they take 30% more damage. In every minion's best measured set. Gem tier 4: cut it from an Uncut Support Gem of level 4+. Until then: Feeding Frenzy I."
+    "35% more minion damage; they take 30% more damage. In every minion's best measured set. Gem tier 4: cut it from an Uncut Support Gem of level 4+. Until then: Feeding Frenzy I.",
+    "~Lv 45"
    ],
    [
     "Muster",
@@ -179,7 +199,8 @@
     null,
     null,
     null,
-    "More damage for each different kind of reviving Undead minion — you run 5 kinds (Brute, Sniper, Warrior, Cleric, spectre): 1.35×. Gem tier 3: cut it from an Uncut Support Gem of level 3+."
+    "More damage for each different kind of reviving Undead minion — you run 5 kinds (Brute, Sniper, Warrior, Cleric, spectre): 1.35×. Gem tier 3: cut it from an Uncut Support Gem of level 3+.",
+    "~Lv 33"
    ],
    [
     "Pure Brutality",
@@ -187,7 +208,8 @@
     null,
     null,
     null,
-    "Gain extra Physical damage, less elemental (the 1.0 name of Brutality III). Gem tier 5: cut it from an Uncut Support Gem of level 5+. Until then: Brutality II (or I)."
+    "Gain extra Physical damage, less elemental (the 1.0 name of Brutality III). Gem tier 5: cut it from an Uncut Support Gem of level 5+. Until then: Brutality II (or I).",
+    "~Lv 55"
    ],
    [
     "Heft",
@@ -195,7 +217,8 @@
     null,
     null,
     null,
-    "Raises the maximum damage of physical hits. Gem tier 5: cut it from an Uncut Support Gem of level 5+."
+    "Raises the maximum damage of physical hits. Gem tier 5: cut it from an Uncut Support Gem of level 5+.",
+    "~Lv 55"
    ],
    [
     "Rapid Attacks II",
@@ -203,10 +226,12 @@
     null,
     null,
     null,
-    "More attack speed for the minion. Gem tier 4: cut it from an Uncut Support Gem of level 4+. Until then: Rapid Attacks I."
+    "More attack speed for the minion. Gem tier 4: cut it from an Uncut Support Gem of level 4+. Until then: Rapid Attacks I.",
+    "~Lv 45"
    ]
   ],
-  "note": "4,583 DPS for 26 Spirit, plus +7% to every Muster minion as a separate kind."
+  "note": "4,583 DPS for 26 Spirit, plus +7% to every Muster minion as a separate kind.",
+  "lv": "Lv 1"
  },
  {
   "key": "gem0:skill:Summon Spectre",
@@ -221,7 +246,8 @@
     null,
     null,
     null,
-    "More damage for each different kind of reviving Undead minion — you run 5 kinds (Brute, Sniper, Warrior, Cleric, spectre): 1.35×. Gem tier 3: cut it from an Uncut Support Gem of level 3+."
+    "More damage for each different kind of reviving Undead minion — you run 5 kinds (Brute, Sniper, Warrior, Cleric, spectre): 1.35×. Gem tier 3: cut it from an Uncut Support Gem of level 3+.",
+    "~Lv 33"
    ],
    [
     "Feeding Frenzy II",
@@ -229,7 +255,8 @@
     null,
     null,
     null,
-    "35% more minion damage; they take 30% more damage. In every minion's best measured set. Gem tier 4: cut it from an Uncut Support Gem of level 4+. Until then: Feeding Frenzy I."
+    "35% more minion damage; they take 30% more damage. In every minion's best measured set. Gem tier 4: cut it from an Uncut Support Gem of level 4+. Until then: Feeding Frenzy I.",
+    "~Lv 45"
    ],
    [
     "Concentrated Area",
@@ -237,7 +264,8 @@
     null,
     null,
     null,
-    "Smaller area, more area damage — the hit is an area explosion. Gem tier 1: cut it from an Uncut Support Gem of level 1+."
+    "Smaller area, more area damage — the hit is an area explosion. Gem tier 1: cut it from an Uncut Support Gem of level 1+.",
+    "~Lv 1"
    ],
    [
     "Controlled Destruction",
@@ -245,7 +273,8 @@
     null,
     null,
     null,
-    "30% more spell hit damage — the monster's skill is a spell. Gem tier 1: cut it from an Uncut Support Gem of level 1+."
+    "30% more spell hit damage — the monster's skill is a spell. Gem tier 1: cut it from an Uncut Support Gem of level 1+.",
+    "~Lv 1"
    ],
    [
     "Chaos Attunement",
@@ -253,10 +282,13 @@
     null,
     null,
     null,
-    "Gain 20% of damage as extra Chaos damage. Gem tier 3: cut it from an Uncut Support Gem of level 3+."
+    "Gain 20% of damage as extra Chaos damage. Gem tier 3: cut it from an Uncut Support Gem of level 3+.",
+    "~Lv 33"
    ]
   ],
-  "note": "Only one: 9,670 DPS for 54 Spirit, but it's the 5th Muster kind (+7% to everything with Muster). 1.0 cut spectre SPELL damage — PoB doesn't apply that yet and shows ~3× too much for spell spectres; these numbers include the fix. Very slow (movement 11)."
+  "note": "Only one: 9,670 DPS for 54 Spirit, but it's the 5th Muster kind (+7% to everything with Muster). 1.0 cut spectre SPELL damage — PoB doesn't apply that yet and shows ~3× too much for spell spectres; these numbers include the fix. Very slow (movement 11).",
+  "lv": "Lv 22",
+  "tier": "Bind Spectre is a tier-7 skill gem (Uncut Skill Gem level 7+)."
  },
  {
   "key": "gem6:skill:Skeletal Warrior",
@@ -271,7 +303,8 @@
     null,
     null,
     null,
-    "Gain 20% of damage as extra Chaos damage. Gem tier 3: cut it from an Uncut Support Gem of level 3+."
+    "Gain 20% of damage as extra Chaos damage. Gem tier 3: cut it from an Uncut Support Gem of level 3+.",
+    "~Lv 33"
    ],
    [
     "Feeding Frenzy II",
@@ -279,7 +312,8 @@
     null,
     null,
     null,
-    "35% more minion damage; they take 30% more damage. In every minion's best measured set. Gem tier 4: cut it from an Uncut Support Gem of level 4+. Until then: Feeding Frenzy I."
+    "35% more minion damage; they take 30% more damage. In every minion's best measured set. Gem tier 4: cut it from an Uncut Support Gem of level 4+. Until then: Feeding Frenzy I.",
+    "~Lv 45"
    ],
    [
     "Muster",
@@ -287,7 +321,8 @@
     null,
     null,
     null,
-    "More damage for each different kind of reviving Undead minion — you run 5 kinds (Brute, Sniper, Warrior, Cleric, spectre): 1.35×. Gem tier 3: cut it from an Uncut Support Gem of level 3+."
+    "More damage for each different kind of reviving Undead minion — you run 5 kinds (Brute, Sniper, Warrior, Cleric, spectre): 1.35×. Gem tier 3: cut it from an Uncut Support Gem of level 3+.",
+    "~Lv 33"
    ],
    [
     "Lightning Attunement",
@@ -295,7 +330,8 @@
     null,
     null,
     null,
-    "Extra Lightning damage. Gem tier 1: cut it from an Uncut Support Gem of level 1+."
+    "Extra Lightning damage. Gem tier 1: cut it from an Uncut Support Gem of level 1+.",
+    "~Lv 1"
    ],
    [
     "Rapid Attacks II",
@@ -303,10 +339,12 @@
     null,
     null,
     null,
-    "More attack speed for the minion. Gem tier 4: cut it from an Uncut Support Gem of level 4+. Until then: Rapid Attacks I."
+    "More attack speed for the minion. Gem tier 4: cut it from an Uncut Support Gem of level 4+. Until then: Rapid Attacks I.",
+    "~Lv 45"
    ]
   ],
-  "note": "3,817 DPS for 0 Spirit. Front-line bodies."
+  "note": "3,817 DPS for 0 Spirit. Front-line bodies.",
+  "lv": "Lv 1"
  },
  {
   "key": "gem7:skill:Skeletal Cleric",
@@ -321,7 +359,8 @@
     null,
     null,
     null,
-    "Higher elemental resistances for the Cleric so it stays alive to heal. Gem tier 1: cut it from an Uncut Support Gem of level 1+."
+    "Higher elemental resistances for the Cleric so it stays alive to heal. Gem tier 1: cut it from an Uncut Support Gem of level 1+.",
+    "~Lv 1"
    ],
    [
     "Minion Mastery",
@@ -329,10 +368,12 @@
     null,
     null,
     null,
-    "+1 level for the Cleric (more Life and healing). Gem tier 5: cut it from an Uncut Support Gem of level 5+."
+    "+1 level for the Cleric (more Life and healing). Gem tier 5: cut it from an Uncut Support Gem of level 5+.",
+    "~Lv 55"
    ]
   ],
-  "note": "No damage and PoB can't value healing — here as the cheapest Muster kind (+7% to every Muster minion for 17 Spirit). Gem tier 13."
+  "note": "No damage and PoB can't value healing — here as the cheapest Muster kind (+7% to every Muster minion for 17 Spirit). Gem tier 13.",
+  "lv": "Lv 52"
  },
  {
   "key": "gem8:skill:Pain Offering",
@@ -341,7 +382,8 @@
   "spirit": null,
   "sub": "W — targets a skeleton, no corpse",
   "sup": [],
-  "note": "Biggest button: +47% army damage. Gem tier 5."
+  "note": "Biggest button: +47% army damage. Gem tier 5.",
+  "lv": "Lv 14"
  },
  {
   "key": "gem9:skill:Vulnerability",
@@ -350,7 +392,8 @@
   "spirit": null,
   "sub": "Right-click — rares and bosses",
   "sup": [],
-  "note": "+12% army damage. Gem tier 7."
+  "note": "+12% army damage. Gem tier 7.",
+  "lv": "Lv 22"
  },
  {
   "key": "gem10:skill:Detonate Dead",
@@ -359,6 +402,7 @@
   "spirit": null,
   "sub": "R — optional; every corpse is yours",
   "sup": [],
-  "note": "11,777 DPS. A fire spell, so it spawns Raging Spirits too. Skip it if you want 4 buttons. Gem tier 7."
+  "note": "11,777 DPS. A fire spell, so it spawns Raging Spirits too. Skip it if you want 4 buttons. Gem tier 7.",
+  "lv": "Lv 22"
  }
 ]

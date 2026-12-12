@@ -6,7 +6,7 @@
 **Session start:** `git clone https://github.com/countinbiskitsyo/MinionGuide`, read this file, rebuild with `python3 dev/source/build_index.py`.
 Ask which version the site shows before assuming earlier zips were uploaded.
 
-**Current versions:** Guide **v3.2** (PoE2 1.0, Druid / Shaman; the Boss guide is now a TAB inside index.html) · PoB code **v3.1**.
+**Current versions:** Guide **v3.3** (PoE2 1.0, Druid / Shaman; the Boss guide is now a TAB inside index.html) · PoB code **v3.1**.
 
 **Delivery rules (user's):** every delivery bumps the version; one zip per guide with ONLY changed files laid out like the repo root;
 one zip `MinionBuildGuide_v3_##.zip` (folder inside = zip name) — since v3.2 the Boss guide is part of the same page, so there is
@@ -649,3 +649,9 @@ bosses.html is now a tiny redirect to index.html#bosses (old links keep working)
 #bosses opens the boss tab. Expand/Collapse all act on the visible tab; Hide collected and the progress bar hide on the boss tab.
 Boss collapse state now shares 'mg-sections-v1'. Tested in headless Chrome: tab switch, nav, collapse, memory, redirect, no JS errors.
 Future bosses: add <section class="sec …"> chapters to boss_sections.html (ids must not clash with build section ids).
+
+## v3.3 (2026-12-11) — availability level on every gem chip
+Small muted "Lv N" tag on each skill / support chip (gems.json: gem field "lv", support array index 6), also in the tooltip.
+Skill gems: character level required at gem level = tier (PoB levels[tier].levelRequirement; Bind Spectre tier 7 → 22, Brute/Cleric 13 → 52).
+Supports: "~Lv" = area level where that Uncut Support Gem tier starts dropping, 1/16/33/45/55 for tiers 1–5 (pre-1.0 community data,
+re-check for the 6-act campaign). After regenerating gems.json with make_guide.py, run dev/pob_harness/add_levels.py.

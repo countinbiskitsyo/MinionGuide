@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>MinionGuide — Minion Army Shaman v3.2</title>
+<title>MinionGuide — Minion Army Shaman v3.3</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
@@ -80,6 +80,7 @@ section.sec.closed .sbody{display:none}
 .chip{--k:var(--int);display:inline-flex;align-items:center;gap:6px;font:inherit;font-size:15px;font-weight:600;line-height:1.2;padding:4px 10px 4px 7px;margin:2px 2px 2px 0;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;vertical-align:middle}
 .chip .dot{width:10px;height:10px;border-radius:2px;transform:rotate(45deg);background:var(--k);flex:none}
 .chip .x{font-weight:400;font-size:13px;color:var(--muted);margin-left:2px}
+.chip .lv{font-family:'Crimson Pro',Georgia,serif;font-weight:400;font-size:11px;color:var(--muted);opacity:.8;margin-left:5px;letter-spacing:.02em}
 .chip:hover{border-color:color-mix(in srgb,var(--k) 55%,var(--line))}
 .chip[aria-checked="true"]{background:color-mix(in srgb,var(--k) 30%,transparent);border-color:var(--k);box-shadow:inset 0 0 0 0.5px var(--k)}
 .chip[aria-checked="true"]::after{content:"✓";font-size:14px;font-weight:700;color:var(--k);margin-left:1px}
@@ -175,7 +176,7 @@ body.boss #hideBtn,body.boss .total{display:none}
   <header class="hero">
     <h1>Minion Army Druid — Shaman</h1>
     <p>Path of Exile 2 1.0 guide and checklist. Tick each gem, support, ascendancy point and tree phase as you get it.</p>
-    <span class="ver">v3.2 · 2026-12-11 · PoB code v3.1</span>
+    <span class="ver">v3.3 · 2026-12-11 · PoB code v3.1</span>
     <div class="total"><div class="label"><span id="totText">Collected 0 of 0</span><span id="totPct">0%</span></div><div class="bar"><i id="totBar"></i></div></div>
   </header>
   <div class="tabs" role="tablist" aria-label="Guide"><button type="button" role="tab" id="tabBuild" aria-selected="true" aria-controls="main">Build guide</button><button type="button" role="tab" id="tabBoss" aria-selected="false" aria-controls="bossMain" data-tip="Fight-by-fight boss tactics for this build.">Boss guide</button></div>
@@ -228,7 +229,7 @@ const NUM=['①','②','③','④','⑤','⑥','⑦','⑧','⑨'];
 const SECS=[]; const DEFAULT_CLOSED={gear:true,rotation:true,stat:true};
 const TIPS={};
 const KIND={str:'Str support',int:'Int support',dex:'Dex support',lin:'Lineage support — only 1 per build',skill:'Skill gem',spirit:'Skill gem · reserves Spirit',aura:'Spirit gem'};
-function chip(key,name,kind,extra,main,tip){ if(tip) TIPS[key]=Object.assign({t:name,a:KIND[kind]||''},tip); return `<button type="button" class="chip ${kind}${main?' main':''}" role="checkbox" aria-checked="false" data-key="${esc(key)}"><span class="dot"></span>${esc(name)}${extra?`<span class="x">${esc(extra)}</span>`:''}</button>`;}
+function chip(key,name,kind,extra,main,tip,lv){ if(tip) TIPS[key]=Object.assign({t:name,a:KIND[kind]||''},tip); return `<button type="button" class="chip ${kind}${main?' main':''}" role="checkbox" aria-checked="false" data-key="${esc(key)}"><span class="dot"></span>${esc(name)}${extra?`<span class="x">${esc(extra)}</span>`:''}${lv?`<span class="lv">${esc(lv)}</span>`:''}</button>`;}
 function section(id,cvar,title,width,html,opts){
   opts=opts||{}; const num=NUM[SECS.length]; SECS.push({id,num,cvar,nav:opts.nav||title});
   const el=document.createElement('section'); el.className='sec '+width; el.id=id; el.style.setProperty('--c','var('+cvar+')');
@@ -243,9 +244,9 @@ section('gems','--c1','Gem loadout','w-full',(()=>{
   const cards=D.gems.map(g=>{
     const r=g.key.match(/^gem(\d+):/)[1];
     const DS=D.desc||{};
-    const sup=g.sup.map(s=>(s[3]==='or'?'<span class="or" data-tip="Use one of these two.">or</span>':'')+chip(`gem${r}:${s[0]}`,s[4]||s[0],s[1],s[2],false,{d:DS[s[0]]||'',w:s[5]||'',x:s[2]||''})).join('');
+    const sup=g.sup.map(s=>(s[3]==='or'?'<span class="or" data-tip="Use one of these two.">or</span>':'')+chip(`gem${r}:${s[0]}`,s[4]||s[0],s[1],s[2],false,{d:DS[s[0]]||'',w:(s[5]||'')+(s[6]?' Available from '+s[6]+' (approx.).':''),x:s[2]||''},s[6])).join('');
     const alt=g.alt?`<div class="galt"><span class="lbl">Alternative</span>${chip(g.alt.key,g.alt.name,g.alt.kind,null,true,{d:DS[g.alt.name]||'',w:g.alt.text+(g.alt.tier?' '+g.alt.tier:'')})}<span>${esc(g.alt.text)}</span></div>`:'';
-    return `<div class="gcard" data-row><div class="ghead">${chip(g.key,g.name,g.kind,null,true,{d:DS[g.name]||'',w:(g.sub?g.sub+'. ':'')+(g.spirit&&g.spirit!=='0'?'Reserves '+g.spirit+' Spirit (after your tree\'s 12% minion reservation efficiency).':'Reserves no Spirit.')+' Ticking any of its supports ticks this too.'+(g.tier?' '+g.tier:'')})}${g.sub?`<span class="gsub">${esc(g.sub)}</span>`:''}${g.spirit&&g.spirit!=='0'?`<span class="spirit" data-tip="Spirit this gem reserves, after your tree's 12% minion reservation efficiency.">${esc(g.spirit)} Spirit</span>`:''}</div><div class="gsup">${sup}</div>${alt}${g.note?`<div class="gnote">${esc(g.note)}</div>`:''}</div>`;
+    return `<div class="gcard" data-row><div class="ghead">${chip(g.key,g.name,g.kind,null,true,{d:DS[g.name]||'',w:(g.sub?g.sub+'. ':'')+(g.spirit&&g.spirit!=='0'?'Reserves '+g.spirit+' Spirit (after your tree\'s 12% minion reservation efficiency).':'Reserves no Spirit.')+' Ticking any of its supports ticks this too.'+(g.tier?' '+g.tier:'')+(g.lv?' Available from '+g.lv+'.':'')},g.lv)}${g.sub?`<span class="gsub">${esc(g.sub)}</span>`:''}${g.spirit&&g.spirit!=='0'?`<span class="spirit" data-tip="Spirit this gem reserves, after your tree's 12% minion reservation efficiency.">${esc(g.spirit)} Spirit</span>`:''}</div><div class="gsup">${sup}</div>${alt}${g.note?`<div class="gnote">${esc(g.note)}</div>`:''}</div>`;
   }).join('');
   return leg+`<div class="ggrid">${cards}</div>`+notes(D.gemNotes);
 })(),{check:true,nav:'Gems',sub:'Every skill gem and support is a checkbox. Diamond colour = gem type. Multipliers in a chip are measured gains.'});
