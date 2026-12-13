@@ -6,7 +6,7 @@
 **Session start:** `git clone https://github.com/countinbiskitsyo/MinionGuide`, read this file, rebuild with `python3 dev/source/build_index.py`.
 Ask which version the site shows before assuming earlier zips were uploaded.
 
-**Current versions:** Guide **v3.10** (PoE2 1.0, Druid / Shaman; the Boss guide is now a TAB inside index.html) · PoB code = same number (v3.10; separate PoB numbering dropped).
+**Current versions:** Guide **v3.11** (PoE2 1.0, Druid / Shaman; the Boss guide is now a TAB inside index.html) · PoB code = same number (v3.11; separate PoB numbering dropped).
 
 **NEW LEAGUE / NEW PATCH:** follow `dev/LEAGUE_START.md` step by step (full re-evaluation: class, army, supports, buttons, tree incl.
 minion survival and notables PoB can't measure). Adam's page has a **New league kit ⤓** button (page footer, next to Clear all ticks) that
@@ -745,3 +745,10 @@ progress.json, dev/HANDOFF.md, README.md, dev/pob_harness/* (fetched from GitHub
 - Phone layout (@media max-width:760px): single-column gem cards, notes and gear slots; nav tabs scroll, buttons wrap below;
   tables scroll sideways; smaller paddings. Tested at 390×844: no page wider than the screen, no JS errors.
 - Delivery rule update: the page is now desktop AND phone. Check both (2560 and 390 wide) before every delivery.
+
+## v3.11 (2026-12-12) — explicit gem level tags
+- Tags now say what each number is: skill gems "Uncut N · zone A+ · char C" (tier = Uncut Skill Gem level; A = area level where it starts
+  dropping, poe2wiki table: 1/4/7/11/15/19/23/27/32/37/42/47/53 for levels 1–13; C = levelRequirement at gem level N in 1.0 data);
+  supports "Uncut N · zone A+" (Uncut Support Gem levels 1–5 drop from area 1/16/33/45/55; supports have no character requirement).
+  Skeletal Warrior = "from sceptre". Tooltips give the full sentence. Spectre tier 7 from 1.0 patch notes (gem not in PoB data).
+- Checked: Elemental Penetration real gem is Tier 2 and Skeletal Sniper Tier 1 (Tier 0 entries in Gems.lua are legacy ids).

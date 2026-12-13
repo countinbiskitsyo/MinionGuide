@@ -13,7 +13,8 @@
     null,
     null,
     "More damage for each different kind of reviving Undead minion — you run 5 kinds (Boar spectre, Brute, Sniper, Warrior, Cleric): 1.35×. Gem tier 3: cut it from an Uncut Support Gem of level 3+.",
-    "~Lv 33"
+    "Uncut 3 · zone 33+",
+    "Tier 3 support: cut it from an Uncut Support Gem of level 3 or higher, which start dropping in zones of area level 33+. Supports have no character level requirement."
    ],
    [
     "Feeding Frenzy II",
@@ -22,7 +23,8 @@
     null,
     null,
     "35% more minion damage; they take 30% more damage. In every minion's best measured set. Gem tier 4: cut it from an Uncut Support Gem of level 4+. Until then: Feeding Frenzy I.",
-    "~Lv 45"
+    "Uncut 4 · zone 45+",
+    "Tier 4 support: cut it from an Uncut Support Gem of level 4 or higher, which start dropping in zones of area level 45+. Supports have no character level requirement."
    ],
    [
     "Pure Brutality",
@@ -31,7 +33,8 @@
     null,
     null,
     "Gain extra Physical damage, less elemental (the 1.0 name of Brutality III). Gem tier 5: cut it from an Uncut Support Gem of level 5+. Until then: Brutality II (or I).",
-    "~Lv 55"
+    "Uncut 5 · zone 55+",
+    "Tier 5 support: cut it from an Uncut Support Gem of level 5 or higher, which start dropping in zones of area level 55+. Supports have no character level requirement."
    ],
    [
     "Heavy Swing",
@@ -40,7 +43,8 @@
     null,
     null,
     "Slower, much harder melee hits — a net gain for the Brute and the swarms. Gem tier 4: cut it from an Uncut Support Gem of level 4+.",
-    "~Lv 45"
+    "Uncut 4 · zone 45+",
+    "Tier 4 support: cut it from an Uncut Support Gem of level 4 or higher, which start dropping in zones of area level 45+. Supports have no character level requirement."
    ],
    [
     "Heft",
@@ -49,11 +53,13 @@
     null,
     null,
     "Raises the maximum damage of physical hits. Gem tier 5: cut it from an Uncut Support Gem of level 5+.",
-    "~Lv 55"
+    "Uncut 5 · zone 55+",
+    "Tier 5 support: cut it from an Uncut Support Gem of level 5 or higher, which start dropping in zones of area level 55+. Supports have no character level requirement."
    ]
   ],
   "note": "6,974 DPS each, 13,948 for both (41 Spirit each). Two stay with the Boars: they keep the Brute Muster kind and give you Shattering Roar. Spare Spirit of 41+ = one more Brute. Their command (Q) has a 3 s cooldown: Intimidate = +10% army damage. Gem tier 13.",
-  "lv": "Lv 52"
+  "lv": "Uncut 13 · zone 53+ · char 52",
+  "lvtip": "Tier 13 skill gem: cut it from an Uncut Skill Gem of level 13 or higher. Those start dropping in zones of area level 53+. Equipping it needs character level 52."
  },
  {
   "key": "gem1:skill:Raging Spirits",
@@ -69,7 +75,8 @@
     null,
     null,
     "35% more minion damage; they take 30% more damage. In every minion's best measured set. Gem tier 4: cut it from an Uncut Support Gem of level 4+. Until then: Feeding Frenzy I.",
-    "~Lv 45"
+    "Uncut 4 · zone 45+",
+    "Tier 4 support: cut it from an Uncut Support Gem of level 4 or higher, which start dropping in zones of area level 45+. Supports have no character level requirement."
    ],
    [
     "Muster",
@@ -78,7 +85,8 @@
     null,
     null,
     "More damage for each different kind of reviving Undead minion — you run 5 kinds (Boar spectre, Brute, Sniper, Warrior, Cleric): 1.35×. Gem tier 3: cut it from an Uncut Support Gem of level 3+.",
-    "~Lv 33"
+    "Uncut 3 · zone 33+",
+    "Tier 3 support: cut it from an Uncut Support Gem of level 3 or higher, which start dropping in zones of area level 33+. Supports have no character level requirement."
    ],
    [
     "Elemental Penetration",
@@ -87,7 +95,8 @@
     null,
     null,
     "Hits penetrate elemental resistances (replaces the old Fire/Cold/Lightning Penetration gems).",
-    "~Lv 16"
+    "Uncut 2 · zone 16+",
+    "Tier 2 support: cut it from an Uncut Support Gem of level 2 or higher, which start dropping in zones of area level 16+. Supports have no character level requirement."
    ],
    [
     "Fire Attunement",
@@ -96,7 +105,8 @@
     null,
     null,
     "Extra Fire damage for a fire-converting minion. Gem tier 1: cut it from an Uncut Support Gem of level 1+.",
-    "~Lv 1"
+    "Uncut 1 · zone 1+",
+    "Tier 1 support: cut it from an Uncut Support Gem of level 1 or higher, which start dropping in zones of area level 1+. Supports have no character level requirement."
    ],
    [
     "Elemental Armament II",
@@ -105,11 +115,13 @@
     null,
     null,
     "More elemental attack damage — the spirits' hits are mostly fire. Gem tier 2: cut it from an Uncut Support Gem of level 2+. Until then: Elemental Armament I.",
-    "~Lv 16"
+    "Uncut 2 · zone 16+",
+    "Tier 2 support: cut it from an Uncut Support Gem of level 2 or higher, which start dropping in zones of area level 16+. Supports have no character level requirement."
    ]
   ],
   "note": "Each fire spell you cast spawns up to 2. Limit 12, 6.3 s each (the tree adds +2 limit and duration). 3,733 DPS per spirit → about 44,790 with 12.0 alive at your mana regeneration — your best damage per Spirit by far. Gem tier 4.",
-  "lv": "Lv 10"
+  "lv": "Uncut 4 · zone 11+ · char 10",
+  "lvtip": "Tier 4 skill gem: cut it from an Uncut Skill Gem of level 4 or higher. Those start dropping in zones of area level 11+. Equipping it needs character level 10."
  },
  {
   "key": "gem2:skill:Ember Fusillade",
@@ -119,7 +131,8 @@
   "sub": "E — hold it; feeds Raging Spirits · keep it at gem level 5",
   "sup": [],
   "note": "Its own damage doesn't matter — each cast just spawns 2 Raging Spirits. Don't level it: at gem level 5 it costs 6 mana per cast (37 at level 20), so mana never runs out. Cheapest fire spell per cast of all 12 tested.",
-  "lv": "Lv 14"
+  "lv": "Uncut 5 · zone 15+ · char 14",
+  "lvtip": "Tier 5 skill gem: cut it from an Uncut Skill Gem of level 5 or higher. Those start dropping in zones of area level 15+. Equipping it needs character level 14."
  },
  {
   "key": "gem4:skill:Ravenous Swarm",
@@ -135,7 +148,8 @@
     null,
     null,
     "35% more minion damage; they take 30% more damage. In every minion's best measured set. Gem tier 4: cut it from an Uncut Support Gem of level 4+. Until then: Feeding Frenzy I.",
-    "~Lv 45"
+    "Uncut 4 · zone 45+",
+    "Tier 4 support: cut it from an Uncut Support Gem of level 4 or higher, which start dropping in zones of area level 45+. Supports have no character level requirement."
    ],
    [
     "Concentrated Area",
@@ -144,7 +158,8 @@
     null,
     null,
     "Smaller area, more area damage — the hit is an area explosion. Gem tier 1: cut it from an Uncut Support Gem of level 1+.",
-    "~Lv 1"
+    "Uncut 1 · zone 1+",
+    "Tier 1 support: cut it from an Uncut Support Gem of level 1 or higher, which start dropping in zones of area level 1+. Supports have no character level requirement."
    ],
    [
     "Heavy Swing",
@@ -153,7 +168,8 @@
     null,
     null,
     "Slower, much harder melee hits — a net gain for the Brute and the swarms. Gem tier 4: cut it from an Uncut Support Gem of level 4+.",
-    "~Lv 45"
+    "Uncut 4 · zone 45+",
+    "Tier 4 support: cut it from an Uncut Support Gem of level 4 or higher, which start dropping in zones of area level 45+. Supports have no character level requirement."
    ],
    [
     "Heft",
@@ -162,7 +178,8 @@
     null,
     null,
     "Raises the maximum damage of physical hits. Gem tier 5: cut it from an Uncut Support Gem of level 5+.",
-    "~Lv 55"
+    "Uncut 5 · zone 55+",
+    "Tier 5 support: cut it from an Uncut Support Gem of level 5 or higher, which start dropping in zones of area level 55+. Supports have no character level requirement."
    ],
    [
     "Minion Mastery",
@@ -171,11 +188,13 @@
     null,
     null,
     "+1 level for the Cleric (more Life and healing). Gem tier 5: cut it from an Uncut Support Gem of level 5+.",
-    "~Lv 55"
+    "Uncut 5 · zone 55+",
+    "Tier 5 support: cut it from an Uncut Support Gem of level 5 or higher, which start dropping in zones of area level 55+. Supports have no character level requirement."
    ]
   ],
   "note": "5,993 DPS per swarm in PoB, which counts only one; you get 5 at gem level 17+ (unverified in game — guides call it utility). Breaks armour and poisons. Not Undead. Gem tier 4.",
-  "lv": "Lv 10"
+  "lv": "Uncut 4 · zone 11+ · char 10",
+  "lvtip": "Tier 4 skill gem: cut it from an Uncut Skill Gem of level 4 or higher. Those start dropping in zones of area level 11+. Equipping it needs character level 10."
  },
  {
   "key": "gem5:skill:Skeletal Sniper",
@@ -191,7 +210,8 @@
     null,
     null,
     "35% more minion damage; they take 30% more damage. In every minion's best measured set. Gem tier 4: cut it from an Uncut Support Gem of level 4+. Until then: Feeding Frenzy I.",
-    "~Lv 45"
+    "Uncut 4 · zone 45+",
+    "Tier 4 support: cut it from an Uncut Support Gem of level 4 or higher, which start dropping in zones of area level 45+. Supports have no character level requirement."
    ],
    [
     "Muster",
@@ -200,7 +220,8 @@
     null,
     null,
     "More damage for each different kind of reviving Undead minion — you run 5 kinds (Boar spectre, Brute, Sniper, Warrior, Cleric): 1.35×. Gem tier 3: cut it from an Uncut Support Gem of level 3+.",
-    "~Lv 33"
+    "Uncut 3 · zone 33+",
+    "Tier 3 support: cut it from an Uncut Support Gem of level 3 or higher, which start dropping in zones of area level 33+. Supports have no character level requirement."
    ],
    [
     "Pure Brutality",
@@ -209,7 +230,8 @@
     null,
     null,
     "Gain extra Physical damage, less elemental (the 1.0 name of Brutality III). Gem tier 5: cut it from an Uncut Support Gem of level 5+. Until then: Brutality II (or I).",
-    "~Lv 55"
+    "Uncut 5 · zone 55+",
+    "Tier 5 support: cut it from an Uncut Support Gem of level 5 or higher, which start dropping in zones of area level 55+. Supports have no character level requirement."
    ],
    [
     "Heft",
@@ -218,7 +240,8 @@
     null,
     null,
     "Raises the maximum damage of physical hits. Gem tier 5: cut it from an Uncut Support Gem of level 5+.",
-    "~Lv 55"
+    "Uncut 5 · zone 55+",
+    "Tier 5 support: cut it from an Uncut Support Gem of level 5 or higher, which start dropping in zones of area level 55+. Supports have no character level requirement."
    ],
    [
     "Rapid Attacks II",
@@ -227,11 +250,13 @@
     null,
     null,
     "More attack speed for the minion. Gem tier 4: cut it from an Uncut Support Gem of level 4+. Until then: Rapid Attacks I.",
-    "~Lv 45"
+    "Uncut 4 · zone 45+",
+    "Tier 4 support: cut it from an Uncut Support Gem of level 4 or higher, which start dropping in zones of area level 45+. Supports have no character level requirement."
    ]
   ],
   "note": "3,666 DPS for 26 Spirit, plus +7% to every Muster minion as a separate kind.",
-  "lv": "Lv 1"
+  "lv": "Uncut 1 · zone 1+ · char 1",
+  "lvtip": "Tier 1 skill gem: cut it from an Uncut Skill Gem of level 1 or higher. Those start dropping in zones of area level 1+. Equipping it needs character level 1."
  },
  {
   "key": "gem0:skill:Summon Spectre",
@@ -247,7 +272,8 @@
     null,
     null,
     "More damage for each different kind of reviving Undead minion — you run 5 kinds (Boar spectre, Brute, Sniper, Warrior, Cleric): 1.35×. Gem tier 3: cut it from an Uncut Support Gem of level 3+.",
-    "~Lv 33"
+    "Uncut 3 · zone 33+",
+    "Tier 3 support: cut it from an Uncut Support Gem of level 3 or higher, which start dropping in zones of area level 33+. Supports have no character level requirement."
    ],
    [
     "Feeding Frenzy II",
@@ -256,7 +282,8 @@
     null,
     null,
     "35% more minion damage; they take 30% more damage. In every minion's best measured set. Gem tier 4: cut it from an Uncut Support Gem of level 4+. Until then: Feeding Frenzy I.",
-    "~Lv 45"
+    "Uncut 4 · zone 45+",
+    "Tier 4 support: cut it from an Uncut Support Gem of level 4 or higher, which start dropping in zones of area level 45+. Supports have no character level requirement."
    ],
    [
     "Pure Brutality",
@@ -265,7 +292,8 @@
     null,
     null,
     "Gain extra Physical damage, less elemental (the 1.0 name of Brutality III). Gem tier 5: cut it from an Uncut Support Gem of level 5+. Until then: Brutality II (or I).",
-    "~Lv 55"
+    "Uncut 5 · zone 55+",
+    "Tier 5 support: cut it from an Uncut Support Gem of level 5 or higher, which start dropping in zones of area level 55+. Supports have no character level requirement."
    ],
    [
     "Heavy Swing",
@@ -274,7 +302,8 @@
     null,
     null,
     "Slower, much harder melee hits — a net gain for the Brute and the swarms. Gem tier 4: cut it from an Uncut Support Gem of level 4+.",
-    "~Lv 45"
+    "Uncut 4 · zone 45+",
+    "Tier 4 support: cut it from an Uncut Support Gem of level 4 or higher, which start dropping in zones of area level 45+. Supports have no character level requirement."
    ],
    [
     "Controlled Destruction",
@@ -283,11 +312,13 @@
     null,
     null,
     "30% more spell hit damage — the monster's skill is a spell. Gem tier 1: cut it from an Uncut Support Gem of level 1+.",
-    "~Lv 1"
+    "Uncut 1 · zone 1+",
+    "Tier 1 support: cut it from an Uncut Support Gem of level 1 or higher, which start dropping in zones of area level 1+. Supports have no character level requirement."
    ]
   ],
   "note": "13,446 DPS each, 40,339 for all 3 (66 Spirit each) — 226 damage per Spirit fully supported, the best of every minion and spectre tested (Brute 192, Sun Clan Scavenger 222, Tombshrieker 180, Excavator 157). Tankiest front line too (18,249 EHP each). Bind one, then add copies with Spirit.",
-  "lv": "Lv 22"
+  "lv": "Uncut 7 · zone 23+ · char 22",
+  "lvtip": "Tier 7 skill gem: cut it from an Uncut Skill Gem of level 7 or higher. Those start dropping in zones of area level 23+. Equipping it needs character level 22. (Spectre tier from the 1.0 patch notes — the gem is not in PoB's data yet.)"
  },
  {
   "key": "gem6:skill:Skeletal Warrior",
@@ -303,7 +334,8 @@
     null,
     null,
     "More damage for each different kind of reviving Undead minion — you run 5 kinds (Boar spectre, Brute, Sniper, Warrior, Cleric): 1.35×. Gem tier 3: cut it from an Uncut Support Gem of level 3+.",
-    "~Lv 33"
+    "Uncut 3 · zone 33+",
+    "Tier 3 support: cut it from an Uncut Support Gem of level 3 or higher, which start dropping in zones of area level 33+. Supports have no character level requirement."
    ],
    [
     "Feeding Frenzy II",
@@ -312,7 +344,8 @@
     null,
     null,
     "35% more minion damage; they take 30% more damage. In every minion's best measured set. Gem tier 4: cut it from an Uncut Support Gem of level 4+. Until then: Feeding Frenzy I.",
-    "~Lv 45"
+    "Uncut 4 · zone 45+",
+    "Tier 4 support: cut it from an Uncut Support Gem of level 4 or higher, which start dropping in zones of area level 45+. Supports have no character level requirement."
    ],
    [
     "Hulking Minions",
@@ -321,7 +354,8 @@
     null,
     null,
     "Bigger, tougher, harder-hitting minion that costs more Spirit — free here, because the sceptre pays for the Warrior. Gem tier 4: cut it from an Uncut Support Gem of level 4+.",
-    "~Lv 45"
+    "Uncut 4 · zone 45+",
+    "Tier 4 support: cut it from an Uncut Support Gem of level 4 or higher, which start dropping in zones of area level 45+. Supports have no character level requirement."
    ],
    [
     "Pure Brutality",
@@ -330,7 +364,8 @@
     null,
     null,
     "Gain extra Physical damage, less elemental (the 1.0 name of Brutality III). Gem tier 5: cut it from an Uncut Support Gem of level 5+. Until then: Brutality II (or I).",
-    "~Lv 55"
+    "Uncut 5 · zone 55+",
+    "Tier 5 support: cut it from an Uncut Support Gem of level 5 or higher, which start dropping in zones of area level 55+. Supports have no character level requirement."
    ],
    [
     "Heavy Swing",
@@ -339,11 +374,13 @@
     null,
     null,
     "Slower, much harder melee hits — a net gain for the Brute and the swarms. Gem tier 4: cut it from an Uncut Support Gem of level 4+.",
-    "~Lv 45"
+    "Uncut 4 · zone 45+",
+    "Tier 4 support: cut it from an Uncut Support Gem of level 4 or higher, which start dropping in zones of area level 45+. Supports have no character level requirement."
    ]
   ],
   "note": "3,569 DPS for 0 Spirit. Front-line bodies.",
-  "lv": "Lv 1"
+  "lv": "from sceptre",
+  "lvtip": "Not a gem drop: every Sceptre grants it (implicit \"Grants Skill: Skeletal Warrior Minion\"), so you have it at character level 1."
  },
  {
   "key": "gem7:skill:Skeletal Cleric",
@@ -359,7 +396,8 @@
     null,
     null,
     "Higher elemental resistances for the Cleric so it stays alive to heal. Gem tier 1: cut it from an Uncut Support Gem of level 1+.",
-    "~Lv 1"
+    "Uncut 1 · zone 1+",
+    "Tier 1 support: cut it from an Uncut Support Gem of level 1 or higher, which start dropping in zones of area level 1+. Supports have no character level requirement."
    ],
    [
     "Minion Mastery",
@@ -368,11 +406,13 @@
     null,
     null,
     "+1 level for the Cleric (more Life and healing). Gem tier 5: cut it from an Uncut Support Gem of level 5+.",
-    "~Lv 55"
+    "Uncut 5 · zone 55+",
+    "Tier 5 support: cut it from an Uncut Support Gem of level 5 or higher, which start dropping in zones of area level 55+. Supports have no character level requirement."
    ]
   ],
   "note": "No damage and PoB can't value healing — here as the cheapest Muster kind (+7% to every Muster minion for 17 Spirit). Gem tier 13.",
-  "lv": "Lv 52"
+  "lv": "Uncut 13 · zone 53+ · char 52",
+  "lvtip": "Tier 13 skill gem: cut it from an Uncut Skill Gem of level 13 or higher. Those start dropping in zones of area level 53+. Equipping it needs character level 52."
  },
  {
   "key": "gem8:skill:Pain Offering",
@@ -382,7 +422,8 @@
   "sub": "W — targets a skeleton, no corpse",
   "sup": [],
   "note": "Biggest button: +49% army damage. Gem tier 5.",
-  "lv": "Lv 14"
+  "lv": "Uncut 5 · zone 15+ · char 14",
+  "lvtip": "Tier 5 skill gem: cut it from an Uncut Skill Gem of level 5 or higher. Those start dropping in zones of area level 15+. Equipping it needs character level 14."
  },
  {
   "key": "gem9:skill:Vulnerability",
@@ -392,6 +433,7 @@
   "sub": "Right-click — on rares and bosses",
   "sup": [],
   "note": "+12% army damage. Gem tier 7.",
-  "lv": "Lv 22"
+  "lv": "Uncut 7 · zone 23+ · char 22",
+  "lvtip": "Tier 7 skill gem: cut it from an Uncut Skill Gem of level 7 or higher. Those start dropping in zones of area level 23+. Equipping it needs character level 22."
  }
 ]

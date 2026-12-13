@@ -1,16 +1,26 @@
 import json,os
 H=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','source')
-SK={"Summon Spectre":"Lv 22","Raging Spirits":"Lv 10","Ember Fusillade":"Lv 14","Skeletal Brute":"Lv 52","Ravenous Swarm":"Lv 10","Skeletal Sniper":"Lv 1","Skeletal Warrior":"Lv 1","Skeletal Cleric":"Lv 52","Pain Offering":"Lv 14","Vulnerability":"Lv 22","Detonate Dead":"Lv 22"}
+SKD={"Raging Spirits":4,"Ember Fusillade":5,"Skeletal Brute":13,"Ravenous Swarm":4,"Skeletal Sniper":1,"Skeletal Cleric":13,"Pain Offering":5,"Vulnerability":7,"Summon Spectre":7}
+CHAR={1:1,2:3,3:6,4:10,5:14,6:18,7:22,8:26,9:31,10:36,11:41,12:46,13:52}
+SAREA={1:1,2:4,3:7,4:11,5:15,6:19,7:23,8:27,9:32,10:37,11:42,12:47,13:53}
 TIER={"Muster":3,"Feeding Frenzy II":4,"Concentrated Area":1,"Controlled Destruction":1,"Chaos Attunement":3,"Elemental Penetration":2,"Fire Attunement":1,"Rapid Attacks II":4,"Pure Brutality":5,"Heavy Swing":4,"Heft":5,"Elemental Army":1,"Minion Mastery":5,"Lightning Attunement":1,"Elemental Armament II":2,"Hulking Minions":4}
-AREA={1:1,2:16,3:33,4:45,5:55}
+UAREA={1:1,2:16,3:33,4:45,5:55}
 p=os.path.join(H,'gems.json');g=json.load(open(p))
 for x in g:
-    x['lv']=SK[x['name']]
+    n=x['name']
+    if n=="Skeletal Warrior":
+        x['lv']='from sceptre'; x['lvtip']='Not a gem drop: every Sceptre grants it (implicit "Grants Skill: Skeletal Warrior Minion"), so you have it at character level 1.'
+    else:
+        tr=SKD[n]
+        x['lv']=f'Uncut {tr} · zone {SAREA[tr]}+ · char {CHAR[tr]}'
+        x['lvtip']=f'Tier {tr} skill gem: cut it from an Uncut Skill Gem of level {tr} or higher. Those start dropping in zones of area level {SAREA[tr]}+. Equipping it needs character level {CHAR[tr]}.'+(' (Spectre tier from the 1.0 patch notes — the gem is not in PoB\'s data yet.)' if n=="Summon Spectre" else '')
     for s in x['sup']:
-        while len(s)<6: s.append(None)
-        s[6:]=['~Lv '+str(AREA[TIER[s[0]]])]
+        while len(s)<8: s.append(None)
+        tr=TIER[s[0]]
+        s[6]=f'Uncut {tr} · zone {UAREA[tr]}+'
+        s[7]=f'Tier {tr} support: cut it from an Uncut Support Gem of level {tr} or higher, which start dropping in zones of area level {UAREA[tr]}+. Supports have no character level requirement.'
 json.dump(g,open(p,'w'),ensure_ascii=False,indent=1)
 p=os.path.join(H,'checklist_data.json');d=json.load(open(p))
-N='<div class="note">▸ <b>Small "Lv" tags</b> = the earliest character level you can use a gem. Skill gems: the level the gem\'s tier requires (an Uncut Skill Gem of that level must drop first). Supports (~): the area level where that tier of Uncut Support Gem starts dropping (1 / 16 / 33 / 45 / 55 for tiers 1–5, pre-1.0 data — Acts 5–6 may shift it).</div>'
-if not any('Small "Lv" tags' in x for x in d['gemNotes']): d['gemNotes'].append(N)
+d['gemNotes']=[x for x in d['gemNotes'] if 'Small "Lv" tags' not in x and 'How to read the small tags' not in x]
+d['gemNotes'].append('<div class="note">▸ <b>How to read the small tags.</b> <b>Uncut 4</b> = the level of Uncut Gem you need to cut this gem (its tier). <b>zone 11+</b> = the area level where that Uncut Gem starts dropping (the zone level, not your level). <b>char 10</b> = the character level you need to equip a skill gem. Support gems show only the first two: they have no character level requirement. Drop levels: poe2wiki uncut gem table; gem tiers: PoE2 1.0 game data in Path of Building.</div>')
 json.dump(d,open(p,'w'),ensure_ascii=False,indent=1)
