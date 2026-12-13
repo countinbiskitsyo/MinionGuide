@@ -6,7 +6,7 @@
 **Session start:** `git clone https://github.com/countinbiskitsyo/MinionGuide`, read this file, rebuild with `python3 dev/source/build_index.py`.
 Ask which version the site shows before assuming earlier zips were uploaded.
 
-**Current versions:** Guide **v3.9** (PoE2 1.0, Druid / Shaman; the Boss guide is now a TAB inside index.html) · PoB code = same number (v3.9; separate PoB numbering dropped).
+**Current versions:** Guide **v3.10** (PoE2 1.0, Druid / Shaman; the Boss guide is now a TAB inside index.html) · PoB code = same number (v3.10; separate PoB numbering dropped).
 
 **NEW LEAGUE / NEW PATCH:** follow `dev/LEAGUE_START.md` step by step (full re-evaluation: class, army, supports, buttons, tree incl.
 minion survival and notables PoB can't measure). Adam's page has a **New league kit ⤓** button (page footer, next to Clear all ticks) that
@@ -739,3 +739,9 @@ progress.json, dev/HANDOFF.md, README.md, dev/pob_harness/* (fetched from GitHub
   (fire 66%). Attribute nodes: 13 Int, 1 Dex. Env for all scripts: dev/pob_harness/ENV39.txt.
 - Boss tab: Act 6 mechanics (outputlag.com), life multipliers + weakest element for 64 campaign bosses and the 1.0 pinnacle list (metabot.gg).
 - Guide: levelling army plan per act, "check these in your first hours" list (How to play).
+
+## v3.10 (2026-12-12) — phone layout + boss-tip fix
+- Fixed: v3.9 boss entries showed "{li}"/"{nb}" (f-string broke in make_bosses.py line 90) — tips restored.
+- Phone layout (@media max-width:760px): single-column gem cards, notes and gear slots; nav tabs scroll, buttons wrap below;
+  tables scroll sideways; smaller paddings. Tested at 390×844: no page wider than the screen, no JS errors.
+- Delivery rule update: the page is now desktop AND phone. Check both (2560 and 390 wide) before every delivery.

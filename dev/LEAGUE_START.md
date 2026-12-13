@@ -17,7 +17,7 @@ support, Spirit gem, ascendancy node and passive must win a fresh measurement.
 - No uniques required (list them only as optional upgrades).
 - Delivery rules: every delivery bumps the version; one zip `MinionBuildGuide_v<major>_<minor>.zip`
   holding only changed files laid out like the repo root (folder inside = zip name); short bulleted
-  changelog before the zip; HANDOFF.md and README travel with it; desktop ~2560 px; Cinzel + Crimson
+  changelog before the zip; HANDOFF.md and README travel with it; desktop ~2560 px AND phone (390 px wide) — test both; Cinzel + Crimson
   Pro; gem chips name the ideal gem, tooltips end with "Until then:"; "Lv" tags on every chip.
 - End every chat reply with a horizontal rule and `▶ **NEXT (you):** …`.
 

@@ -188,6 +188,34 @@ dialog input{width:100%;font:inherit;font-size:16px;padding:8px 10px;border-radi
 .tabs button:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .bossintro{margin:12px 0 0;grid-column:1/-1}.bossfoot{font-size:13px;color:var(--muted);margin:16px 0 0}
 body.boss #hideBtn,body.boss .total{display:none}
+
+details.boss>summary::before{transform:none!important}details.boss[open]>summary::before{content:"▾"}
+@media (max-width:760px){
+ body{font-size:16px}
+ .wrap{padding:0 10px 28px}
+ header.hero{margin:0 -10px;padding:14px 12px 12px;border-radius:0 0 10px 10px}
+ .hero h1{font-size:22px}
+ nav.top{margin:0 -10px;padding:6px 10px;flex-wrap:wrap;gap:6px}
+ nav.top .navscroll{flex:1 1 100%;order:0}
+ nav.top .tog{font-size:13px;padding:4px 9px}
+ .tabs{margin-top:10px}
+ main{gap:12px}
+ .shead{padding:10px 12px;gap:8px}
+ .sbody{padding:0 10px 12px}
+ .ggrid,.notes,.gt .slots{grid-template-columns:minmax(0,1fr)}
+ .atk{grid-template-columns:minmax(0,1fr)}
+ .chip{font-size:14px;padding:3px 8px 3px 6px}
+ .sec table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+ .gt td,.gt th,.sec td,.sec th{font-size:14px;padding:5px 6px}
+ .pobtop .meta{min-width:0}
+ #pobDlg{width:94vw;padding:12px}
+ details.boss{padding:0 10px}
+ details.boss .bb{padding-left:8px}
+ details.boss>summary{gap:6px 8px}
+ details.boss>summary b{font-size:15px}
+ .bact{font-size:18px}
+ #toast{max-width:90vw;text-align:center}
+}
 </style>
 </head>
 <body>
@@ -195,20 +223,20 @@ body.boss #hideBtn,body.boss .total{display:none}
   <header class="hero">
     <h1>Minion Army Druid — Shaman</h1>
     <p>Path of Exile 2 1.0 guide and checklist. Tick each gem, support, ascendancy point and tree phase as you get it.</p>
-    <span class="ver" data-tip="Guide version — the PoB code always matches it."><b>Guide v3.9</b> <span class="dim">· updated 2026-12-12</span></span>
+    <span class="ver" data-tip="Guide version — the PoB code always matches it."><b>Guide v3.10</b> <span class="dim">· updated 2026-12-12</span></span>
     <div class="total"><div class="label"><span id="totText">Collected 0 of 0</span><span id="totPct">0%</span></div><div class="bar"><i id="totBar"></i></div></div>
   </header>
   <div class="tabs" role="tablist" aria-label="Guide"><button type="button" role="tab" id="tabBuild" aria-selected="true" aria-controls="main">Build guide</button><button type="button" role="tab" id="tabBoss" aria-selected="false" aria-controls="bossMain" data-tip="Fight-by-fight boss tactics for this build.">Boss guide</button></div>
   <nav class="top" aria-label="Sections">
     <div class="navscroll" id="nav"></div><div class="navscroll" id="bossNav" hidden></div>
-    <button class="tog" id="pobBtn" type="button" aria-expanded="false" aria-controls="pobPanel" data-tip="Copies the Path of Building code (guide v3.9) to your clipboard.">Copy PoB code</button>
+    <button class="tog" id="pobBtn" type="button" aria-expanded="false" aria-controls="pobPanel" data-tip="Copies the Path of Building code (guide v3.10) to your clipboard.">Copy PoB code</button>
     <button class="tog" id="openAll" type="button" data-tip="Open every boss on this page.">Expand all</button>
     <button class="tog" id="closeAll" type="button" data-tip="Close every boss on this page.">Collapse all</button>
     <button class="tog" id="hideBtn" type="button" aria-pressed="false" data-tip="Hide everything you have already ticked, leaving only what you still need.">Hide collected</button>
     <button class="tog" id="syncBtn" type="button" data-tip="Optional: back up your ticks to your GitHub account.">Sync</button>
   </nav>
   <div class="status" id="status" role="status">Saved on this device only.</div>
-  <dialog id="pobDlg" aria-label="Path of Building code"><b>Path of Building code — guide v3.9</b><div class="meta">Copied to your clipboard. If not, it's selected below: press Ctrl+C. In PoB: Import/Export Build → paste → Import.</div><textarea id="pobText" readonly aria-label="Path of Building code"></textarea><button type="button" class="tog" id="pobClose">Close</button></dialog>
+  <dialog id="pobDlg" aria-label="Path of Building code"><b>Path of Building code — guide v3.10</b><div class="meta">Copied to your clipboard. If not, it's selected below: press Ctrl+C. In PoB: Import/Export Build → paste → Import.</div><textarea id="pobText" readonly aria-label="Path of Building code"></textarea><button type="button" class="tog" id="pobClose">Close</button></dialog>
   <div id="toast" role="status" aria-live="polite"></div>
   <main id="main"></main>
   <main id="bossMain" hidden>

@@ -87,7 +87,7 @@ def boss(name,area,lvl,kind,dmg,tips,note):
     tags=f'<span class="tag{" req" if kind=="req" else ""}">{"required" if kind=="req" else "optional"}</span>' if kind else ''
     li=''.join(f'<li>{e(t)}</li>' for t in tips)
     nb=f'<div class="note">▸ <b>Your army:</b> {e(note)}</div>' if note else ''
-    return f'<details class="boss"><summary><b>{e(name)}</b><span class="where">{e(area)} · level {lvl}</span>{tags}<span class="tag">{e(dmg)}</span>'+xt+'</summary><div class="bb"><ul>{li}</ul>{nb}</div></details>'
+    return f'<details class="boss"><summary><b>{e(name)}</b><span class="where">{e(area)} · level {lvl}</span>{tags}<span class="tag">{e(dmg)}</span>'+xt+f'</summary><div class="bb"><ul>{li}</ul>{nb}</div></details>'
 out=[]
 out.append('''<div class="bpage" id="b-how" data-nav="How to boss" style="--c:var(--c8)"><p class="bact">How to fight bosses with this build</p><div class="ref">
 <ul><li><b>You survive, the army kills.</b> Every boss below is won by staying alive — your minions keep hitting whether you attack or not.</li>
