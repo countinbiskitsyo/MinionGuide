@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>MinionGuide — Minion Army Shaman v3.6</title>
+<title>MinionGuide — Minion Army Shaman v3.7</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
@@ -46,6 +46,25 @@ nav.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:va
 .navscroll{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;flex:1}
 .navscroll::-webkit-scrollbar{display:none}
 .navscroll a{flex:none;text-decoration:none;font-family:Cinzel,Georgia,serif;font-size:13px;font-weight:600;padding:4px 10px;border-radius:16px;border:1px solid color-mix(in srgb,var(--c) 45%,transparent);color:color-mix(in srgb,var(--c) 75%,var(--ink));white-space:nowrap}
+.navscroll a.on{background:color-mix(in srgb,var(--c) 22%,var(--surface));border-color:var(--c);color:var(--ink);box-shadow:inset 0 -3px 0 var(--c)}
+main>section.sec[hidden],main>.bpage[hidden]{display:none!important}
+#main>section.sec{grid-column:1/-1}
+#main .shead{cursor:default}#main .shead .chev{display:none}
+body:not(.boss) #openAll,body:not(.boss) #closeAll{display:none}
+.hero .ver b{font-weight:700}.hero .ver .dim{opacity:.7}
+#pobDlg{border:1px solid var(--line);border-top:4px solid var(--c4);border-radius:12px;background:var(--surface);color:var(--ink);padding:14px 18px;max-width:720px;width:90vw}
+#pobDlg::backdrop{background:#0006}#pobDlg textarea{width:100%;height:90px;font-family:Consolas,monospace;font-size:12px;margin:8px 0}
+#toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 16px;border-radius:20px;font-size:15px;opacity:0;transition:opacity .25s;pointer-events:none;z-index:50}#toast.show{opacity:1}
+.bpage{grid-column:1/-1;display:flex;flex-direction:column;gap:10px}
+details.boss{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--c);border-radius:10px;padding:0 14px}
+details.boss>summary{cursor:pointer;padding:9px 0;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap;list-style:none}
+details.boss>summary::-webkit-details-marker{display:none}
+details.boss>summary::before{content:"▸";color:var(--c);transition:transform .15s}details.boss[open]>summary::before{transform:rotate(90deg)}
+details.boss>summary b{font-family:Cinzel,Georgia,serif;font-size:16px}details.boss>summary .where{color:var(--muted);font-size:14px}
+details.boss>summary .tag{font-size:12px;border:1px solid var(--line);border-radius:10px;padding:0 7px;color:var(--muted)}
+details.boss>summary .tag.req{border-color:var(--c);color:var(--ink)}
+details.boss .bb{padding:0 0 12px 22px}details.boss .bb ul{margin:4px 0;padding-left:18px}details.boss .bb li{margin:3px 0}
+.bact{font-family:Cinzel,Georgia,serif;font-size:20px;margin:6px 0 0}
 .tog{flex:none;font:inherit;font-size:14px;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:16px;padding:4px 10px;cursor:pointer}
 .tog[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
 .status{font-size:13px;color:var(--muted);margin:8px 2px 0;min-height:18px}
@@ -167,7 +186,7 @@ dialog input{width:100%;font:inherit;font-size:16px;padding:8px 10px;border-radi
 .tabs button{font-family:Cinzel,Georgia,serif;font-size:16px;font-weight:700;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-bottom:0;border-radius:12px 12px 0 0;padding:8px 22px;cursor:pointer}
 .tabs button[aria-selected="true"]{background:var(--ink);color:var(--bg)}
 .tabs button:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
-.bossintro{margin:12px 0 0}.bossfoot{font-size:13px;color:var(--muted);margin:16px 0 0}
+.bossintro{margin:12px 0 0;grid-column:1/-1}.bossfoot{font-size:13px;color:var(--muted);margin:16px 0 0}
 body.boss #hideBtn,body.boss .total{display:none}
 </style>
 </head>
@@ -176,30 +195,28 @@ body.boss #hideBtn,body.boss .total{display:none}
   <header class="hero">
     <h1>Minion Army Druid — Shaman</h1>
     <p>Path of Exile 2 1.0 guide and checklist. Tick each gem, support, ascendancy point and tree phase as you get it.</p>
-    <span class="ver">v3.6 · 2026-12-12 · PoB code v3.4</span>
+    <span class="ver" data-tip="Guide version — the PoB code always matches it."><b>Guide v3.9</b> <span class="dim">· updated 2026-12-12</span></span>
     <div class="total"><div class="label"><span id="totText">Collected 0 of 0</span><span id="totPct">0%</span></div><div class="bar"><i id="totBar"></i></div></div>
   </header>
   <div class="tabs" role="tablist" aria-label="Guide"><button type="button" role="tab" id="tabBuild" aria-selected="true" aria-controls="main">Build guide</button><button type="button" role="tab" id="tabBoss" aria-selected="false" aria-controls="bossMain" data-tip="Fight-by-fight boss tactics for this build.">Boss guide</button></div>
   <nav class="top" aria-label="Sections">
     <div class="navscroll" id="nav"></div><div class="navscroll" id="bossNav" hidden></div>
-    <button class="tog" id="pobBtn" type="button" aria-expanded="false" aria-controls="pobPanel" data-tip="Show the Path of Building code with a Copy button.">PoB code</button>
-    <button class="tog" id="openAll" type="button" data-tip="Open every section.">Expand all</button>
-    <button class="tog" id="closeAll" type="button" data-tip="Close every section. The page remembers what you leave open.">Collapse all</button>
+    <button class="tog" id="pobBtn" type="button" aria-expanded="false" aria-controls="pobPanel" data-tip="Copies the Path of Building code (guide v3.9) to your clipboard.">Copy PoB code</button>
+    <button class="tog" id="openAll" type="button" data-tip="Open every boss on this page.">Expand all</button>
+    <button class="tog" id="closeAll" type="button" data-tip="Close every boss on this page.">Collapse all</button>
     <button class="tog" id="hideBtn" type="button" aria-pressed="false" data-tip="Hide everything you have already ticked, leaving only what you still need.">Hide collected</button>
     <button class="tog" id="syncBtn" type="button" data-tip="Optional: back up your ticks to your GitHub account.">Sync</button>
   </nav>
   <div class="status" id="status" role="status">Saved on this device only.</div>
-  <div class="pobpanel" id="pobPanel" hidden>
-    <div class="pobtop"><b>Path of Building code</b><span class="meta">Import/Export Build → paste into the import box → Import. Final tree, 4 levelling checkpoints (tree dropdown) and the full gem loadout. Gear is an example — replace it.</span><button type="button" class="tog" id="copyPob">Copy PoB code</button><span class="meta" id="pobMsg"></span></div>
-    <textarea id="pobText" readonly rows="3" aria-label="Path of Building code"></textarea>
-  </div>
+  <dialog id="pobDlg" aria-label="Path of Building code"><b>Path of Building code — guide v3.9</b><div class="meta">Copied to your clipboard. If not, it's selected below: press Ctrl+C. In PoB: Import/Export Build → paste → Import.</div><textarea id="pobText" readonly aria-label="Path of Building code"></textarea><button type="button" class="tog" id="pobClose">Close</button></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
   <main id="main"></main>
   <main id="bossMain" hidden>
 __BOSS__
   </main>
   <div class="foot">
     <p>Measured in Path of Building PoE2 1.0 (dev, 2026-12-11) with two 1.0 fixes applied · fan-made, not affiliated with Grinding Gear Games</p>
-    <button class="tog" id="kitBtn" type="button" data-tip="Starting a new league or patch? Download this file and send it to Claude: it holds the full re-evaluation procedure plus a snapshot of the current build.">New league kit ⤓</button>
+    <button class="tog" id="kitBtn" type="button" data-tip="Starting a new league or patch? Download this zip and send it to Claude: the full re-evaluation procedure, the handoff, the measurement scripts, a snapshot of the current build, the PoB code and your progress.">New league kit ⤓</button>
     <button class="danger" id="resetBtn" type="button">Clear all ticks</button>
   </div>
 </div>
@@ -268,33 +285,39 @@ section('rotation','--c7','How to play','w-half',`<div class="ref">${D.rot}</div
 section('stat','--c8','Stat priority & checkpoints','w-half',`<div class="ref">${D.stat}</div>`,{nav:'Stats'});
 document.querySelectorAll('.ref table').forEach(t=>{const w=document.createElement('div'); w.className='tw'; t.parentNode.insertBefore(w,t); w.appendChild(t);});
 nav.innerHTML=SECS.map(s=>`<a href="#${s.id}" style="--c:var(${s.cvar})">${s.num} ${esc(s.nav)}</a>`).join('');
-// PoB panel (top bar button) — remembers open/closed
-const pobPanel=document.getElementById('pobPanel'), pobBtn=document.getElementById('pobBtn');
-document.getElementById('pobText').value=D.pob||'';
-function setPob(open){ pobPanel.hidden=!open; pobBtn.setAttribute('aria-expanded',open?'true':'false'); pobBtn.setAttribute('aria-pressed',open?'true':'false'); }
-let pobOpen=false; try{pobOpen=localStorage.getItem('mg-pob-open')==='1';}catch(e){} setPob(pobOpen);
-pobBtn.addEventListener('click',()=>{ pobOpen=pobPanel.hidden; setPob(pobOpen); try{localStorage.setItem('mg-pob-open',pobOpen?'1':'0');}catch(e){} });
+// PoB: one click copies; dialog only if the clipboard is blocked
+const pobBtn=document.getElementById('pobBtn'), pobDlg=document.getElementById('pobDlg'), pobText=document.getElementById('pobText'), toastEl=document.getElementById('toast');
+pobText.value=D.pob||'';
+function toast(s){ toastEl.textContent=s; toastEl.classList.add('show'); clearTimeout(toast.t); toast.t=setTimeout(()=>toastEl.classList.remove('show'),2600); }
+pobBtn.addEventListener('click',async()=>{ try{ await navigator.clipboard.writeText(D.pob||''); toast('PoB code copied — paste it into Path of Building'); }catch(e){ pobDlg.showModal(); pobText.focus(); pobText.select(); } });
+document.getElementById('pobClose').addEventListener('click',()=>pobDlg.close());
 // collapse
 function saveClosed(){ const m={}; document.querySelectorAll('section.sec').forEach(s=>{ if(s.classList.contains('closed')) m[s.id]=true; }); closed=m; try{localStorage.setItem(LSC,JSON.stringify(m));}catch(e){} }
 function setOpen(sec,open){ sec.classList.toggle('closed',!open); sec.querySelector('.shead').setAttribute('aria-expanded',open?'true':'false'); }
-main.addEventListener('click',e=>{ const h=e.target.closest('.shead'); if(!h) return; const s=h.parentElement; setOpen(s,s.classList.contains('closed')); saveClosed(); });
-nav.addEventListener('click',e=>{ const a=e.target.closest('a'); if(!a) return; const s=document.getElementById(a.getAttribute('href').slice(1)); if(s&&s.classList.contains('closed')){ setOpen(s,true); saveClosed(); } });
+
+function showPage(id,save){ if(!SECS.some(s=>s.id===id)) id=SECS[0].id;
+  SECS.forEach(s=>{ const el=document.getElementById(s.id); el.hidden=s.id!==id; setOpen(el,true); });
+  nav.querySelectorAll('a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+id));
+  if(save){ try{localStorage.setItem('mg-page',id);}catch(e){} history.replaceState(null,'','#'+id); window.scrollTo({top:0}); } }
+nav.addEventListener('click',e=>{ const a=e.target.closest('a'); if(!a) return; e.preventDefault(); showPage(a.getAttribute('href').slice(1),true); });
+{ let p=location.hash.slice(1); if(!SECS.some(s=>s.id===p)){ try{p=localStorage.getItem('mg-page')||'';}catch(e){} } showPage(p,false); }
 const bossMain=document.getElementById('bossMain'), bossNav=document.getElementById('bossNav');
-const vis=()=>bossMain.hidden?main:bossMain;
-document.getElementById('openAll').addEventListener('click',()=>{vis().querySelectorAll('section.sec').forEach(s=>setOpen(s,true)); saveClosed();});
-document.getElementById('closeAll').addEventListener('click',()=>{vis().querySelectorAll('section.sec').forEach(s=>setOpen(s,false)); saveClosed();});
-// boss tab
-const bsecs=[...bossMain.querySelectorAll('section.sec')];
-bsecs.forEach(s=>{ if(closed&&closed[s.id]) setOpen(s,false); });
-bossMain.addEventListener('click',e=>{ const h=e.target.closest('.shead'); if(!h) return; const s=h.parentElement; setOpen(s,s.classList.contains('closed')); saveClosed(); });
-bossNav.innerHTML=bsecs.map(s=>`<a href="#${s.id}" style="--c:${s.style.getPropertyValue('--c')}">${s.querySelector('.n').textContent} ${esc(s.querySelector('h2').textContent.replace(/^[①-⑨]/,'').split(' — ')[0])}</a>`).join('');
-bossNav.addEventListener('click',e=>{ const a=e.target.closest('a'); if(!a) return; const s=document.getElementById(a.getAttribute('href').slice(1)); if(s&&s.classList.contains('closed')){ setOpen(s,true); saveClosed(); } });
+const bpages=[...bossMain.querySelectorAll('.bpage')];
+const curB=()=>bpages.find(p=>!p.hidden)||bpages[0];
+document.getElementById('openAll').addEventListener('click',()=>curB().querySelectorAll('details.boss').forEach(d=>d.open=true));
+document.getElementById('closeAll').addEventListener('click',()=>curB().querySelectorAll('details.boss').forEach(d=>d.open=false));
+bossNav.innerHTML=bpages.map(p=>`<a href="#${p.id}" style="--c:${p.style.getPropertyValue('--c')}">${esc(p.dataset.nav)}</a>`).join('');
+function showBossPage(id,save){ if(!bpages.some(p=>p.id===id)) id=bpages[0].id;
+  bpages.forEach(p=>p.hidden=p.id!==id); bossNav.querySelectorAll('a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+id));
+  if(save){ try{localStorage.setItem('mg-bpage',id);}catch(e){} history.replaceState(null,'','#'+id); window.scrollTo({top:0}); } }
+bossNav.addEventListener('click',e=>{ const a=e.target.closest('a'); if(!a) return; e.preventDefault(); showBossPage(a.getAttribute('href').slice(1),true); });
+{ let p=location.hash.slice(1); if(!bpages.some(x=>x.id===p)){ try{p=localStorage.getItem('mg-bpage')||'';}catch(e){} } showBossPage(p,false); }
 const tabB=document.getElementById('tabBuild'), tabX=document.getElementById('tabBoss');
 function showTab(boss,save){ main.hidden=boss; bossMain.hidden=!boss; nav.hidden=boss; bossNav.hidden=!boss; document.body.classList.toggle('boss',boss);
   tabB.setAttribute('aria-selected',boss?'false':'true'); tabX.setAttribute('aria-selected',boss?'true':'false');
   if(save){ try{localStorage.setItem('mg-tab',boss?'boss':'build');}catch(e){} } }
 tabB.addEventListener('click',()=>showTab(false,true)); tabX.addEventListener('click',()=>showTab(true,true));
-let startBoss=location.hash==='#bosses'; if(!location.hash){ try{startBoss=localStorage.getItem('mg-tab')==='boss';}catch(e){} }
+let startBoss=location.hash==='#bosses'||location.hash.startsWith('#b-'); if(!location.hash||!(startBoss||SECS.some(s=>'#'+s.id===location.hash))){ try{startBoss=startBoss||localStorage.getItem('mg-tab')==='boss';}catch(e){} }
 showTab(startBoss,false);
 // checklist
 const boxes=[...document.querySelectorAll('[role=checkbox][data-key]')];
@@ -314,7 +337,6 @@ function paint(){
 function saveLocal(){try{localStorage.setItem(LS,JSON.stringify({checks,updatedAt}));}catch(e){}}
 function setStatus(s){statusEl.textContent=s;}
 function changed(){ updatedAt=Date.now(); saveLocal(); paint(); scheduleSave(); }
-document.addEventListener('click',async e=>{ if(e.target.id==='copyPob'){ const ta=document.getElementById('pobText'), m=document.getElementById('pobMsg'); try{ await navigator.clipboard.writeText(ta.value); m.textContent='Copied — paste it into Path of Building.'; }catch(err){ ta.focus(); ta.select(); m.textContent='Selected — press Ctrl+C.'; } } });
 main.addEventListener('click',e=>{const b=e.target.closest('[role=checkbox][data-key]'); if(!b) return; const k=b.dataset.key; if(checks[k]) delete checks[k]; else { checks[k]=true;
   // ticking a support also ticks its parent skill gem (one way only; Alternative chips stay independent)
   if(b.classList.contains('chip')&&!b.classList.contains('main')){ const card=b.closest('.gcard'); const parent=card&&card.querySelector('.ghead .chip.main'); if(parent) checks[parent.dataset.key]=true; } }
@@ -322,25 +344,43 @@ main.addEventListener('click',e=>{const b=e.target.closest('[role=checkbox][data
 const hideBtn=document.getElementById('hideBtn');
 hideBtn.addEventListener('click',()=>{const on=hideBtn.getAttribute('aria-pressed')!=='true'; hideBtn.setAttribute('aria-pressed',on); document.body.classList.toggle('hide-done',on); hideBtn.textContent=on?'Show all':'Hide collected';});
 
-document.getElementById('kitBtn').addEventListener('click',()=>{
+const CRC=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+const crc32=b=>{let c=0xFFFFFFFF;for(let i=0;i<b.length;i++)c=CRC[(c^b[i])&255]^(c>>>8);return (c^0xFFFFFFFF)>>>0};
+function makeZip(files){const enc=new TextEncoder(),parts=[],cen=[];let off=0;
+  const u16=v=>[v&255,(v>>8)&255],u32=v=>[v&255,(v>>8)&255,(v>>16)&255,(v>>>24)&255];
+  for(const f of files){const nm=enc.encode(f.name),d=typeof f.data==='string'?enc.encode(f.data):f.data,c=crc32(d);
+    const h=new Uint8Array([...u32(0x04034b50),...u16(20),...u16(0x0800),...u16(0),...u16(0),...u16(0x21),...u32(c),...u32(d.length),...u32(d.length),...u16(nm.length),...u16(0)]);
+    parts.push(h,nm,d);
+    cen.push(new Uint8Array([...u32(0x02014b50),...u16(20),...u16(20),...u16(0x0800),...u16(0),...u16(0),...u16(0x21),...u32(c),...u32(d.length),...u32(d.length),...u16(nm.length),...u16(0),...u16(0),...u16(0),...u16(0),...u32(0),...u32(off)]),nm);
+    off+=h.length+nm.length+d.length}
+  const cs=cen.reduce((a,b)=>a+b.length,0);
+  return new Blob([...parts,...cen,new Uint8Array([...u32(0x06054b50),...u16(0),...u16(0),...u16(files.length),...u16(files.length),...u32(cs),...u32(off),...u16(0)])],{type:'application/zip'})}
+function kitSnapshot(){
   const tx=h=>String(h||'').replace(/<br\s*\/?>/gi,'\n').replace(/<[^>]+>/g,'').replace(/&amp;/g,'&').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&#x27;|&#39;/g,"'").replace(/&quot;/g,'"').replace(/[ \t]+/g,' ').trim();
-  const ver=(document.querySelector('.ver')||{}).textContent||'';
-  const L=[];
-  L.push('# MinionGuide — New league kit','','Generated '+new Date().toISOString().slice(0,10)+' from the guide page ('+ver.trim()+').','Site: https://countinbiskitsyo.github.io/MinionGuide/ · Repo: https://github.com/countinbiskitsyo/MinionGuide','');
-  L.push('Hi Claude — a new league/patch has started. Follow the procedure below, starting from scratch. The current build is attached only as a reference point to beat, not as something to keep.','','---','',D.league||'','---','','# Snapshot of the current build (reference only)','');
-  L.push('## '+document.querySelector('header h1').textContent,'');
-  L.push('### Gems (skill · Spirit · supports)');
+  const L=['# Snapshot of the current build (reference only — beat it, don\'t copy it)','','## '+document.querySelector('header h1').textContent,'','### Gems (skill · Spirit · supports)'];
   (D.gems||[]).forEach(g=>{L.push('- **'+g.name+'**'+(g.spirit?' ('+g.spirit+' Spirit)':'')+(g.sub?' — '+tx(g.sub):''));
     if(g.sup&&g.sup.length) L.push('  - supports: '+g.sup.map(s=>s[0]).join(', '));
     if(g.note) L.push('  - '+tx(g.note));});
   L.push('','### Ascendancy order'); (D.asc||[]).forEach(a=>L.push('- '+tx(a[1]).replace(/\n/g,' ')+' — '+tx(a[2])));
   L.push('','### Passive tree phases'); (D.tree||[]).forEach(r=>L.push('- '+tx(r[1])+': '+tx(r[2]).replace(/\n/g,' ')));
   L.push('','### Notes'); [].concat(D.gemNotes||[],D.treeNotes||[],D.ascNotes||[]).forEach(n=>L.push('- '+tx(n)));
-  L.push('','### PoB code (previous league)','','```',D.pob||'','```','');
-  const n=Object.values(checks).filter(Boolean).length; L.push('Checklist progress when exported: '+n+' ticks.');
-  const blob=new Blob([L.join('\n')],{type:'text/markdown'}); const a=document.createElement('a');
-  a.href=URL.createObjectURL(blob); a.download='MinionGuide_new_league_kit.md'; document.body.appendChild(a); a.click(); a.remove(); setTimeout(()=>URL.revokeObjectURL(a.href),1000);
-});
+  return L.join('\n')}
+document.getElementById('kitBtn').addEventListener('click',async()=>{
+  const btn=document.getElementById('kitBtn'),lbl=btn.textContent;btn.textContent='Building…';
+  const ver=((document.querySelector('.ver')||{}).textContent||'').trim(),day=new Date().toISOString().slice(0,10),dir='MinionGuide_NewLeagueKit_'+day+'/';
+  const files=[];const missing=[];
+  const get=async p=>{try{const r=await fetch(p,{cache:'no-store'});if(!r.ok)throw 0;return new Uint8Array(await r.arrayBuffer())}catch(e){missing.push(p);return null}};
+  for(const p of ['dev/HANDOFF.md','README.md',...(D.harness||[]).map(f=>'dev/pob_harness/'+f)]){const d=await get(p);if(d)files.push({name:dir+p,data:d})}
+  const ticks=Object.keys(checks).filter(k=>checks[k]);
+  files.unshift(
+    {name:dir+'00_READ_ME_CLAUDE.md',data:['# MinionGuide — New league kit','','Generated '+day+' from the guide page ('+ver+').','Site: https://countinbiskitsyo.github.io/MinionGuide/ · Repo: https://github.com/countinbiskitsyo/MinionGuide','',
+      'Hi Claude — Adam is starting a new Path of Exile 2 league or patch. Please:','1. Read `LEAGUE_START.md` and follow it step by step, from scratch.','2. Use `dev/HANDOFF.md` for history and lessons, and `dev/pob_harness/` for the measurement scripts.','3. Treat `build_snapshot.md` and `PoB_code.txt` as the build to BEAT, not to keep.','4. Ask Adam for the new patch notes if they aren\'t attached.','',
+      'Contents: LEAGUE_START.md · build_snapshot.md · PoB_code.txt · progress.json · dev/HANDOFF.md · README.md · dev/pob_harness/*',missing.length?'\nCould not be included (open the repo instead): '+missing.join(', '):''].join('\n')},
+    {name:dir+'LEAGUE_START.md',data:D.league||''},
+    {name:dir+'build_snapshot.md',data:kitSnapshot()},
+    {name:dir+'PoB_code.txt',data:D.pob||''},
+    {name:dir+'progress.json',data:JSON.stringify({guide:ver,exported:new Date().toISOString(),ticked:ticks.length,ticks},null,1)});
+  const a=document.createElement('a');a.href=URL.createObjectURL(makeZip(files));a.download=dir.slice(0,-1)+'.zip';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),2000);btn.textContent=lbl});
 const resetBtn=document.getElementById('resetBtn'); let armed=null;
 resetBtn.addEventListener('click',()=>{ if(!armed){resetBtn.classList.add('arm'); resetBtn.textContent='Click again to clear every tick'; armed=setTimeout(()=>{armed=null;resetBtn.classList.remove('arm');resetBtn.textContent='Clear all ticks';},4000); return;}
   clearTimeout(armed); armed=null; resetBtn.classList.remove('arm'); resetBtn.textContent='Clear all ticks'; checks={}; changed(); });

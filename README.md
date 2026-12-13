@@ -22,12 +22,12 @@ The page has seven numbered sections. Each one can be collapsed, and the page re
 
 **Hover over any gem or support** to see what it does in game and why it's in that slot (with the measured gain). Ticking a support also ticks its skill gem.
 
-The page has two tabs: **Build guide** and **Boss guide** (fight-by-fight tactics, starting with Arbiter of Ash). The top bar also has:
+The page has two tabs. **Build guide** has seven pages (Gems, Ascendancy, Spectres, Tree, Gear, How to play, Stats). **Boss guide** has a page per act (1–6) plus Endgame, with every 1.0 campaign boss as an expandable entry. The top bar also has:
 
-- **PoB code** — opens the Path of Building code with a one-click Copy button (final tree, 4 levelling checkpoints, full gem loadout).
+- **Copy PoB code** — one click copies the Path of Building code (final tree, 4 levelling checkpoints, full gem loadout). It always matches the guide version.
 - **Expand all / Collapse all**, **Hide collected**, and **Sync**.
 
-**New league kit ⤓** (page footer): at the start of a new league or patch, download it and send it to Claude. It holds the full re-evaluation procedure ([dev/LEAGUE_START.md](dev/LEAGUE_START.md)) and a snapshot of the current build.
+**New league kit ⤓** (page footer): at the start of a new league or patch, download the zip and send it to Claude. It holds the full re-evaluation procedure ([dev/LEAGUE_START.md](dev/LEAGUE_START.md)), the handoff, the measurement scripts, a snapshot of the current build, the PoB code and your progress.
 
 ## Syncing (optional)
 

@@ -1,3 +1,4 @@
+import os
 """Build index.html (the live page) from the template + data. Run from the repo root:
    python3 dev/source/build_index.py
 For each release, edit the version in checklist_template.html (<title> and the hero '.ver' line)."""
@@ -14,6 +15,7 @@ gn=[n for n in re.findall(r'<div class="note[^"]*">.*?</div>',d['gear'],re.S) if
 d['gearNotes']='<div class="notes" style="margin-top:0;margin-bottom:12px">'+''.join(gn)+'</div>'
 d['pob']=rd('..','PoB_code.txt').strip()
 d['league']=rd('..','LEAGUE_START.md')
+d['harness']=sorted(f for f in os.listdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','pob_harness')) if not f.startswith('.'))
 d['desc']=json.loads(rd('gem_descriptions.json'))             # in-game gem descriptions (tooltips)
 out=t.replace('__BOSS__',rd('boss_sections.html')).replace('__DATA__',json.dumps(d,ensure_ascii=False).replace('</','<\\/'))
 open(os.path.join(H,'..','..','index.html'),'w',encoding='utf-8').write(out)

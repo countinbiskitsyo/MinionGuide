@@ -6,6 +6,10 @@ carry anything over from the previous league just because the previous build use
 support, Spirit gem, ascendancy node and passive must win a fresh measurement.
 
 ## 0. What Adam wants (fixed goals)
+- **His nine words — score everything against all of them together:** Synergy · Efficiency · Optimal · Minion army size ·
+  Minion DPS · Minion survivability · My survivability · My Spirit · Effectiveness. No single number is optimised on its own.
+- The nine words are NOT in priority order. When they conflict: **his survival is near the top** (he dies in boss fights),
+  **minion survival close behind** (minions resummon, but if they all die his DPS is zero), then army size, DPS and Spirit. Resistances are always capped (elemental 75%, chaos as high as gear allows).
 - The most efficient MASS summoner: as many minions as possible, lots of Spirit, good survivability
   for himself AND his minions. Not tied to a class or ascendancy.
 - **At most 4 buttons** he has to press (dodge roll not counted). Prefer passive/automatic effects
@@ -48,6 +52,11 @@ support, Spirit gem, ascendancy node and passive must win a fresh measurement.
 - Single-copy minions (e.g. Raging Spirits, Ravenous Swarm) first, then spend the rest of the Spirit
   on the best stackable minion.
 
+- **Spectres must be ranked fully supported on the full build** (combo2.lua per candidate) — unsupported rankings mislead.
+  Then score army MIXES (armyopt.lua): spectre type × copies × stackable minion count, with the full composite score.
+  Spirit check = sum of each group's groupStats — PoB caps SpiritReserved at your Spirit, so it can't detect over-budget armies.
+- After the army changes, re-run the tree hill-climb with that army (treeswap5.lua pattern) until a full pass finds nothing.
+
 ## 5. Buttons and Spirit gems (measured, ≤ 4 buttons)
 - Survey ALL skill gems (`allgems.lua`). Measure every curse (cast and in a curse aura/meta gem),
   offering, mark, warcry, command, Spirit buff and meta/trigger gem against the army (`cand.lua`):
@@ -57,9 +66,17 @@ support, Spirit gem, ascendancy node and passive must win a fresh measurement.
   level 5 = 6 mana vs 37 at 20).
 
 ## 6. Passive tree (measured, thorough)
-1. Greedy pass (`treeopt.lua`): notables by gain per point. Score =
-   ln(army DPS incl. Spirit → extra copies) + ln(player EHP) + 0.5·ln(front-line minion EHP).
-   Include temporary-minion uptime (e.g. Raging Spirits limited by casts/mana).
+1. Score (treeswap4.lua):  ln(army DPS, with spare Spirit converted to extra minion copies and temporary-minion uptime)
+   + 1.5·ln(player EHP) + 0.5·ln(player smallest max hit) + 0.3·ln(player recovery/s: regen + ½ ES recharge)
+   + 1.5·ln(mEHP / (mEHP + 5000))  — minion UPTIME, not raw toughness: it stops paying once minions survive.
+   (A plain ln(minion EHP) term bought minion EHP up to 41k for −46% army in 1.0 — don't.)   Player 2.3 > minions 1.5 > army 1.   A log weight w means "1% of this is worth w% of army damage".
+   Test setup: resistances CAPPED in config (gear's job), full gear set, level 95.
+   **Life vs Energy Shield vs hybrid is decided by measurement, never assumed:** run the whole search once per gear
+   profile (gear.lua: ES, LIFE = armour+life, HYB = armour/ES+life, ESL = ES+life bases) with the same affix budget
+   and pick the profile whose finished tree scores highest. Report the runner-up and the margin.
+   Greedy start: START='' fills the tree from scratch by gain per point.
+   Long runs: the cloud session stops background jobs between messages — always pass CKPT (resume file) and keep the
+   turn alive with ≤10-minute sleeps until the log shows FINAL. Compare the new tree with the previous one in the same gear.
 2. Hill-climb (`treeswap3.lua`, uses PoB's `getMiscCalculator` for speed): remove each notable plus its
    dead-end path, refill from every notable/keystone and relevant small node within 8 points; keep
    only improvements; repeat until a full pass finds nothing. Run from TWO different starting trees.
@@ -74,9 +91,19 @@ support, Spirit gem, ascendancy node and passive must win a fresh measurement.
 5. `order.lua`: re-sequence the final node set into a levelling order; group small nodes under the
    next notable. Export 4 checkpoints + final into the PoB code.
 
+## 6b. Spectres by act, bosses, flasks, jewels
+- Spectres: spec3.lua surveys every spectre skill with a spawn location; map "(Act N)" locations to acts; best bare DPS/Spirit
+  per act; then run combo.lua with full supports for the final keeper candidates. Check when the Spectre gem becomes available.
+- Bosses: PoB `Data/WorldAreas.lua` lists every campaign area with level, monsters and `bossVarieties` — regenerate the boss list
+  with make_bosses.py, then refresh tips from current act guides (mark new/undocumented bosses honestly).
+- Jewels: score every jewel mod (ModJewel.lua, max roll) with modscore.lua; note which jewel type rolls it (weightKey).
+- Flasks: read ModFlask.lua; prefer mods that fit the build (e.g. Life Recovery to Minions, ailment suffixes if no charms).
+- Uniques: verify every unique the guide names still exists and still has the stated mod (Data/Uniques/*.lua).
+
 ## 7. Ascendancy order, gear, stat priority
 - Measure each ascendancy notable's marginal value; measure stat priorities (army ×, EHP ×).
-- Gear: which slots roll +minion levels, flat/% Spirit, charm slots, etc. (PoB `ModItem.lua`).
+- Gear: which slots roll +minion levels, flat/% Spirit, charm slots, etc. (PoB `ModItem.lua`); use REALISTIC top rolls for the example gear.
+- Stat priority: modscore.lua with the same combined score as the tree (one row per stat).
 - Survey uniques for Spirit / minion levels / minion limit / reservation — optional only.
 
 ## 8. Write and ship

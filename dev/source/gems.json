@@ -4,7 +4,7 @@
   "name": "Skeletal Brute",
   "kind": "spirit",
   "spirit": "41",
-  "sub": "×6 — your main army · Q = Shattering Roar",
+  "sub": "×2 — Muster kind + Q = Shattering Roar",
   "sup": [
    [
     "Muster",
@@ -12,7 +12,7 @@
     null,
     null,
     null,
-    "More damage for each different kind of reviving Undead minion — you run 5 kinds (Brute, Sniper, Warrior, Cleric, spectre): 1.35×. Gem tier 3: cut it from an Uncut Support Gem of level 3+.",
+    "More damage for each different kind of reviving Undead minion — you run 5 kinds (Boar spectre, Brute, Sniper, Warrior, Cleric): 1.35×. Gem tier 3: cut it from an Uncut Support Gem of level 3+.",
     "~Lv 33"
    ],
    [
@@ -52,7 +52,7 @@
     "~Lv 55"
    ]
   ],
-  "note": "8,609 DPS each, 51,657 for all 6 (41 Spirit each) — the best Spirit-for-damage minion you can stack in 1.0 (exhaustive support search). Every spare 41 Spirit = one more Brute. Their command (Q) has a 3 s cooldown: Intimidate = +10% army damage. Gem tier 13.",
+  "note": "6,974 DPS each, 13,948 for both (41 Spirit each). Two stay with the Boars: they keep the Brute Muster kind and give you Shattering Roar. Spare Spirit of 41+ = one more Brute. Their command (Q) has a 3 s cooldown: Intimidate = +10% army damage. Gem tier 13.",
   "lv": "Lv 52"
  },
  {
@@ -77,7 +77,7 @@
     null,
     null,
     null,
-    "More damage for each different kind of reviving Undead minion — you run 5 kinds (Brute, Sniper, Warrior, Cleric, spectre): 1.35×. Gem tier 3: cut it from an Uncut Support Gem of level 3+.",
+    "More damage for each different kind of reviving Undead minion — you run 5 kinds (Boar spectre, Brute, Sniper, Warrior, Cleric): 1.35×. Gem tier 3: cut it from an Uncut Support Gem of level 3+.",
     "~Lv 33"
    ],
    [
@@ -108,7 +108,7 @@
     "~Lv 16"
    ]
   ],
-  "note": "Each fire spell you cast spawns up to 2. Limit 12, 6.3 s each (the tree adds +2 limit and duration). 4,401 DPS per spirit → about 52,812 with 12.0 alive at your mana regeneration — your best damage per Spirit by far. Gem tier 4.",
+  "note": "Each fire spell you cast spawns up to 2. Limit 12, 6.3 s each (the tree adds +2 limit and duration). 3,733 DPS per spirit → about 44,790 with 12.0 alive at your mana regeneration — your best damage per Spirit by far. Gem tier 4.",
   "lv": "Lv 10"
  },
  {
@@ -165,16 +165,16 @@
     "~Lv 55"
    ],
    [
-    "Rapid Attacks II",
-    "dex",
+    "Minion Mastery",
+    "int",
     null,
     null,
     null,
-    "More attack speed for the minion. Gem tier 4: cut it from an Uncut Support Gem of level 4+. Until then: Rapid Attacks I.",
-    "~Lv 45"
+    "+1 level for the Cleric (more Life and healing). Gem tier 5: cut it from an Uncut Support Gem of level 5+.",
+    "~Lv 55"
    ]
   ],
-  "note": "7,542 DPS per swarm in PoB, which counts only one; you get 5 at gem level 17+ (unverified in game — guides call it utility). Breaks armour and poisons. Not Undead. Gem tier 4.",
+  "note": "5,993 DPS per swarm in PoB, which counts only one; you get 5 at gem level 17+ (unverified in game — guides call it utility). Breaks armour and poisons. Not Undead. Gem tier 4.",
   "lv": "Lv 10"
  },
  {
@@ -199,7 +199,7 @@
     null,
     null,
     null,
-    "More damage for each different kind of reviving Undead minion — you run 5 kinds (Brute, Sniper, Warrior, Cleric, spectre): 1.35×. Gem tier 3: cut it from an Uncut Support Gem of level 3+.",
+    "More damage for each different kind of reviving Undead minion — you run 5 kinds (Boar spectre, Brute, Sniper, Warrior, Cleric): 1.35×. Gem tier 3: cut it from an Uncut Support Gem of level 3+.",
     "~Lv 33"
    ],
    [
@@ -230,15 +230,15 @@
     "~Lv 45"
    ]
   ],
-  "note": "4,526 DPS for 26 Spirit, plus +7% to every Muster minion as a separate kind.",
+  "note": "3,666 DPS for 26 Spirit, plus +7% to every Muster minion as a separate kind.",
   "lv": "Lv 1"
  },
  {
   "key": "gem0:skill:Summon Spectre",
   "name": "Summon Spectre",
   "kind": "spirit",
-  "spirit": "54",
-  "sub": "→ 1 Zealous Excavator · Act 4 The Excavation · skill 1 (Orb Explosion) · Muster kind",
+  "spirit": "66",
+  "sub": "→ ×3 Diretusk Boar · Act 3 Chimeral Wetlands / Infested Barrens · skill 1 · your main army",
   "sup": [
    [
     "Muster",
@@ -246,7 +246,7 @@
     null,
     null,
     null,
-    "More damage for each different kind of reviving Undead minion — you run 5 kinds (Brute, Sniper, Warrior, Cleric, spectre): 1.35×. Gem tier 3: cut it from an Uncut Support Gem of level 3+.",
+    "More damage for each different kind of reviving Undead minion — you run 5 kinds (Boar spectre, Brute, Sniper, Warrior, Cleric): 1.35×. Gem tier 3: cut it from an Uncut Support Gem of level 3+.",
     "~Lv 33"
    ],
    [
@@ -259,13 +259,22 @@
     "~Lv 45"
    ],
    [
-    "Concentrated Area",
-    "int",
+    "Pure Brutality",
+    "str",
     null,
     null,
     null,
-    "Smaller area, more area damage — the hit is an area explosion. Gem tier 1: cut it from an Uncut Support Gem of level 1+.",
-    "~Lv 1"
+    "Gain extra Physical damage, less elemental (the 1.0 name of Brutality III). Gem tier 5: cut it from an Uncut Support Gem of level 5+. Until then: Brutality II (or I).",
+    "~Lv 55"
+   ],
+   [
+    "Heavy Swing",
+    "str",
+    null,
+    null,
+    null,
+    "Slower, much harder melee hits — a net gain for the Brute and the swarms. Gem tier 4: cut it from an Uncut Support Gem of level 4+.",
+    "~Lv 45"
    ],
    [
     "Controlled Destruction",
@@ -275,18 +284,9 @@
     null,
     "30% more spell hit damage — the monster's skill is a spell. Gem tier 1: cut it from an Uncut Support Gem of level 1+.",
     "~Lv 1"
-   ],
-   [
-    "Chaos Attunement",
-    "int",
-    null,
-    null,
-    null,
-    "Gain 20% of damage as extra Chaos damage. Gem tier 3: cut it from an Uncut Support Gem of level 3+.",
-    "~Lv 33"
    ]
   ],
-  "note": "Only one: 8,914 DPS for 54 Spirit, but it's the 5th Muster kind (+7% to everything with Muster). 1.0 cut spectre SPELL damage — PoB doesn't apply that yet and shows ~3× too much for spell spectres; these numbers include the fix. Very slow (movement 11).",
+  "note": "13,446 DPS each, 40,339 for all 3 (66 Spirit each) — 226 damage per Spirit fully supported, the best of every minion and spectre tested (Brute 192, Sun Clan Scavenger 222, Tombshrieker 180, Excavator 157). Tankiest front line too (18,249 EHP each). Bind one, then add copies with Spirit.",
   "lv": "Lv 22"
  },
  {
@@ -302,7 +302,7 @@
     null,
     null,
     null,
-    "More damage for each different kind of reviving Undead minion — you run 5 kinds (Brute, Sniper, Warrior, Cleric, spectre): 1.35×. Gem tier 3: cut it from an Uncut Support Gem of level 3+.",
+    "More damage for each different kind of reviving Undead minion — you run 5 kinds (Boar spectre, Brute, Sniper, Warrior, Cleric): 1.35×. Gem tier 3: cut it from an Uncut Support Gem of level 3+.",
     "~Lv 33"
    ],
    [
@@ -342,7 +342,7 @@
     "~Lv 45"
    ]
   ],
-  "note": "4,406 DPS for 0 Spirit. Front-line bodies.",
+  "note": "3,569 DPS for 0 Spirit. Front-line bodies.",
   "lv": "Lv 1"
  },
  {
@@ -381,7 +381,7 @@
   "spirit": null,
   "sub": "W — targets a skeleton, no corpse",
   "sup": [],
-  "note": "Biggest button: +48% army damage. Gem tier 5.",
+  "note": "Biggest button: +49% army damage. Gem tier 5.",
   "lv": "Lv 14"
  },
  {

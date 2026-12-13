@@ -30,5 +30,5 @@ function groupStats(g)
  local sp=0 for _,a in ipairs(B.calcsTab.mainEnv.player.activeSkillList) do if a.socketGroup==g then sp=math.max(sp,a.skillData.SpiritReservedBase or 0) end end
  return sp
 end
-EXC="Metadata/Monsters/TwilightOrder/TwilightOrderExcavators/Orb/ExcavatorOrb"
-EXCSUP={"Muster","Feeding Frenzy II","Concentrated Area","Controlled Destruction","Chaos Attunement"}
+EXC=EXC or "Metadata/Monsters/TwilightOrder/TwilightOrderExcavators/Orb/ExcavatorOrb"
+EXCSUP=EXCSUP or {"Muster","Feeding Frenzy II","Concentrated Area","Controlled Destruction","Chaos Attunement"}

@@ -21,7 +21,10 @@ local function score()
  local free=(o.Spirit or 0)-((o.SpiritReserved or 0)-cost)
  local copies=math.max(free/cost,0.5)
  local army=dps*copies+rdps*alive
- return math.log(army)+ (WEHP or 1)*math.log(math.max(o.TotalEHP or 1,1)), army, o.TotalEHP or 0, o.Spirit or 0, copies, o
+ local ehp=math.max(o.TotalEHP or 1,1) local mh=math.max(o.SecondMinimalMaximumHitTaken or ehp,1)
+ local rec=(o.LifeRegenRecovery or 0)+(o.EnergyShieldRegenRecovery or 0)+0.5*(o.EnergyShieldRecharge or 0)
+ local me=math.max((o.Minion or {}).TotalEHP or 1,1)
+ return math.log(army)+1.5*math.log(ehp)+0.5*math.log(mh)+0.3*math.log(math.max(rec,1))+1.5*math.log(me/(me+5000)), army, o.TotalEHP or 0, o.Spirit or 0, copies, o
 end
 calc()
 local spec=B.spec

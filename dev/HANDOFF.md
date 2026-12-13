@@ -6,11 +6,11 @@
 **Session start:** `git clone https://github.com/countinbiskitsyo/MinionGuide`, read this file, rebuild with `python3 dev/source/build_index.py`.
 Ask which version the site shows before assuming earlier zips were uploaded.
 
-**Current versions:** Guide **v3.6** (PoE2 1.0, Druid / Shaman; the Boss guide is now a TAB inside index.html) · PoB code **v3.4**.
+**Current versions:** Guide **v3.9** (PoE2 1.0, Druid / Shaman; the Boss guide is now a TAB inside index.html) · PoB code = same number (v3.9; separate PoB numbering dropped).
 
 **NEW LEAGUE / NEW PATCH:** follow `dev/LEAGUE_START.md` step by step (full re-evaluation: class, army, supports, buttons, tree incl.
 minion survival and notables PoB can't measure). Adam's page has a **New league kit ⤓** button (page footer, next to Clear all ticks) that
-downloads that procedure plus a snapshot of the current build and PoB code — he sends it at the start of each league.
+downloads a ZIP (procedure, handoff, harness scripts, build snapshot, PoB code, progress) — he sends it at the start of each league.
 
 **Delivery rules (user's):** every delivery bumps the version; one zip per guide with ONLY changed files laid out like the repo root;
 one zip `MinionBuildGuide_v3_##.zip` (folder inside = zip name) — since v3.2 the Boss guide is part of the same page, so there is
@@ -696,3 +696,46 @@ Manual verdicts in the tree notes: Gravedigger/Restless Dead optional swaps; the
 report2.lua now writes R.minion (BruteEHP, BruteLife, BruteFire, BruteChaos, RSEHP). make_guide.py reads TREELOG env (default orderA3).
 dev/LEAGUE_START.md: permanent procedure for Claude. Page: "New league kit ⤓" button builds a Markdown file client-side
 (LEAGUE_START.md embedded via build_index.py as D.league + gems, ascendancy, tree phases, notes, PoB code, tick count).
+
+## v3.7 + PoB code v3.5 (2026-12-12) — survival-first re-score, ES vs Life measured, kit is a zip
+Adam: his survival near the top, minion survival close behind (minions resummon, but all dead = 0 DPS); nine words (Synergy,
+Efficiency, Optimal, Minion army size, Minion DPS, Minion survivability, My survivability, My Spirit, Effectiveness) — not ordered.
+treeswap4.lua score: ln(army) + 1.5 ln(EHP) + 0.5 ln(SecondMinimalMaximumHitTaken) + 0.3 ln(regen + ½ ES recharge)
++ 1.5 ln(mEHP/(mEHP+5000)) [uptime; a plain ln(mEHP) term kept buying minion EHP to 41k for −46% army — rejected].
+Checkpoint/resume: CKPT file written after every pick/accept (the cloud session kills background jobs between messages).
+gear.lua: full gear profiles ES / LIFE / HYB / ESL with equal affix budget; config caps all resistances (+150%).
+Greedy-from-scratch EHP (old weights): ES 31.4k, ESL 20.1k, HYB 20.6k, LIFE 13.4k at equal army → ES chosen; then two ES hill-climbs
+(from v3.5 tree A2 and from greedy). A2-start won (34.04 vs 33.94). Tree E = orderE.log.
+Numbers (ES gear, capped res): army 121,145; EHP 36,560 (v3.5 33,671; v3.6 29,551); ES 13,387; Life 1,374; Spirit 397/400;
+Brute 7,860 DPS, EHP 15,411 (v3.5 3,143; v3.6 18,272), fire res 83%, chaos 0%; RS 3,201 EHP. +100 ES 1.045× EHP vs +100 Life 1.011×.
+Attribute nodes: first 14 Int (rings carry +Int), 1 Dex, rest Str. 24 phases.
+New league kit: client-side store-only ZIP (CRC32 in JS): 00_READ_ME_CLAUDE.md, LEAGUE_START.md, build_snapshot.md, PoB_code.txt,
+progress.json, dev/HANDOFF.md, README.md, dev/pob_harness/* (fetched from GitHub Pages; list embedded by build_index as D.harness).
+
+## v3.8 (2026-12-12) — full re-check, 1.0 boss tab, page per tab
+- Supports re-searched exhaustively on tree E + ES gear (combo.lua, c8_*.txt): Brute, Raging Spirits, Excavator, Sniper, Warrior unchanged;
+  Ravenous Swarm: Minion Mastery replaces Rapid Attacks II (6,701 DPS). Vaal Guard spectre supported: 4,911 DPS / 45 Spirit vs Excavator 8,486 / 54.
+- Minion gem survey (minsurvey.lua): Brute 55.7 bare DPS/Spirit > Sniper 49.1 > Reaver 35.4 (Unearth/Raise Zombie need corpses + a button).
+- Spectres (spec3.lua, 633 skills, campaign spawnLocation): Act 1 none (gem ~Lv 22), Act 2 Sun Clan Scavenger / Serpent Shaman,
+  Act 3 Vaal Guard (Utzaal, grenade), Act 4 Zealous Excavator (keeper), Acts 5–6 nothing better.
+- Example gear now ES2 (gear.lua) = realistic top rolls from ModItem.lua (flat ES +96, %ES 100–110%, life +159–250). Finished tree:
+  EHP 43,937, ES 16,541, Life 1,374; ES+Life gear 28,279; Life+Armour 14,819. Old trees in ES2: v3.5 40,612, v3.6 35,379.
+- Stat priority = modscore.lua composite (same score as the tree); jewels (jewelmods.txt, 191 mods): Sapphire %ES, minion damage,
+  minion attack/cast speed, minion chaos res; Ruby minion life/phys DR. Flasks (ModFlask.lua): life flask "Life Recovery to Minions",
+  ailment-immunity suffixes (no charms). Gear: sceptre % Spirit up to 65%, body +61 Spirit, amulet +50; Bones of Ullr (not Thunderstep) = Undead reservation boots.
+- Boss tab: make_bosses.py generates boss_sections.html from PoB Data/WorldAreas.lua bossVarieties (85 entries: 67 campaign bosses + 13 league
+  champions; Acts 1–6) + tips from conquestcapped/maxroll/game8 1.0-era guides; Act 6 tips general (new, undocumented). Endgame page keeps the Arbiter breakdown.
+- Page: every build section and every boss act is its own page (nav tabs, hash + localStorage); Expand/Collapse only on boss pages;
+  "Copy PoB code" copies on click (dialog with selected text only if the clipboard is blocked); header shows "Guide vX.Y · updated date".
+
+## v3.9 (2026-12-12) — army re-optimised around spectres, tree re-checked, Act 6 + pinnacle data
+- Supported spectre search (combo2.lua, SPECID/SPECSK): DPS/Spirit Diretusk Boar 226 (14,941/66), Sun Clan Scavenger 222, Serpent Shaman 196,
+  Brute 192, Tombshrieker 180, Excavator 157, Vaal Guard 109. Unsupported ranking (spec3) was misleading — always rank supported, full build.
+- Rule assumed: ONE spectre type, any number of copies (copies confirmed by guides; several different spectre gems unconfirmed).
+- armyopt.lua: spectre type × copies × Brutes scored with the full composite; Spirit check = sum of groupStats (PoB caps SpiritReserved!).
+  Winner 3 Boars + 2 Brutes (+4% army, +43% front-line EHP vs 1 Excavator + 6 Brutes on tree E).
+- treeswap5.lua (ARMY='boar') hill-climb from tree E: +Bastion of the Forest, +Iron Slippers, Fleshcrafting for Crystalline Flesh → tree F
+  (orderF.log, 25 phases). Final: army 112,305, EHP 51,439, ES 16,796, Life 1,431, Spirit 377/400, Boar EHP 18,249, Brute EHP 12,122
+  (fire 66%). Attribute nodes: 13 Int, 1 Dex. Env for all scripts: dev/pob_harness/ENV39.txt.
+- Boss tab: Act 6 mechanics (outputlag.com), life multipliers + weakest element for 64 campaign bosses and the 1.0 pinnacle list (metabot.gg).
+- Guide: levelling army plan per act, "check these in your first hours" list (How to play).
