@@ -6,7 +6,7 @@
 **Session start:** `git clone https://github.com/countinbiskitsyo/MinionGuide`, read this file, rebuild with `python3 dev/source/build_index.py`.
 Ask which version the site shows before assuming earlier zips were uploaded.
 
-**Current versions:** Guide **v3.11** (PoE2 1.0, Druid / Shaman; the Boss guide is now a TAB inside index.html) · PoB code = same number (v3.11; separate PoB numbering dropped).
+**Current versions:** Guide **v3.12** (PoE2 1.0, Druid / Shaman; the Boss guide is now a TAB inside index.html) · PoB code = same number (v3.12; separate PoB numbering dropped).
 
 **NEW LEAGUE / NEW PATCH:** follow `dev/LEAGUE_START.md` step by step (full re-evaluation: class, army, supports, buttons, tree incl.
 minion survival and notables PoB can't measure). Adam's page has a **New league kit ⤓** button (page footer, next to Clear all ticks) that
@@ -752,3 +752,10 @@ progress.json, dev/HANDOFF.md, README.md, dev/pob_harness/* (fetched from GitHub
   supports "Uncut N · zone A+" (Uncut Support Gem levels 1–5 drop from area 1/16/33/45/55; supports have no character requirement).
   Skeletal Warrior = "from sceptre". Tooltips give the full sentence. Spectre tier 7 from 1.0 patch notes (gem not in PoB data).
 - Checked: Elemental Penetration real gem is Tier 2 and Skeletal Sniper Tier 1 (Tier 0 entries in Gems.lua are legacy ids).
+
+## v3.12 (2026-12-13) — spam-spell options on How to play
+- Raging Spirits 1.0 rule: "Fire Spells you use yourself"; area spells 1 spirit per 1.5 m radius, projectiles 1 on hit, max 2 per cast.
+- Every Spell+Fire skill in the data checked (spam.lua): gems Tornado, Ember, Firestorm, Fireball, Living Bomb, Flame Wall usable;
+  Volcano/Flameblast (release), Incinerate (needs fuel), Elemental Weakness (90+ mana/s), Snap/Detonate Dead ruled out; staff/wand spells
+  need main-hand weapon (wand can't be off-hand: CalcSetup.lua); Ball Lightning lacks the Fire tag. Spirits of Solerai 30 Spirit (23 spare).
+- User hasn't picked a spam spell yet: guide still uses Ember on E, Shattering Roar on Q. If Tornado on Q: Roar → E.

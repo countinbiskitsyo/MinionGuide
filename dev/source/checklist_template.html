@@ -215,6 +215,15 @@ details.boss>summary::before{transform:none!important}details.boss[open]>summary
  details.boss>summary b{font-size:15px}
  .bact{font-size:18px}
  #toast{max-width:90vw;text-align:center}
+ .sec table.spam{display:block;overflow:visible}
+ table.spam tr:first-child{display:none}
+ table.spam,table.spam tbody,table.spam tr,table.spam td{display:block;width:auto}
+ table.spam tr{border:1px solid var(--line);border-left:4px solid var(--c);border-radius:10px;margin:0 0 10px;padding:6px 10px;background:var(--surface)}
+ table.spam td{border:0;padding:2px 0;font-size:15px;display:grid;grid-template-columns:100px minmax(0,1fr);column-gap:8px}
+ table.spam td::before{content:attr(data-label);color:var(--muted);font-size:13px;padding-top:2px}
+ table.spam td>*{grid-column:2}
+ table.spam td[data-label="Spell"]{font-size:17px;padding-bottom:4px;display:block}
+ table.spam td[data-label="Spell"]::before{display:none}
 }
 </style>
 </head>
@@ -223,20 +232,20 @@ details.boss>summary::before{transform:none!important}details.boss[open]>summary
   <header class="hero">
     <h1>Minion Army Druid — Shaman</h1>
     <p>Path of Exile 2 1.0 guide and checklist. Tick each gem, support, ascendancy point and tree phase as you get it.</p>
-    <span class="ver" data-tip="Guide version — the PoB code always matches it."><b>Guide v3.11</b> <span class="dim">· updated 2026-12-12</span></span>
+    <span class="ver" data-tip="Guide version — the PoB code always matches it."><b>Guide v3.12</b> <span class="dim">· updated 2026-12-12</span></span>
     <div class="total"><div class="label"><span id="totText">Collected 0 of 0</span><span id="totPct">0%</span></div><div class="bar"><i id="totBar"></i></div></div>
   </header>
   <div class="tabs" role="tablist" aria-label="Guide"><button type="button" role="tab" id="tabBuild" aria-selected="true" aria-controls="main">Build guide</button><button type="button" role="tab" id="tabBoss" aria-selected="false" aria-controls="bossMain" data-tip="Fight-by-fight boss tactics for this build.">Boss guide</button></div>
   <nav class="top" aria-label="Sections">
     <div class="navscroll" id="nav"></div><div class="navscroll" id="bossNav" hidden></div>
-    <button class="tog" id="pobBtn" type="button" aria-expanded="false" aria-controls="pobPanel" data-tip="Copies the Path of Building code (guide v3.11) to your clipboard.">Copy PoB code</button>
+    <button class="tog" id="pobBtn" type="button" aria-expanded="false" aria-controls="pobPanel" data-tip="Copies the Path of Building code (guide v3.12) to your clipboard.">Copy PoB code</button>
     <button class="tog" id="openAll" type="button" data-tip="Open every boss on this page.">Expand all</button>
     <button class="tog" id="closeAll" type="button" data-tip="Close every boss on this page.">Collapse all</button>
     <button class="tog" id="hideBtn" type="button" aria-pressed="false" data-tip="Hide everything you have already ticked, leaving only what you still need.">Hide collected</button>
     <button class="tog" id="syncBtn" type="button" data-tip="Optional: back up your ticks to your GitHub account.">Sync</button>
   </nav>
   <div class="status" id="status" role="status">Saved on this device only.</div>
-  <dialog id="pobDlg" aria-label="Path of Building code"><b>Path of Building code — guide v3.11</b><div class="meta">Copied to your clipboard. If not, it's selected below: press Ctrl+C. In PoB: Import/Export Build → paste → Import.</div><textarea id="pobText" readonly aria-label="Path of Building code"></textarea><button type="button" class="tog" id="pobClose">Close</button></dialog>
+  <dialog id="pobDlg" aria-label="Path of Building code"><b>Path of Building code — guide v3.12</b><div class="meta">Copied to your clipboard. If not, it's selected below: press Ctrl+C. In PoB: Import/Export Build → paste → Import.</div><textarea id="pobText" readonly aria-label="Path of Building code"></textarea><button type="button" class="tog" id="pobClose">Close</button></dialog>
   <div id="toast" role="status" aria-live="polite"></div>
   <main id="main"></main>
   <main id="bossMain" hidden>
