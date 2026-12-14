@@ -23,4 +23,5 @@ json.dump(g,open(p,'w'),ensure_ascii=False,indent=1)
 p=os.path.join(H,'checklist_data.json');d=json.load(open(p))
 d['gemNotes']=[x for x in d['gemNotes'] if 'Small "Lv" tags' not in x and 'How to read the small tags' not in x]
 d['gemNotes'].append('<div class="note">▸ <b>How to read the small tags.</b> <b>Uncut 4</b> = the level of Uncut Gem you need to cut this gem (its tier). <b>zone 11+</b> = the area level where that Uncut Gem starts dropping (the zone level, not your level). <b>char 10</b> = the character level you need to equip a skill gem. Support gems show only the first two: they have no character level requirement. Drop levels: poe2wiki uncut gem table; gem tiers: PoE2 1.0 game data in Path of Building.</div>')
+d['skillNotes']=[x for x in d.get('skillNotes',[]) if 'How to read the small tags' not in x]+['<div class="note">▸ <b>Tags:</b> <b>Uncut N</b> = Uncut Gem level needed · <b>zone N+</b> = area level where it starts dropping · <b>char N</b> = character level to equip.</div>']
 json.dump(d,open(p,'w'),ensure_ascii=False,indent=1)

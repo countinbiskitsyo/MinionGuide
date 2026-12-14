@@ -34,8 +34,17 @@ support, Spirit gem, ascendancy node and passive must win a fresh measurement.
   absolute paths inside.
 - Check PoB for known-broken new mechanics BEFORE trusting results. Last time: (1) Muster's 1.0 stat
   wasn't mapped; (2) spectre hidden damage scaling was applied to spells (1.0 limits it to base
-  physical attack damage) — `pob_1_0_fixes.patch`. Re-test both; drop the patch if fixed upstream.
-  Any support or node that measures exactly 1.00× deserves a look at PoB's stat map.
+  physical attack damage); (3) the charm-slot cap was still 3 (1.0: 6; CalcPerform.lua `charmLimit`)
+  — `pob_1_0_fixes.patch`. Re-test all three; drop a fix once upstream has it.
+  Any support or node that measures exactly 1.00× deserves a look at PoB's stat map. Also grep PoB for
+  hard caps (`m_min(` on limits) and compare each with the patch notes — a stale cap hides Spirit.
+- Set Config → Quest Rewards to the real campaign (Act 2 Valley of the Titans relic = +1 charm slot;
+  its default is "Nothing"). Check every quest reward that touches Spirit, charms or resistances.
+- Re-run the numbers after every PoB update and diff them against the last release: an update can
+  silently break something (Dec 12: item-granted skills like the sceptre's Skeletal Warrior can no
+  longer be added as a gem — attach supports to the item's own skill group, see final.lua).
+- Check which flask and charm mods can still roll (weightVal > 0 in Data/ModFlask.lua, ModCharm.lua)
+  before recommending a mod. 1.0 removed ailment immunities from flasks.
 
 ## 3. Choose class + ascendancy (measured)
 - Same test character for every class: same gear, same config; change only the ascendancy nodes.

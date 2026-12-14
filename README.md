@@ -43,7 +43,7 @@ The print files in `dev/source/print/` still hold the old 0.5.5 Infernalist buil
 
 ## About the numbers
 
-Every recommendation is measured in Path of Building (PoE2) with its 1.0 data (dev branch, December 11, 2026) on the finished tree with an example gear set. PoB has two 1.0 bugs that matter here (the Muster support, and spectre spell damage shown about 3× too high); the numbers use a locally patched copy with both fixed. The Boss guide fight notes are still from 0.5.5.
+Every recommendation is measured in Path of Building (PoE2) with its 1.0 data (dev branch, December 11, 2026) on the finished tree with an example gear set. PoB has three 1.0 bugs that matter here (the Muster support, spectre spell damage shown about 3× too high, and the charm-slot cap still at 3 instead of 6 — so stock PoB shows 400 Spirit instead of 520); the numbers use a locally patched copy with all three fixed.
 
 ## Repository layout
 

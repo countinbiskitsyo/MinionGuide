@@ -1,5 +1,6 @@
-Checkpoint 1 - 21 points | pts 21 | Life 1300 ES 3940 Spirit 400 EHP 11271 | Int 111/157
-Checkpoint 2 - 48 points | pts 48 | Life 1275 ES 8157 Spirit 400 EHP 22566 | Int 126/157
-Checkpoint 3 - 73 points | pts 73 | Life 1355 ES 9552 Spirit 400 EHP 31158 | Int 131/157
-Checkpoint 4 - 95 points | pts 95 | Life 1404 ES 13539 Spirit 400 EHP 42008 | Int 149/157
-FINAL | pts 123 | Life 1431 ES 16796 Spirit 377/400 EHP 51439
+Checkpoint 1 - 21 points | pts 21 | Life 1258 ES 3940 Spirit 520 EHP 11177 | Int 111/157
+Checkpoint 2 - 48 points | pts 48 | Life 1235 ES 8149 Spirit 520 EHP 22699 | Int 126/157
+Checkpoint 3 - 73 points | pts 73 | Life 1315 ES 9542 Spirit 520 EHP 31315 | Int 131/157
+Checkpoint 4 - 95 points | pts 95 | Life 1365 ES 13526 Spirit 520 EHP 42130 | Int 149/157
+FINAL | pts 123 | Life 1393 ES 16765 Spirit 509/520 EHP 51514
+xml	39496

@@ -5,10 +5,10 @@ local o=calc()
 R.player={Spirit=o.Spirit,Reserved=o.SpiritReserved,Life=o.Life,ES=o.EnergyShield,Mana=o.Mana,ManaRegen=o.ManaRegenRecovery,EHP=o.TotalEHP,Str=o.Str,Dex=o.Dex,Int=o.Int,ReqStr=o.ReqStr,ReqDex=o.ReqDex,ReqInt=o.ReqInt,FireRes=o.FireResist,ColdRes=o.ColdResist,LightRes=o.LightningResist,ChaosRes=o.ChaosResist}
 do local g,i=unpack(groups["Skeletal Brute"]) B.mainSocketGroup=i local ob=calc() local m=ob.Minion or {} local r,ri=unpack(groups["Raging Spirits"]) B.mainSocketGroup=ri local orr=calc() local mr=orr.Minion or {} R.minion={BruteEHP=m.TotalEHP,BruteLife=m.Life,BruteFire=m.FireResist,BruteChaos=m.ChaosResist,RSEHP=mr.TotalEHP} local gx,ix=unpack(groups["Zealous Excavator"]) B.mainSocketGroup=ix local ox=calc() R.minion.SpecEHP=(ox.Minion or {}).TotalEHP end
 local LAB={"Zealous Excavator","Skeletal Brute","Ravenous Swarm","Raging Spirits","Skeletal Sniper","Skeletal Warrior","Skeletal Cleric"}
-local function gstat(lab) local g,i=unpack(groups[lab]) B.mainSocketGroup=i local oo=calc() local m=oo.Minion or {} return math.max(m.TotalDPS or 0,m.CombinedDPS or 0),groupStats(g),g end
+local function gstat(lab) local g,i=unpack(groups[lab]) B.mainSocketGroup=i local oo=calc() local m=oo.Minion or {} return math.max(m.TotalDPS or 0,m.CombinedDPS or 0),groupStats(g),g,m.TotalEHP or 0 end
 function rsAlive() local g,i=unpack(groups["Raging Spirits"]) B.mainSocketGroup=i local oo=calc() local casts=math.min(R.emberSpeed or 2.65,(oo.ManaRegenRecovery or 0)/6) return math.min(oo.ActiveMinionLimit or 10,2*casts*(oo.Duration or 5)),oo.ActiveMinionLimit,oo.Duration end
 local function army() local t=0 for _,lab in ipairs(LAB) do local d,sp,g=gstat(lab) local mult=(lab=="Raging Spirits" and rsAlive()) or g.gemList[1].count or 1 t=t+d*mult end return t end
-for _,lab in ipairs(LAB) do local d,sp,g=gstat(lab) R.groups[lab]={dps=d,spirit=sp,count=g.gemList[1].count} end
+for _,lab in ipairs(LAB) do local d,sp,g,eh=gstat(lab) R.groups[lab]={dps=d,spirit=sp,count=g.gemList[1].count,ehp=eh} end
 local al,lim,dur=rsAlive() R.rs={alive=al,limit=lim,duration=dur}
 R.army=army()
 for _,lab in ipairs({"Pain Offering","Vulnerability"}) do local g=groups[lab][1] g.enabled=false R.btn[lab]=R.army/army() g.enabled=true end

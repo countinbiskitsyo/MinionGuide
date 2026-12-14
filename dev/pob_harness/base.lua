@@ -9,7 +9,7 @@ GEAR=GEAR or {
 }
 for slot,raw in pairs(GEAR) do local it=item(raw) B.itemsTab.slots[slot]:SetSelItemId(it.id) end
 B.itemsTab:PopulateSlots() B.buildFlag=true
-B.configTab.input.customMods=CUSTOM or "+40% to all Elemental Resistances\n+20% to Chaos Resistance" B.configTab:BuildModList()
+B.configTab.input.customMods=CUSTOM or "+40% to all Elemental Resistances\n+20% to Chaos Resistance" B.configTab.input["questAct 2Valley of the TitansMedallion"]="30% increased Charm Charges Gained\n\t+1 Charm Slot" B.configTab:BuildModList()
 B.characterLevel=LEVEL or 95 B.characterLevelAutoMode=false
 function calc() B.buildFlag=true for i=1,2 do runCallback("OnFrame") end return B.calcsTab.mainOutput end
 function setClass(cls,asc,names)

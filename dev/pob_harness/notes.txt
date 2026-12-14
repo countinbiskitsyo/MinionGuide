@@ -1,12 +1,14 @@
-MinionGuide v3.4 - Druid / Shaman mass summoner (PoE2 1.0)
-Measured in PoB-PoE2 dev (2026-12-11) with two local 1.0 fixes:
+MinionGuide v3.14 (guide and PoB code share one version number) - Druid / Shaman mass summoner (PoE2 1.0)
+Measured in PoB-PoE2 dev (2026-12-12, 868135a) with three local 1.0 fixes:
  1) Muster counts Undead kinds (PoB still uses the old stat).
  2) Spectre hidden damage scaling applies to attacks only (1.0 bugfix) - PoB overstates spell spectres ~3x.
-Gear here is an EXAMPLE (sceptre, robe, amulet, 3-charm-slot belt) - replace with yours.
+ 3) Charm slot cap raised from 3 to 6 (1.0) - PoB still caps at 3, which hides Sacred Flow Spirit above 3 slots.
+Gear here is an EXAMPLE full Energy Shield set with realistic top rolls (ES beat Life by measurement). Config caps all resistances at 75% - that is your gear's job.
+Charm slots (6 = max): Bijouborne belt (3 + 2) + Act 2 Valley of the Titans relic reward (+1, set in Config > Quest Rewards). Sacred Flow = +240 Spirit. No Bijouborne: rare 3-slot belt + Rune of Liberation in the sceptre = 5 slots.
 
-Army: 6x Skeletal Brute, Raging Spirits (spawned by casting Ember Fusillade), Ravenous Swarm,
-1x Zealous Excavator (Muster kind), Skeletal Sniper, Skeletal Warrior (sceptre), Skeletal Cleric.
+Army: 5x Diretusk Boar spectre (bind in Act 3), 2x Skeletal Brute, Raging Spirits (spawned by casting Ember Fusillade), Ravenous Swarm,
+Skeletal Sniper, Skeletal Warrior (granted by the sceptre - supports are in the sceptre's skill group), Skeletal Cleric.
 Buttons (4): E hold Ember Fusillade (gem level 5) - W Pain Offering - Q Shattering Roar - Right-click Vulnerability.
 Ascendancy: Sacred Flow > Reactive Growth > Avatar of Evolution > Turning of the Seasons. Keep charm slots EMPTY.
-Attribute nodes: first 20 Int, next 1 Dex, rest Str.
+Attribute nodes: first 13 Int, next 1 Dex, rest Str.
 Tree dropdown: 4 levelling checkpoints + final.

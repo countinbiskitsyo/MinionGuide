@@ -6,7 +6,7 @@
 **Session start:** `git clone https://github.com/countinbiskitsyo/MinionGuide`, read this file, rebuild with `python3 dev/source/build_index.py`.
 Ask which version the site shows before assuming earlier zips were uploaded.
 
-**Current versions:** Guide **v3.12** (PoE2 1.0, Druid / Shaman; the Boss guide is now a TAB inside index.html) · PoB code = same number (v3.12; separate PoB numbering dropped).
+**Current versions:** Guide **v3.13** (PoE2 1.0, Druid / Shaman; the Boss guide is now a TAB inside index.html) · PoB code = same number (v3.13; separate PoB numbering dropped).
 
 **NEW LEAGUE / NEW PATCH:** follow `dev/LEAGUE_START.md` step by step (full re-evaluation: class, army, supports, buttons, tree incl.
 minion survival and notables PoB can't measure). Adam's page has a **New league kit ⤓** button (page footer, next to Clear all ticks) that
@@ -759,3 +759,25 @@ progress.json, dev/HANDOFF.md, README.md, dev/pob_harness/* (fetched from GitHub
   Volcano/Flameblast (release), Incinerate (needs fuel), Elemental Weakness (90+ mana/s), Snap/Detonate Dead ruled out; staff/wand spells
   need main-hand weapon (wand can't be off-hand: CalcSetup.lua); Ball Lightning lacks the Fire tag. Spirits of Solerai 30 Spirit (23 spare).
 - User hasn't picked a spam spell yet: guide still uses Ember on E, Shattering Roar on Q. If Tornado on Q: Roar → E.
+
+## v3.13 (2026-12-13) — Minions + Skills tabs (no redundancy)
+- Tabs: ① Minions (army table from report2 groups incl. per-group EHP, 7 minion gem cards ordered Boar first, Spirit budget, army choice,
+  PoB Muster note, Gone in 1.0, levelling army, spectres-by-act ticks [keys lev:* unchanged], spectre notes) · ② Skills (3 button gems,
+  four-buttons note, spam-spell table + ruled-out/survivability notes, moved out of How to play) · ③ Ascendancy ④ Tree ⑤ Gear ⑥ How to play ⑦ Stats.
+- Rule: each fact lives on one tab; only the one-line gem-tag key appears on both. Gem tick keys unchanged, so progress carries over.
+
+## v3.14 (2026-12-13) — full 1.0 audit: 6 charm slots = 520 Spirit, 5 Boars
+- PoB updated to dev 868135a. Fix 3 added to pob_1_0_fixes.patch: charm cap 3 → 6 (CalcPerform.lua charmLimit).
+- Act 2 Valley of the Titans relic = +1 charm slot (PoB Config → Quest Rewards; default "Nothing"). base.lua now sets it.
+  Bijouborne (Double Belt, implicit 1–3 + "Has +2 Charm Slots") + Act 2 = 6 = Sacred Flow +240 → Spirit 520 (was 400; 440 with a rare belt).
+  Fallbacks: rare 3-slot belt + Rune of Liberation (+1, sceptre/boots, level 15) = 480. Current Ingenuity/Zerphi's no longer add slots.
+- armyopt at 520: 5 Boars + 2 Brutes best (509/520; 4 Scavengers + 3 Brutes within 0.1%). At 480: 5+1. At 440: 4+1. Army 139,198 (was 112,305).
+- PoB 868135a regression: FindSkillGem skips fromItem gems, so "Skeletal Warrior" as a gem had no data (Muster lost a kind, −5% army).
+  gear.lua sceptre now carries "Grants Skill: Level 20 Skeletal Warrior Minion"; final.lua attaches the Warrior supports to the item group.
+  The v3.13 PoB code shows the Warrior without data in current PoB; v3.14's doesn't.
+- 1.0 flasks can't roll ailment immunity / Removes Curses (weight 0) — gear + How to play fixed.
+- Spirit sources corrected: Act 5 +40 = Blighted Crypt Gemcrust Skull (PoB QuestRewards still lists Kriar Village Lythara).
+- Hotfixes 1–7 checked: Lumerius phase-2 damage cut + some Lumerius/Act 6 end boss skills now dodge-rollable (boss tips added); Ravenous Swarm
+  self-disable fixed. Rest are crash fixes.
+- Gear profile ES2B (Bijouborne) + ENV40.txt (EXCN=5). Stat priority + checkpoints re-measured. Tree unchanged (orderF).
+

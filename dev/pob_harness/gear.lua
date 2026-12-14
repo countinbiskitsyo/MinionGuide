@@ -1,4 +1,4 @@
-local W="Rarity: Rare\nT Sceptre\nHallowed Sceptre\nQuality: 20\nItem Level: 80\n+40 to Spirit\n+2 to Level of all Minion Skills"
+local W="Rarity: Rare\nT Sceptre\nHallowed Sceptre\nQuality: 20\nItem Level: 80\nImplicits: 1\nGrants Skill: Level 20 Skeletal Warrior Minion\n+40 to Spirit\n+2 to Level of all Minion Skills"
 local J={["Amulet"]="Rarity: Rare\nT Amulet\nSolar Amulet\nItem Level: 80\n+40 to Spirit\n40% increased Mana Regeneration Rate",
  ["Belt"]="Rarity: Rare\nT Belt\nPlate Belt\nItem Level: 80\nHas 3 Charm Slots\n+20 to Strength",
  ["Ring 1"]="Rarity: Rare\nT Ring\nSapphire Ring\nItem Level: 80\n+25 to Intelligence\n20% increased Mana Regeneration Rate",
@@ -15,5 +15,9 @@ GEARS={
 GEARS.ES2=A(it("Vile Robe","+96 to maximum Energy Shield\n110% increased Energy Shield"),it("Ancestral Tiara","+96 to maximum Energy Shield\n100% increased Energy Shield"),it("Sirenscale Gloves","+96 to maximum Energy Shield\n100% increased Energy Shield"),it("Sekhema Sandals","+96 to maximum Energy Shield\n100% increased Energy Shield\n35% increased Movement Speed"))
 GEARS.ESL2=A(it("Vile Robe","+96 to maximum Energy Shield\n+250 to maximum Life"),it("Ancestral Tiara","+96 to maximum Energy Shield\n+179 to maximum Life"),it("Sirenscale Gloves","+96 to maximum Energy Shield\n+159 to maximum Life"),it("Sekhema Sandals","+96 to maximum Energy Shield\n+159 to maximum Life\n35% increased Movement Speed"))
 GEARS.LIFE2=A(it("Abyssal Cuirass","+250 to maximum Life\n110% increased Armour"),it("Imperial Greathelm","+179 to maximum Life\n100% increased Armour"),it("Massive Mitts","+159 to maximum Life\n100% increased Armour"),it("Tasalian Greaves","+159 to maximum Life\n100% increased Armour\n35% increased Movement Speed"))
+
+local BIJ="Rarity: Unique\nBijouborne\nDouble Belt\nImplicits: 2\nHas 3 Charm Slot\n30% increased Charm Charges gained\n+100 to maximum Mana\n10% reduced Charm Effect Duration\n+25 to Dexterity\nHas +2 Charm Slots\n30% increased Charm Charges gained"
+GEARS.ES2B={} for k,v in pairs(GEARS.ES2) do GEARS.ES2B[k]=v end GEARS.ES2B["Belt"]=BIJ
+GEARS.ES2BR={} for k,v in pairs(GEARS.ES2B) do GEARS.ES2BR[k]=v end GEARS.ES2BR["Weapon 1"]=W..""
 GEAR=GEARS[PROFILE or "ES"]
 CUSTOM="+150% to all Elemental Resistances\n+150% to Chaos Resistance"
