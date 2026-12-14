@@ -17,7 +17,7 @@ GEARS.ESL2=A(it("Vile Robe","+96 to maximum Energy Shield\n+250 to maximum Life"
 GEARS.LIFE2=A(it("Abyssal Cuirass","+250 to maximum Life\n110% increased Armour"),it("Imperial Greathelm","+179 to maximum Life\n100% increased Armour"),it("Massive Mitts","+159 to maximum Life\n100% increased Armour"),it("Tasalian Greaves","+159 to maximum Life\n100% increased Armour\n35% increased Movement Speed"))
 
 local BIJ="Rarity: Unique\nBijouborne\nDouble Belt\nImplicits: 2\nHas 3 Charm Slot\n30% increased Charm Charges gained\n+100 to maximum Mana\n10% reduced Charm Effect Duration\n+25 to Dexterity\nHas +2 Charm Slots\n30% increased Charm Charges gained"
-GEARS.ES2B={} for k,v in pairs(GEARS.ES2) do GEARS.ES2B[k]=v end GEARS.ES2B["Belt"]=BIJ
+GEARS.ES2B={} for k,v in pairs(GEARS.ES2) do GEARS.ES2B[k]=v end GEARS.ES2B["Belt"]=BIJ GEARS.ES2B["Weapon 2"]="Rarity: Rare\nT Shield\nSectarian Crest Shield\nQuality: 20\nItem Level: 80\n+70 to maximum Energy Shield\n100% increased Armour and Energy Shield\n27% increased Block chance"
 GEARS.ES2BR={} for k,v in pairs(GEARS.ES2B) do GEARS.ES2BR[k]=v end GEARS.ES2BR["Weapon 1"]=W..""
 GEAR=GEARS[PROFILE or "ES"]
 CUSTOM="+150% to all Elemental Resistances\n+150% to Chaos Resistance"

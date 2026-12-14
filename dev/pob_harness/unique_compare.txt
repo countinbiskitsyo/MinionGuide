@@ -1,0 +1,15 @@
+UC BASE                               score+0.000 army= 139198 ( +0.0%) EHP= 51514 ( +0.0%) boarEHP= 18249 Spirit=520 boars=5 brutes=2 mreg=32
+UC OFFHAND rare ES focus              score+0.383 army= 139198 ( +0.0%) EHP= 60917 (+18.3%) boarEHP= 18249 Spirit=520 boars=5 brutes=2 mreg=41
+UC OFFHAND rare shield                score+0.846 army= 139198 ( +0.0%) EHP= 86676 (+68.3%) boarEHP= 18249 Spirit=520 boars=5 brutes=2 mreg=32
+UC OFFHAND rare shield +2 max res     score+0.901 army= 139198 ( +0.0%) EHP= 89944 (+74.6%) boarEHP= 18249 Spirit=520 boars=5 brutes=2 mreg=32
+UC OFFHAND Prism Guardian             score+0.699 army= 152644 ( +9.7%) EHP= 76108 (+47.7%) boarEHP= 18249 Spirit=570 boars=6 brutes=2 mreg=32
+UC OFFHAND Carrion Call               score+0.250 army= 149922 ( +7.7%) EHP= 53153 ( +3.2%) boarEHP= 26728 Spirit=520 boars=5 brutes=2 mreg=37
+UC BODY Silks of Veneration           score+0.490 army= 146171 ( +5.0%) EHP= 66345 (+28.8%) boarEHP= 18249 Spirit=570 boars=5 brutes=3 mreg=34
+UC BODY Gloamgown                     score+0.359 army= 146171 ( +5.0%) EHP= 43079 (-16.4%) boarEHP= 18249 Spirit=560 boars=5 brutes=3 mreg=32
+UC BODY Sacrosanctum                  score-0.330 army= 140190 ( +0.7%) EHP= 46162 (-10.4%) boarEHP= 18249 Spirit=520 boars=4 brutes=3 mreg=34
+UC BOOTS Bones of Ullr                score-0.411 army= 159618 (+14.7%) EHP= 38917 (-24.5%) boarEHP= 18249 Spirit=520 boars=6 brutes=3 mreg=32
+UC AMULET Ligurium Talisman           score+0.002 army= 132725 ( -4.6%) EHP= 52664 ( +2.2%) boarEHP= 18249 Spirit=515 boars=4 brutes=3 mreg=29
+UC Prism + Silks                      score+1.208 army= 159618 (+14.7%) EHP= 99416 (+93.0%) boarEHP= 18249 Spirit=620 boars=6 brutes=3 mreg=34
+UC rare shield + Silks                score+1.377 army= 146171 ( +5.0%) EHP=114334 (+121.9%) boarEHP= 18249 Spirit=570 boars=5 brutes=3 mreg=34
+UC Prism + Silks + Ligurium           score+1.261 army= 159618 (+14.7%) EHP=101788 (+97.6%) boarEHP= 18249 Spirit=615 boars=6 brutes=3 mreg=31
+UC rare 3-slot belt                   score-0.158 army= 119279 (-14.3%) EHP= 51439 ( -0.1%) boarEHP= 18249 Spirit=440 boars=3 brutes=3 mreg=28

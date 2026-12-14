@@ -1,0 +1,543 @@
+candidates 2113
+START score=35.6778 army=98426 ehp=87132 pts=123
+pick Wide Barrier pts=114
+pick Shield Block pts=115
+pick Energy Shield pts=116
+pick Minion Damage pts=117
+pick Shield Block pts=119
+pick Energy Shield pts=120
+pick Energy Shield pts=121
+pick Armour and Energy Shield pts=122
+pick Armour and Energy Shield pts=123
+pass 1 ACCEPT -[Insightfulness] +[Wide Barrier] freed=11 score 35.6778->35.9029 army=98426 ehp=105039 minionEHP=18249 pts=123
+pick Shield Block pts=110
+pick Spiral into Depression pts=115
+pick Energy Shield pts=116
+pick Minion Damage pts=117
+pick Shield Block pts=119
+pick Energy Shield pts=120
+pick Energy Shield pts=121
+pick Armour and Energy Shield pts=122
+pick Armour and Energy Shield pts=123
+pass 1 keep Spiral into Depression (35.9029 vs 35.9029)
+pick Shield Block pts=112
+pick Energy Shield pts=113
+pick Illuminated Crown pts=116
+pick Minion Damage pts=117
+pick Shield Block pts=119
+pick Energy Shield pts=120
+pick Energy Shield pts=121
+pick Armour and Energy Shield pts=122
+pick Armour and Energy Shield pts=123
+pass 1 keep Illuminated Crown (35.9029 vs 35.9029)
+pick Shield Block pts=113
+pick Pure Energy pts=115
+pick Energy Shield pts=116
+pick Minion Damage pts=117
+pick Shield Block pts=119
+pick Energy Shield pts=120
+pick Energy Shield pts=121
+pick Armour and Energy Shield pts=122
+pick Armour and Energy Shield pts=123
+pass 1 keep Pure Energy (35.9029 vs 35.9029)
+pick Melding pts=114
+pick Shield Block pts=115
+pick Energy Shield pts=116
+pick Minion Damage pts=117
+pick Shield Block pts=119
+pick Energy Shield pts=120
+pick Energy Shield pts=121
+pick Armour and Energy Shield pts=122
+pick Armour and Energy Shield pts=123
+pass 1 keep Melding (35.9029 vs 35.9029)
+pick Shield Block pts=112
+pick Ancient Aegis pts=115
+pick Energy Shield pts=116
+pick Minion Damage pts=117
+pick Shield Block pts=119
+pick Energy Shield pts=120
+pick Energy Shield pts=121
+pick Armour and Energy Shield pts=122
+pick Armour and Energy Shield pts=123
+pass 1 keep Ancient Aegis (35.9029 vs 35.9029)
+pick Natural Essence pts=114
+pick Shield Block pts=115
+pick Energy Shield pts=116
+pick Minion Damage pts=117
+pick Shield Block pts=119
+pick Energy Shield pts=120
+pick Energy Shield pts=121
+pick Armour and Energy Shield pts=122
+pick Armour and Energy Shield pts=123
+pass 1 keep Natural Essence (35.9029 vs 35.9029)
+pick Shield Block pts=111
+pick Energy Shield pts=112
+pick Armour and Energy Shield pts=113
+pick Minion Damage pts=114
+pick Shield Block pts=116
+pick Dampening Shield pts=118
+pick Pure Energy pts=120
+pick Energy Shield pts=121
+pick Energy Shield pts=122
+pick Armour and Energy Shield pts=123
+pass 1 keep Dampening Shield (35.9029 vs 35.9029)
+pick Silent Guardian pts=114
+pick Shield Block pts=115
+pick Energy Shield pts=116
+pick Minion Damage pts=117
+pick Shield Block pts=119
+pick Energy Shield pts=120
+pick Energy Shield pts=121
+pick Armour and Energy Shield pts=122
+pick Armour and Energy Shield pts=123
+pass 1 keep Silent Guardian (35.9029 vs 35.9029)
+pick Shield Block pts=111
+pick Minion Damage pts=112
+pick Energy Shield pts=114
+pick Shield Block pts=116
+pick Energy Shield pts=117
+pick Armour and Energy Shield pts=118
+pick Energy Shield and Armour applies to Elemental Damage Hits pts=121
+pick Armour and Energy Shield pts=122
+pick Armour and Energy Shield pts=123
+pass 1 ACCEPT -[Fleshcrafting] +[] freed=13 score 35.9029->35.9409 army=98426 ehp=111475 minionEHP=14656 pts=123
+pick Core of the Guardian pts=110
+pick Energy Shield pts=111
+pick Minion Damage pts=112
+pick Energy Shield pts=113
+pick Energy Shield pts=114
+pick Holy Protector pts=116
+pick Defensive Stance pts=119
+pick Armour and Energy Shield pts=120
+pick Energy Shield and Armour applies to Elemental Damage Hits pts=123
+pass 1 keep Holy Protector (35.9266 vs 35.9409)
+pick Heavy Buffer pts=107
+pick Shield Block pts=108
+pick Illuminated Crown pts=111
+pick Minion Damage pts=112
+pick Energy Shield pts=114
+pick Shield Block pts=116
+pick Energy Shield pts=117
+pick Armour and Energy Shield pts=118
+pick Energy Shield and Armour applies to Elemental Damage Hits pts=121
+pick Armour and Energy Shield pts=122
+pick Armour and Energy Shield pts=123
+pass 1 keep Heavy Buffer (35.9409 vs 35.9409)
+pick Shield Block pts=110
+pick Energy Shield pts=111
+pick Minion Damage pts=112
+pick Shield Block pts=114
+pick Energy Shield pts=115
+pick Energy Shield pts=116
+pick Armour and Energy Shield pts=118
+pick Energy Shield and Armour applies to Elemental Damage Hits pts=121
+pick Armour and Energy Shield pts=122
+pick Armour and Energy Shield pts=123
+pass 1 keep Bastion of the Forest (35.9409 vs 35.9409)
+pick Shield Block pts=109
+pick Minion Damage pts=110
+pick Energy Shield pts=112
+pick Dead can Dance pts=114
+pick Shield Block pts=116
+pick Energy Shield pts=117
+pick Armour and Energy Shield pts=118
+pick Energy Shield and Armour applies to Elemental Damage Hits pts=121
+pick Armour and Energy Shield pts=122
+pick Armour and Energy Shield pts=123
+pass 1 keep Dead can Dance (35.9409 vs 35.9409)
+pick Shield Block pts=104
+pick Energy Shield pts=105
+pick Minion Damage pts=106
+pick Shield Block pts=108
+pick Energy Shield pts=109
+pick Energy Shield pts=110
+pick Armour and Energy Shield pts=112
+pick Insightfulness pts=115
+pick Armour and Energy Shield pts=116
+pick Iron Slippers pts=123
+pass 1 keep Iron Slippers (35.9230 vs 35.9409)
+pick Lord of Horrors pts=110
+pick Shield Block pts=111
+pick Minion Damage pts=112
+pick Energy Shield pts=114
+pick Shield Block pts=116
+pick Energy Shield pts=117
+pick Armour and Energy Shield pts=118
+pick Energy Shield and Armour applies to Elemental Damage Hits pts=121
+pick Armour and Energy Shield pts=122
+pick Armour and Energy Shield pts=123
+pass 1 keep Lord of Horrors (35.9409 vs 35.9409)
+pick Shield Block pts=108
+pick Minion Damage pts=109
+pick Emboldening Lead pts=112
+pick Energy Shield pts=114
+pick Shield Block pts=116
+pick Energy Shield pts=117
+pick Armour and Energy Shield pts=118
+pick Energy Shield and Armour applies to Elemental Damage Hits pts=121
+pick Armour and Energy Shield pts=122
+pick Armour and Energy Shield pts=123
+pass 1 keep Emboldening Lead (35.9409 vs 35.9409)
+pick Enhanced Barrier pts=108
+pick Shield Block pts=109
+pick Energy Shield pts=110
+pick Energy Shield pts=111
+pick Minion Damage pts=112
+pick Energy Shield pts=113
+pick Energy Shield pts=114
+pick Shield Block pts=116
+pick Energy Shield pts=117
+pick Armour and Energy Shield pts=118
+pick Energy Shield and Armour applies to Elemental Damage Hits pts=121
+pick Armour and Energy Shield pts=122
+pick Armour and Energy Shield pts=123
+pass 1 keep Enhanced Barrier (35.9409 vs 35.9409)
+pick Mind Over Matter pts=110
+pick Shield Block pts=111
+pick Minion Damage pts=112
+pick Energy Shield pts=114
+pick Shield Block pts=116
+pick Energy Shield pts=117
+pick Armour and Energy Shield pts=118
+pick Energy Shield and Armour applies to Elemental Damage Hits pts=121
+pick Armour and Energy Shield pts=122
+pick Armour and Energy Shield pts=123
+pass 1 keep Mind Over Matter (35.9409 vs 35.9409)
+pick Shield Block pts=108
+pick Energy Shield pts=110
+pick Shield Block pts=112
+pick Energy Shield pts=113
+pick Armour and Energy Shield pts=114
+pick Energy Shield and Armour applies to Elemental Damage Hits pts=117
+pick Armour and Energy Shield pts=118
+pick Armour and Energy Shield pts=119
+pick Armour and Energy Shield pts=120
+pick Insightfulness pts=123
+pass 1 keep Expendable Army (35.9169 vs 35.9409)
+pick Shield Block pts=109
+pick Minion Damage pts=110
+pick Energy Shield pts=112
+pick Shield Block pts=114
+pick Energy Shield pts=115
+pick Armour and Energy Shield pts=116
+pick Bringer of Order pts=118
+pick Energy Shield and Armour applies to Elemental Damage Hits pts=121
+pick Armour and Energy Shield pts=122
+pick Armour and Energy Shield pts=123
+pass 1 keep Bringer of Order (35.9409 vs 35.9409)
+pick Shield Block pts=109
+pick Minion Damage pts=110
+pick Energy Shield pts=112
+pick Shield Block pts=114
+pick Energy Shield pts=115
+pick Armour and Energy Shield pts=116
+pick Relentless Fallen pts=118
+pick Energy Shield and Armour applies to Elemental Damage Hits pts=121
+pick Armour and Energy Shield pts=122
+pick Armour and Energy Shield pts=123
+pass 1 keep Relentless Fallen (35.9409 vs 35.9409)
+pick Necrotised Flesh pts=110
+pick Shield Block pts=111
+pick Minion Damage pts=112
+pick Energy Shield pts=114
+pick Shield Block pts=116
+pick Energy Shield pts=117
+pick Armour and Energy Shield pts=118
+pick Energy Shield and Armour applies to Elemental Damage Hits pts=121
+pick Armour and Energy Shield pts=122
+pick Armour and Energy Shield pts=123
+pass 1 keep Necrotised Flesh (35.9409 vs 35.9409)
+pick Patient Barrier pts=110
+pick Shield Block pts=111
+pick Minion Damage pts=112
+pick Energy Shield pts=114
+pick Shield Block pts=116
+pick Energy Shield pts=117
+pick Armour and Energy Shield pts=118
+pick Energy Shield and Armour applies to Elemental Damage Hits pts=121
+pick Armour and Energy Shield pts=122
+pick Armour and Energy Shield pts=123
+pass 1 keep Patient Barrier (35.9409 vs 35.9409)
+pick Shield Block pts=108
+pick Living Death pts=111
+pick Minion Damage pts=112
+pick Energy Shield pts=114
+pick Shield Block pts=116
+pick Energy Shield pts=117
+pick Armour and Energy Shield pts=118
+pick Energy Shield and Armour applies to Elemental Damage Hits pts=121
+pick Armour and Energy Shield pts=122
+pick Armour and Energy Shield pts=123
+pass 1 keep Living Death (35.9409 vs 35.9409)
+pick Spiral into Depression pts=110
+pick Shield Block pts=111
+pick Minion Damage pts=112
+pick Energy Shield pts=114
+pick Shield Block pts=116
+pick Energy Shield pts=117
+pick Armour and Energy Shield pts=118
+pick Energy Shield and Armour applies to Elemental Damage Hits pts=121
+pick Armour and Energy Shield pts=122
+pick Armour and Energy Shield pts=123
+pass 2 keep Spiral into Depression (35.9409 vs 35.9409)
+pick Shield Block pts=108
+pick Illuminated Crown pts=111
+pick Minion Damage pts=112
+pick Energy Shield pts=114
+pick Shield Block pts=116
+pick Energy Shield pts=117
+pick Armour and Energy Shield pts=118
+pick Energy Shield and Armour applies to Elemental Damage Hits pts=121
+pick Armour and Energy Shield pts=122
+pick Armour and Energy Shield pts=123
+pass 2 keep Illuminated Crown (35.9409 vs 35.9409)
+pick Shield Block pts=109
+pick Pure Energy pts=111
+pick Minion Damage pts=112
+pick Energy Shield pts=114
+pick Shield Block pts=116
+pick Energy Shield pts=117
+pick Armour and Energy Shield pts=118
+pick Energy Shield and Armour applies to Elemental Damage Hits pts=121
+pick Armour and Energy Shield pts=122
+pick Armour and Energy Shield pts=123
+pass 2 keep Pure Energy (35.9409 vs 35.9409)
+pick Melding pts=110
+pick Shield Block pts=111
+pick Minion Damage pts=112
+pick Energy Shield pts=114
+pick Shield Block pts=116
+pick Energy Shield pts=117
+pick Armour and Energy Shield pts=118
+pick Energy Shield and Armour applies to Elemental Damage Hits pts=121
+pick Armour and Energy Shield pts=122
+pick Armour and Energy Shield pts=123
+pass 2 keep Melding (35.9409 vs 35.9409)
+pick Shield Block pts=108
+pick Ancient Aegis pts=111
+pick Minion Damage pts=112
+pick Energy Shield pts=114
+pick Shield Block pts=116
+pick Energy Shield pts=117
+pick Armour and Energy Shield pts=118
+pick Energy Shield and Armour applies to Elemental Damage Hits pts=121
+pick Armour and Energy Shield pts=122
+pick Armour and Energy Shield pts=123
+pass 2 keep Ancient Aegis (35.9409 vs 35.9409)
+pick Shield Block pts=109
+pick Natural Essence pts=111
+pick Minion Damage pts=112
+pick Energy Shield pts=114
+pick Shield Block pts=116
+pick Energy Shield pts=117
+pick Armour and Energy Shield pts=118
+pick Energy Shield and Armour applies to Elemental Damage Hits pts=121
+pick Armour and Energy Shield pts=122
+pick Armour and Energy Shield pts=123
+pass 2 keep Natural Essence (35.9409 vs 35.9409)
+pick Shield Block pts=107
+pick Energy Shield pts=108
+pick Minion Damage pts=109
+pick Shield Block pts=111
+pick Armour and Energy Shield pts=112
+pick Dampening Shield pts=114
+pick Pure Energy pts=116
+pick Energy Shield pts=117
+pick Energy Shield pts=118
+pick Energy Shield and Armour applies to Elemental Damage Hits pts=121
+pick Armour and Energy Shield pts=122
+pick Armour and Energy Shield pts=123
+pass 2 keep Dampening Shield (35.9409 vs 35.9409)
+pick Silent Guardian pts=110
+pick Shield Block pts=111
+pick Minion Damage pts=112
+pick Energy Shield pts=114
+pick Shield Block pts=116
+pick Energy Shield pts=117
+pick Armour and Energy Shield pts=118
+pick Energy Shield and Armour applies to Elemental Damage Hits pts=121
+pick Armour and Energy Shield pts=122
+pick Armour and Energy Shield pts=123
+pass 2 keep Silent Guardian (35.9409 vs 35.9409)
+pick Core of the Guardian pts=110
+pick Energy Shield pts=111
+pick Minion Damage pts=112
+pick Energy Shield pts=113
+pick Energy Shield pts=114
+pick Holy Protector pts=116
+pick Defensive Stance pts=119
+pick Armour and Energy Shield pts=120
+pick Energy Shield and Armour applies to Elemental Damage Hits pts=123
+pass 2 keep Holy Protector (35.9266 vs 35.9409)
+pick Heavy Buffer pts=107
+pick Shield Block pts=108
+pick Illuminated Crown pts=111
+pick Minion Damage pts=112
+pick Energy Shield pts=114
+pick Shield Block pts=116
+pick Energy Shield pts=117
+pick Armour and Energy Shield pts=118
+pick Energy Shield and Armour applies to Elemental Damage Hits pts=121
+pick Armour and Energy Shield pts=122
+pick Armour and Energy Shield pts=123
+pass 2 keep Heavy Buffer (35.9409 vs 35.9409)
+pick Shield Block pts=110
+pick Energy Shield pts=111
+pick Minion Damage pts=112
+pick Shield Block pts=114
+pick Energy Shield pts=115
+pick Energy Shield pts=116
+pick Armour and Energy Shield pts=118
+pick Energy Shield and Armour applies to Elemental Damage Hits pts=121
+pick Armour and Energy Shield pts=122
+pick Armour and Energy Shield pts=123
+pass 2 keep Bastion of the Forest (35.9409 vs 35.9409)
+pick Shield Block pts=109
+pick Minion Damage pts=110
+pick Energy Shield pts=112
+pick Dead can Dance pts=114
+pick Shield Block pts=116
+pick Energy Shield pts=117
+pick Armour and Energy Shield pts=118
+pick Energy Shield and Armour applies to Elemental Damage Hits pts=121
+pick Armour and Energy Shield pts=122
+pick Armour and Energy Shield pts=123
+pass 2 keep Dead can Dance (35.9409 vs 35.9409)
+pick Shield Block pts=104
+pick Energy Shield pts=105
+pick Minion Damage pts=106
+pick Shield Block pts=108
+pick Energy Shield pts=109
+pick Energy Shield pts=110
+pick Armour and Energy Shield pts=112
+pick Insightfulness pts=115
+pick Armour and Energy Shield pts=116
+pick Iron Slippers pts=123
+pass 2 keep Iron Slippers (35.9230 vs 35.9409)
+pick Lord of Horrors pts=110
+pick Shield Block pts=111
+pick Minion Damage pts=112
+pick Energy Shield pts=114
+pick Shield Block pts=116
+pick Energy Shield pts=117
+pick Armour and Energy Shield pts=118
+pick Energy Shield and Armour applies to Elemental Damage Hits pts=121
+pick Armour and Energy Shield pts=122
+pick Armour and Energy Shield pts=123
+pass 2 keep Lord of Horrors (35.9409 vs 35.9409)
+pick Shield Block pts=108
+pick Minion Damage pts=109
+pick Emboldening Lead pts=112
+pick Energy Shield pts=114
+pick Shield Block pts=116
+pick Energy Shield pts=117
+pick Armour and Energy Shield pts=118
+pick Energy Shield and Armour applies to Elemental Damage Hits pts=121
+pick Armour and Energy Shield pts=122
+pick Armour and Energy Shield pts=123
+pass 2 keep Emboldening Lead (35.9409 vs 35.9409)
+pick Enhanced Barrier pts=108
+pick Shield Block pts=109
+pick Energy Shield pts=110
+pick Energy Shield pts=111
+pick Minion Damage pts=112
+pick Energy Shield pts=113
+pick Energy Shield pts=114
+pick Shield Block pts=116
+pick Energy Shield pts=117
+pick Armour and Energy Shield pts=118
+pick Energy Shield and Armour applies to Elemental Damage Hits pts=121
+pick Armour and Energy Shield pts=122
+pick Armour and Energy Shield pts=123
+pass 2 keep Enhanced Barrier (35.9409 vs 35.9409)
+pick Mind Over Matter pts=110
+pick Shield Block pts=111
+pick Minion Damage pts=112
+pick Energy Shield pts=114
+pick Shield Block pts=116
+pick Energy Shield pts=117
+pick Armour and Energy Shield pts=118
+pick Energy Shield and Armour applies to Elemental Damage Hits pts=121
+pick Armour and Energy Shield pts=122
+pick Armour and Energy Shield pts=123
+pass 2 keep Mind Over Matter (35.9409 vs 35.9409)
+pick Wide Barrier pts=110
+pick Shield Block pts=111
+pick Minion Damage pts=112
+pick Energy Shield pts=114
+pick Shield Block pts=116
+pick Energy Shield pts=117
+pick Armour and Energy Shield pts=118
+pick Energy Shield and Armour applies to Elemental Damage Hits pts=121
+pick Armour and Energy Shield pts=122
+pick Armour and Energy Shield pts=123
+pass 2 keep Wide Barrier (35.9409 vs 35.9409)
+pick Shield Block pts=108
+pick Energy Shield pts=110
+pick Shield Block pts=112
+pick Energy Shield pts=113
+pick Armour and Energy Shield pts=114
+pick Energy Shield and Armour applies to Elemental Damage Hits pts=117
+pick Armour and Energy Shield pts=118
+pick Armour and Energy Shield pts=119
+pick Armour and Energy Shield pts=120
+pick Insightfulness pts=123
+pass 2 keep Expendable Army (35.9169 vs 35.9409)
+pick Shield Block pts=109
+pick Minion Damage pts=110
+pick Energy Shield pts=112
+pick Shield Block pts=114
+pick Energy Shield pts=115
+pick Armour and Energy Shield pts=116
+pick Bringer of Order pts=118
+pick Energy Shield and Armour applies to Elemental Damage Hits pts=121
+pick Armour and Energy Shield pts=122
+pick Armour and Energy Shield pts=123
+pass 2 keep Bringer of Order (35.9409 vs 35.9409)
+pick Shield Block pts=109
+pick Minion Damage pts=110
+pick Energy Shield pts=112
+pick Shield Block pts=114
+pick Energy Shield pts=115
+pick Armour and Energy Shield pts=116
+pick Relentless Fallen pts=118
+pick Energy Shield and Armour applies to Elemental Damage Hits pts=121
+pick Armour and Energy Shield pts=122
+pick Armour and Energy Shield pts=123
+pass 2 keep Relentless Fallen (35.9409 vs 35.9409)
+pick Necrotised Flesh pts=110
+pick Shield Block pts=111
+pick Minion Damage pts=112
+pick Energy Shield pts=114
+pick Shield Block pts=116
+pick Energy Shield pts=117
+pick Armour and Energy Shield pts=118
+pick Energy Shield and Armour applies to Elemental Damage Hits pts=121
+pick Armour and Energy Shield pts=122
+pick Armour and Energy Shield pts=123
+pass 2 keep Necrotised Flesh (35.9409 vs 35.9409)
+pick Patient Barrier pts=110
+pick Shield Block pts=111
+pick Minion Damage pts=112
+pick Energy Shield pts=114
+pick Shield Block pts=116
+pick Energy Shield pts=117
+pick Armour and Energy Shield pts=118
+pick Energy Shield and Armour applies to Elemental Damage Hits pts=121
+pick Armour and Energy Shield pts=122
+pick Armour and Energy Shield pts=123
+pass 2 keep Patient Barrier (35.9409 vs 35.9409)
+pick Shield Block pts=108
+pick Living Death pts=111
+pick Minion Damage pts=112
+pick Energy Shield pts=114
+pick Shield Block pts=116
+pick Energy Shield pts=117
+pick Armour and Energy Shield pts=118
+pick Energy Shield and Armour applies to Elemental Damage Hits pts=121
+pick Armour and Energy Shield pts=122
+pick Armour and Energy Shield pts=123
+pass 2 keep Living Death (35.9409 vs 35.9409)
+FINAL score=35.9409 army=98426 ehp=111475 pts=123
+NODES 22331,29432,6006,50720,32597,59541,33240,48552,1823,64653,13537,27491,17229,53396,54521,23382,34493,517,12777,10320,32194,22558,3443,47420,55933,8983,50104,7424,47168,10452,59362,36286,33722,54964,6744,31238,440,14439,38105,4271,51183,57710,14666,19355,31890,59093,28950,47931,50423,44495,58651,48030,38827,11672,14033,49593,40200,21081,62677,1546,25745,5728,34553,37974,65328,51052,49256,4725,55888,37594,64370,49357,5777,14328,62887,1878,39037,48611,15408,50816,14548,30979,15358,44951,55180,9642,61842,44733,27581,18746,40783,46384,30523,23078,4140,4061,33612,34006,62230,46554,10156,46358,44299,48565,50510,1433,59376,45885,9065,45918,752,13855,49455,3215,4456,2254,34058,31724,38856,10635,36994,62436,32474
+NOTABLES Ancient Aegis, Bastion of the Forest, Bringer of Order, Dampening Shield, Dead can Dance, Emboldening Lead, Enhanced Barrier, Expendable Army, Heavy Buffer, Holy Protector, Illuminated Crown, Iron Slippers, Living Death, Lord of Horrors, Melding, Mind Over Matter, Natural Essence, Necrotised Flesh, Patient Barrier, Pure Energy, Relentless Fallen, Silent Guardian, Spiral into Depression, Wide Barrier

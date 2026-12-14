@@ -316,7 +316,7 @@
     "Tier 1 support: cut it from an Uncut Support Gem of level 1 or higher, which start dropping in zones of area level 1+. Supports have no character level requirement."
    ]
   ],
-  "note": "13,446 DPS each, 67,231 for all 5 (66 Spirit each) — 226 damage per Spirit fully supported, the best of every minion and spectre tested (Brute 192, Sun Clan Scavenger 222, Tombshrieker 180, Excavator 157). Tankiest front line too (18,249 EHP each). Bind one, then add copies with Spirit.",
+  "note": "13,446 DPS each, 67,231 for all 5 (66 Spirit each) — 226 damage per Spirit fully supported, the best of every minion and spectre tested (Brute 192, Sun Clan Scavenger 222, Tombshrieker 180, Excavator 157). Tankiest front line too (14,656 EHP each). Bind one, then add copies with Spirit.",
   "lv": "Uncut 7 · zone 23+ · char 22",
   "lvtip": "Tier 7 skill gem: cut it from an Uncut Skill Gem of level 7 or higher. Those start dropping in zones of area level 23+. Equipping it needs character level 22. (Spectre tier from the 1.0 patch notes — the gem is not in PoB's data yet.)"
  },

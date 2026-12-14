@@ -1,14 +1,14 @@
-lvl	+1 to Level of all Minion Skills	1.1809	1.139	1.000	1.088
+lvl	+1 to Level of all Minion Skills	1.1846	1.139	1.000	1.083
 spirit	+30 to Spirit	1.0362	1.036	1.000	1.000
 mdmg	Minions deal 40% increased Damage	1.1027	1.103	1.000	1.000
 mspd	Minions have 10% increased Attack and Cast Speed	1.0657	1.066	1.000	1.000
-esflat	+100 to maximum Energy Shield	1.0989	1.000	1.043	1.000
-esinc	40% increased maximum Energy Shield	1.1084	1.000	1.047	1.000
-life	+100 to maximum Life	1.0214	1.000	1.009	1.000
-maxres	+1% to all Maximum Elemental Resistances	1.0275	1.000	1.018	1.000
-mlife	Minions have 40% increased maximum Life	1.0765	1.000	1.000	1.197
-mres	Minions have +20% to all Elemental Resistances	1.0698	1.000	1.000	1.177
-mchaos	Minions have +20% to Chaos Resistance	1.0202	1.000	1.000	1.047
+esflat	+100 to maximum Energy Shield	1.0885	1.000	1.038	1.000
+esinc	40% increased maximum Energy Shield	1.1071	1.000	1.046	1.000
+life	+100 to maximum Life	1.0172	1.000	1.007	1.000
+maxres	+1% to all Maximum Elemental Resistances	1.0277	1.000	1.018	1.000
+mlife	Minions have 40% increased maximum Life	1.0908	1.000	1.000	1.202
+mres	Minions have +20% to all Elemental Resistances	1.0780	1.000	1.000	1.171
+mchaos	Minions have +20% to Chaos Resistance	1.0165	1.000	1.000	1.033
 manareg	40% increased Mana Regeneration Rate	1.0000	1.000	1.000	1.000
-str	+100 to Strength	1.0430	1.000	1.018	1.000
+str	+100 to Strength	1.0344	1.000	1.015	1.000
 rech	40% increased Energy Shield Recharge Rate	1.1062	1.000	1.000	1.000

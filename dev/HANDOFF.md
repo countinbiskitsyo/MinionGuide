@@ -781,3 +781,28 @@ progress.json, dev/HANDOFF.md, README.md, dev/pob_harness/* (fetched from GitHub
   self-disable fixed. Rest are crash fixes.
 - Gear profile ES2B (Bijouborne) + ENV40.txt (EXCN=5). Stat priority + checkpoints re-measured. Tree unchanged (orderF).
 
+
+## v3.15 (2026-12-13) — off-hand shield, ranked gear, spam spell fixed, Stats tab rewritten
+- Adam flagged: guide still says Ember while the spam table called Tornado "best from Act 4". Root cause: spam table measured every
+  spell at gem level 5, but a skill gem can't exist below its tier (uncut N → gem level N). Tornado/Firestorm are tier 11:
+  Tornado L11 = 42 mana/cast, 56 mana/s vs 32 regen → can't be held (~30 s). Ember L5 = 15/s stays the E spell. spam2.lua re-measures
+  at each spell's lowest level. Tornado IS Fire-tagged (tagString "AoE, Physical, Lightning, Cold, Fire, ...") and spawns 2 spirits/cast.
+  LESSON: measure skills at the gem level the player can actually have.
+- The example gear never had an off-hand. Rare ES crest shield (+70 ES, 100% inc Armour/ES, 27% block) = +68% EHP (51.5k → 86.7k).
+  Now in gear.lua ES2B and the PoB code.
+- ucmp.lua: every minion/Spirit unique measured vs example gear, Boars/Brutes refilled to the new Spirit (unique_compare.txt).
+  Worth it: Silks of Veneration (+32% EHP on top of the shield, +50 Spirit → +1 Brute), Bijouborne. Rare shield beats Prism Guardian
+  and Carrion Call. Everything else loses EHP or army.
+- Gear tab: upgrade order (shield → Silks → Bijouborne → minion levels → ES), unique order, rows numbered by priority per slot.
+- Stats tab rewritten for beginners: plain-words column, bars, how-to-compare steps, glossary, "Am I on track?" checkpoints.
+- How to play: Ember-vs-Tornado note; Q = Shattering Roar.
+- Not re-run: full tree search with the shield (block/shield nodes may now score higher) — next audit.
+
+## v3.16 (2026-12-13) — tree re-searched with the shield → tree G
+- treeswap6.lua = treeswap5 + candidate keywords block/shield/evasion; Warrior paste removed (sceptre implicit grants it, PoB 868135a).
+  Profile ES2B (shield, Bijouborne, Act 2 slot), start orderF, 2,113 candidates, ~70 min, CKPT ck_shield.txt. Log: treeswap_shield.log.
+  Accepted: −Insightfulness +Wide Barrier (+Shield Block path) 35.678→35.903; −Fleshcrafting (13 pts → ES/block) →35.941. Pass 2: nothing.
+- order2.lua (order.lua minus Warrior paste) → orderG.log (24 phases). Attribute nodes now 15 Int, 0 Dex (Int was 149/157 with 13).
+- Final (report2, ENV42): army 139,198 (=), EHP 111,118 (v3.15 86,676, +28%), ES 17,638, Life 1,434, mana regen 28.3,
+  Boar EHP 14,656 (was 18,249), Brute 9,927 (12,123), RS 2,075. Accepted by the agreed score; trade stated in the tree notes.
+- Gear-tab shield/Silks percentages were measured on tree F (v3.15) — re-run ucmp.lua on tree G at the next audit.
