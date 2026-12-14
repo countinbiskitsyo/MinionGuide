@@ -806,3 +806,12 @@ progress.json, dev/HANDOFF.md, README.md, dev/pob_harness/* (fetched from GitHub
 - Final (report2, ENV42): army 139,198 (=), EHP 111,118 (v3.15 86,676, +28%), ES 17,638, Life 1,434, mana regen 28.3,
   Boar EHP 14,656 (was 18,249), Brute 9,927 (12,123), RS 2,075. Accepted by the agreed score; trade stated in the tree notes.
 - Gear-tab shield/Silks percentages were measured on tree F (v3.15) — re-run ucmp.lua on tree G at the next audit.
+
+## v3.17 (2026-12-13) — tabs merged (5 build pages)
+- Adam: all gems on one tab; Gear + Stats merged; both cleanly organised.
+- Template: section 'gems' replaces 'minions' + 'skills' (jump links: 1 What you press · 2 Your army · 3 Levelling the army ·
+  4 Which fire spell). Section 'gear' = 1 Upgrade order (D.gearNotes) · 2 Slot by slot (D.gearTargets) · 3 Is this item better? (D.stat).
+  Tree checkpoints moved to the Tree page (D.checkpoints, new key from make_guide.py). Old hashes/localStorage minions/skills → gems,
+  stat → gear. Jump links: nav.jump a[data-jump] → scrollIntoView (h3.subh scroll-margin-top 120px). Checkbox keys unchanged (74).
+- Tree tab confirmed on tree G (orderG.log, 24 phases, Wide Barrier). PoB code identical to v3.16 except the version line.
+- Tests: tabs2.py (merged tabs, jump links, overflow at 2560 and 390), ui.py updated to #gems / #gear.

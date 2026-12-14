@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>MinionGuide — Minion Army Shaman v3.16</title>
+<title>MinionGuide — Minion Army Shaman v3.17</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
@@ -188,6 +188,12 @@ dialog input{width:100%;font:inherit;font-size:16px;padding:8px 10px;border-radi
 .tabs button:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .bossintro{margin:12px 0 0;grid-column:1/-1}
 h3.subh{font-family:Cinzel,Georgia,serif;font-size:18px;margin:22px 0 8px;color:var(--ink)}
+h3.subh{scroll-margin-top:120px;display:flex;align-items:center;gap:.5em;border-top:1px solid rgba(0,0,0,.08);padding-top:18px}
+h3.subh .sn{display:inline-grid;place-items:center;width:1.6em;height:1.6em;border-radius:50%;background:var(--c);color:#fff;font-size:.8em;flex:none}
+h4.subh2{font-family:Cinzel,Georgia,serif;font-size:15px;margin:16px 0 6px}
+nav.jump{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 12px}
+nav.jump a{font-size:14px;text-decoration:none;color:var(--ink);border:1px solid rgba(0,0,0,.15);border-radius:999px;padding:4px 12px;background:rgba(255,255,255,.55)}
+nav.jump a:hover,nav.jump a:focus-visible{border-color:var(--c);background:#fff}
 .army-wrap{margin:0 0 14px}
 .army-wrap table{width:100%}.army-wrap th{text-align:left}.bossfoot{font-size:13px;color:var(--muted);margin:16px 0 0}
 body.boss #hideBtn,body.boss .total{display:none}
@@ -235,20 +241,20 @@ details.boss>summary::before{transform:none!important}details.boss[open]>summary
   <header class="hero">
     <h1>Minion Army Druid — Shaman</h1>
     <p>Path of Exile 2 1.0 guide and checklist. Tick each gem, support, ascendancy point and tree phase as you get it.</p>
-    <span class="ver" data-tip="Guide version — the PoB code always matches it."><b>Guide v3.16</b> <span class="dim">· updated 2026-12-13</span></span>
+    <span class="ver" data-tip="Guide version — the PoB code always matches it."><b>Guide v3.17</b> <span class="dim">· updated 2026-12-13</span></span>
     <div class="total"><div class="label"><span id="totText">Collected 0 of 0</span><span id="totPct">0%</span></div><div class="bar"><i id="totBar"></i></div></div>
   </header>
   <div class="tabs" role="tablist" aria-label="Guide"><button type="button" role="tab" id="tabBuild" aria-selected="true" aria-controls="main">Build guide</button><button type="button" role="tab" id="tabBoss" aria-selected="false" aria-controls="bossMain" data-tip="Fight-by-fight boss tactics for this build.">Boss guide</button></div>
   <nav class="top" aria-label="Sections">
     <div class="navscroll" id="nav"></div><div class="navscroll" id="bossNav" hidden></div>
-    <button class="tog" id="pobBtn" type="button" aria-expanded="false" aria-controls="pobPanel" data-tip="Copies the Path of Building code (guide v3.16) to your clipboard.">Copy PoB code</button>
+    <button class="tog" id="pobBtn" type="button" aria-expanded="false" aria-controls="pobPanel" data-tip="Copies the Path of Building code (guide v3.17) to your clipboard.">Copy PoB code</button>
     <button class="tog" id="openAll" type="button" data-tip="Open every boss on this page.">Expand all</button>
     <button class="tog" id="closeAll" type="button" data-tip="Close every boss on this page.">Collapse all</button>
     <button class="tog" id="hideBtn" type="button" aria-pressed="false" data-tip="Hide everything you have already ticked, leaving only what you still need.">Hide collected</button>
     <button class="tog" id="syncBtn" type="button" data-tip="Optional: back up your ticks to your GitHub account.">Sync</button>
   </nav>
   <div class="status" id="status" role="status">Saved on this device only.</div>
-  <dialog id="pobDlg" aria-label="Path of Building code"><b>Path of Building code — guide v3.16</b><div class="meta">Copied to your clipboard. If not, it's selected below: press Ctrl+C. In PoB: Import/Export Build → paste → Import.</div><textarea id="pobText" readonly aria-label="Path of Building code"></textarea><button type="button" class="tog" id="pobClose">Close</button></dialog>
+  <dialog id="pobDlg" aria-label="Path of Building code"><b>Path of Building code — guide v3.17</b><div class="meta">Copied to your clipboard. If not, it's selected below: press Ctrl+C. In PoB: Import/Export Build → paste → Import.</div><textarea id="pobText" readonly aria-label="Path of Building code"></textarea><button type="button" class="tog" id="pobClose">Close</button></dialog>
   <div id="toast" role="status" aria-live="polite"></div>
   <main id="main"></main>
   <main id="bossMain" hidden>
@@ -284,7 +290,7 @@ const CHEV='<svg class="chev" viewBox="0 0 20 20" aria-hidden="true"><path d="M5
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const strip=h=>h.replace(/<[^>]+>/g,'').trim();
 const NUM=['①','②','③','④','⑤','⑥','⑦','⑧','⑨'];
-const SECS=[]; const DEFAULT_CLOSED={gear:true,rotation:true,stat:true};
+const SECS=[]; const DEFAULT_CLOSED={};
 const TIPS={};
 const KIND={str:'Str support',int:'Int support',dex:'Dex support',lin:'Lineage support — only 1 per build',skill:'Skill gem',spirit:'Skill gem · reserves Spirit',aura:'Spirit gem'};
 function chip(key,name,kind,extra,main,tip,lv){ if(tip) TIPS[key]=Object.assign({t:name,a:KIND[kind]||''},tip); return `<button type="button" class="chip ${kind}${main?' main':''}" role="checkbox" aria-checked="false" data-key="${esc(key)}"><span class="dot"></span>${esc(name)}${extra?`<span class="x">${esc(extra)}</span>`:''}${lv?`<span class="lv">${esc(lv)}</span>`:''}</button>`;}
@@ -309,32 +315,35 @@ function gemCards(list){
   }).join('');
   return {leg,cards};
 }
-section('minions','--c1','Minions — your army','w-full',(()=>{
+const jump=a=>`<nav class="jump" aria-label="On this page">${a.map(([id,t])=>`<a href="#${id}" data-jump="${id}">${t}</a>`).join('')}</nav>`;
+section('gems','--c1','Gems — buttons and army','w-full',(()=>{
   const ORD=['Summon Spectre','Skeletal Brute','Raging Spirits','Ravenous Swarm','Skeletal Sniper','Skeletal Warrior','Skeletal Cleric'];
-  const {leg,cards}=gemCards(D.gems.filter(g=>!BUTTONS.has(g.name)).sort((a,b)=>ORD.indexOf(a.name)-ORD.indexOf(b.name)));
+  const B=gemCards(D.gems.filter(g=>BUTTONS.has(g.name)));
+  const A=gemCards(D.gems.filter(g=>!BUTTONS.has(g.name)).sort((a,b)=>ORD.indexOf(a.name)-ORD.indexOf(b.name)));
   const lev=D.lev.map(r=>{ const k='lev:'+strip(r[0]);
     return `<div class="row" data-row><button type="button" class="tick" role="checkbox" aria-checked="false" aria-label="${esc(strip(r[0])+' spectre')}" data-key="${esc(k)}" data-tip="Tick once you have bound this spectre.">${TICK}</button><div class="head"><b>${r[0]}</b><span class="meta">${r[2]}</span></div><div class="detail">${r[1]}</div></div>`;}).join('');
   const LN=D.levNotes||[];
-  return (D.army||'')+leg+`<div class="ggrid">${cards}</div>`+notes(D.gemNotes)
-    +`<h3 class="subh">Levelling the army</h3>`+notes(LN.filter(n=>/Levelling army|Early acts/.test(n)))
-    +`<h3 class="subh">Spectres by act</h3><div class="levrows">${lev}</div>`+notes(LN.filter(n=>!/Levelling army|Early acts|PoB code/.test(n)));
-})(),{check:true,nav:'Minions',sub:'Every minion gem and support is a checkbox — so is each spectre you bind. Diamond colour = gem type; multipliers in a chip are measured gains.'});
-section('skills','--c2','Skills — what you press','w-full',(()=>{
-  const {leg,cards}=gemCards(D.gems.filter(g=>BUTTONS.has(g.name)));
-  return leg+`<div class="ggrid">${cards}</div>`+notes(D.skillNotes)+`<div class="ref">${D.spam||''}</div>`;
-})(),{check:true,nav:'Skills',sub:'Your buttons. Everything else runs by itself.'});
+  return jump([['g-buttons','1 · What you press'],['g-army','2 · Your army'],['g-lev','3 · Levelling the army'],['g-spell','4 · Which fire spell']])+B.leg
+    +`<h3 class="subh" id="g-buttons"><span class="sn">1</span>What you press — 4 buttons</h3><p class="sub">Everything else runs by itself.</p><div class="ggrid">${B.cards}</div>`+notes(D.skillNotes)
+    +`<h3 class="subh" id="g-army"><span class="sn">2</span>Your army — runs by itself</h3>`+(D.army||'')+`<div class="ggrid">${A.cards}</div>`+notes(D.gemNotes)
+    +`<h3 class="subh" id="g-lev"><span class="sn">3</span>Levelling the army</h3>`+notes(LN.filter(n=>/Levelling army|Early acts/.test(n)))
+    +`<h4 class="subh2">Spectres by act</h4><div class="levrows">${lev}</div>`+notes(LN.filter(n=>!/Levelling army|Early acts|PoB code/.test(n)))
+    +`<h3 class="subh" id="g-spell"><span class="sn">4</span>Which fire spell to hold on E</h3><div class="ref">${D.spam||''}</div>`;
+})(),{check:true,nav:'Gems',sub:'Every gem and support you socket, on one page — tick each as you get it. Diamond colour = gem type; multipliers in a chip are measured gains.'});
 // ② Ascendancy
 section('asc','--c3','Ascendancy','w-half',D.asc.map(r=>{
   const name=strip(r[1].split('<br')[0]); const via=(r[1].match(/<i>(.*?)<\/i>/)||[,''])[1];
   return `<div class="row" data-row><button type="button" class="tick" role="checkbox" aria-checked="false" aria-label="${esc(name)}" data-key="asc:${esc(name)}" data-tip="Tick once you have allocated this Ascendancy node.">${TICK}</button><div class="head"><b>${esc(name)}</b><span class="meta">${r[0]} pts total ${via?'· '+via:''}</span></div><div class="detail">${r[2]}</div></div>`;}).join('')+notes(D.ascNotes),{check:true,sub:'Order is set by the path. Each node costs 1 point.'});
 
 // ⑤ Tree
-section('tree','--c4',`Passive tree — ${D.tree.length} phases`,'w-full',`<div class="tgrid">${D.tree.map((r,i)=>`<div class="row" data-row><button type="button" class="tick" role="checkbox" aria-checked="false" aria-label="Phase ${i+1}, points ${esc(strip(r[1]))}" data-key="tree:${i+1}" data-tip="Tick once every point in this phase is allocated.">${TICK}</button><div class="head"><b>${r[0]}</b><span class="meta">points ${r[1]}</span></div><div class="detail">${r[2]}</div></div>`).join('')}</div>`+notes(D.treeNotes),{check:true,nav:'Tree',sub:'Allocate top to bottom. Tick a phase once all its points are in.'});
-// ⑥ Gear targets (merged)
-section('gear','--c5','Gear targets — every slot','w-full',`<div class="ref gt">${D.gearNotes}${D.gearTargets}</div>`,{nav:'Gear'});
+section('tree','--c4',`Passive tree — ${D.tree.length} phases`,'w-full',`<div class="tgrid">${D.tree.map((r,i)=>`<div class="row" data-row><button type="button" class="tick" role="checkbox" aria-checked="false" aria-label="Phase ${i+1}, points ${esc(strip(r[1]))}" data-key="tree:${i+1}" data-tip="Tick once every point in this phase is allocated.">${TICK}</button><div class="head"><b>${r[0]}</b><span class="meta">points ${r[1]}</span></div><div class="detail">${r[2]}</div></div>`).join('')}</div>`+notes(D.treeNotes)+`<div class="ref">${D.checkpoints||''}</div>`,{check:true,nav:'Tree',sub:'Allocate top to bottom. Tick a phase once all its points are in.'});
+// Gear & stats (merged)
+section('gear','--c5','Gear & stats — what to wear, what\'s better','w-full',jump([['gs-order','1 · Upgrade order'],['gs-slots','2 · Slot by slot'],['gs-compare','3 · Is this item better?']])
+  +`<h3 class="subh" id="gs-order"><span class="sn">1</span>Upgrade order</h3><div class="ref gt">${D.gearNotes}</div>`
+  +`<h3 class="subh" id="gs-slots"><span class="sn">2</span>Slot by slot — what to roll</h3><div class="ref gt">${D.gearTargets}</div>`
+  +`<h3 class="subh" id="gs-compare"><span class="sn">3</span>Is this item better? — every stat ranked</h3><div class="ref">${D.stat}</div>`,{nav:'Gear & stats'});
 // ⑦ ⑧
-section('rotation','--c6','How to play','w-half',`<div class="ref">${D.rot}</div>`,{nav:'How to play'});
-section('stat','--c7','Stats — is this item better?','w-full',`<div class="ref">${D.stat}</div>`,{nav:'Stats'});
+section('rotation','--c6','How to play','w-full',`<div class="ref">${D.rot}</div>`,{nav:'How to play'});
 document.querySelectorAll('.ref table').forEach(t=>{const w=document.createElement('div'); w.className='tw'; t.parentNode.insertBefore(w,t); w.appendChild(t);});
 nav.innerHTML=SECS.map(s=>`<a href="#${s.id}" style="--c:var(${s.cvar})">${s.num} ${esc(s.nav)}</a>`).join('');
 // PoB: one click copies; dialog only if the clipboard is blocked
@@ -347,10 +356,11 @@ document.getElementById('pobClose').addEventListener('click',()=>pobDlg.close())
 function saveClosed(){ const m={}; document.querySelectorAll('section.sec').forEach(s=>{ if(s.classList.contains('closed')) m[s.id]=true; }); closed=m; try{localStorage.setItem(LSC,JSON.stringify(m));}catch(e){} }
 function setOpen(sec,open){ sec.classList.toggle('closed',!open); sec.querySelector('.shead').setAttribute('aria-expanded',open?'true':'false'); }
 
-function showPage(id,save){ if(!SECS.some(s=>s.id===id)) id=SECS[0].id;
+function showPage(id,save){ id=({minions:'gems',skills:'gems',stat:'gear'})[id]||id; if(!SECS.some(s=>s.id===id)) id=SECS[0].id;
   SECS.forEach(s=>{ const el=document.getElementById(s.id); el.hidden=s.id!==id; setOpen(el,true); });
   nav.querySelectorAll('a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+id));
   if(save){ try{localStorage.setItem('mg-page',id);}catch(e){} history.replaceState(null,'','#'+id); window.scrollTo({top:0}); } }
+main.addEventListener('click',e=>{ const j=e.target.closest('a[data-jump]'); if(!j) return; e.preventDefault(); const t=document.getElementById(j.dataset.jump); if(t) t.scrollIntoView({behavior:'smooth',block:'start'}); });
 nav.addEventListener('click',e=>{ const a=e.target.closest('a'); if(!a) return; e.preventDefault(); showPage(a.getAttribute('href').slice(1),true); });
 { let p=location.hash.slice(1); if(!SECS.some(s=>s.id===p)){ try{p=localStorage.getItem('mg-page')||'';}catch(e){} } showPage(p,false); }
 const bossMain=document.getElementById('bossMain'), bossNav=document.getElementById('bossNav');

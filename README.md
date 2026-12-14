@@ -10,19 +10,17 @@ Tick off every skill gem, support gem, ascendancy point, spectre and passive-tre
 
 ## What's in the guide
 
-The page has seven numbered sections. Each one can be collapsed, and the page remembers which ones you left open.
+The Build guide has five pages. Long pages start with a row of jump links to their parts.
 
-1. **Gem loadout** — every skill gem with its five supports, as tick-off chips. Diamond colour shows the gem type (red Str, blue Int, green Dex, gold Lineage); measured gains sit inside each chip.
+1. **Gems** — everything you socket, on one page: (1) what you press — the 4 buttons; (2) your army — summary table plus every minion gem and its supports as tick-off chips; (3) levelling the army and the spectre to bind in each act; (4) which fire spell to hold on E. Diamond colour shows the gem type; measured gains sit inside each chip.
 2. **Ascendancy** — the four Shaman nodes in the order the path allows.
-3. **Spectres by act** — the best spectre to bind in each act and where to find it.
-4. **Passive tree** — all 122 points in 25 phases, allocated top to bottom.
-5. **Gear targets** — every useful stat per slot with its measured value (and why this build uses no charms).
-6. **How to play** — what to press when mapping and bossing, how to stay alive, and key bindings.
-7. **Stat priority** — measured stat values.
+3. **Passive tree** — all 123 points in 24 phases, allocated top to bottom, plus the checkpoint table ("Am I on track?").
+4. **Gear & stats** — (1) upgrade order and which uniques to buy; (2) every slot with its stats in priority order; (3) every stat ranked, with plain-words explanations, a step-by-step item comparison and a glossary.
+5. **How to play** — what to press when mapping and bossing, and how to stay alive.
 
 **Hover over any gem or support** to see what it does in game and why it's in that slot (with the measured gain). Ticking a support also ticks its skill gem.
 
-The page has two tabs. **Build guide** has seven pages (Gems, Ascendancy, Spectres, Tree, Gear, How to play, Stats). **Boss guide** has a page per act (1–6) plus Endgame, with every 1.0 campaign boss as an expandable entry. The top bar also has:
+The page has two tabs. **Build guide** has five pages (Gems, Ascendancy, Tree, Gear & stats, How to play). **Boss guide** has a page per act (1–6) plus Endgame, with every 1.0 campaign boss as an expandable entry. The top bar also has:
 
 - **Copy PoB code** — one click copies the Path of Building code (final tree, 4 levelling checkpoints, full gem loadout). It always matches the guide version.
 - **Expand all / Collapse all**, **Hide collected**, and **Sync**.
