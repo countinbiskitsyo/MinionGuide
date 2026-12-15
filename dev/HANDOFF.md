@@ -815,3 +815,15 @@ progress.json, dev/HANDOFF.md, README.md, dev/pob_harness/* (fetched from GitHub
   stat → gear. Jump links: nav.jump a[data-jump] → scrollIntoView (h3.subh scroll-margin-top 120px). Checkbox keys unchanged (74).
 - Tree tab confirmed on tree G (orderG.log, 24 phases, Wide Barrier). PoB code identical to v3.16 except the version line.
 - Tests: tabs2.py (merged tabs, jump links, overflow at 2560 and 390), ui.py updated to #gems / #gear.
+
+## v3.18 (2026-12-14) — Ember Fusillade rhythm (clearing + bosses)
+- Adam asked whether Ember is for clearing or bosses. Research found the guide's "hold E" was wrong: each cast conjures 1 ember
+  (max 7 at gem level 5); embers launch only after 1.3 s without casting ("Recasting resets the duration"), and casting past the cap
+  replaces embers. Raging Spirits: "Projectiles from Fire Spells summon a Spirit on hit", max 2 per cast → 1 spirit per ember impact.
+- Rhythm now in the guide: ~3 s casting (7 embers), ~1.5 s off. Same for clearing (embers spread over targets) and bosses (cursor on the
+  boss; embers prefer the last enemy targeted). report2.lua rsAlive = min(limit, 7*duration/(7/2.5+1.3)) = 10.8 of 12 (was 12).
+  Army 139,198 → 134,574. Mana ~10/s. Fireball held non-stop keeps ~10.5 — close second.
+- dump.py updated to the 5 merged tabs (it silently kept the old text file when a tab id was missing).
+- Spell table re-checked for clearing vs bosses (1.0 rules: fire projectile = 1 spirit on hit; fire area = 1 per 1.5 m radius; max 2/cast).
+  Fixed: Fireball's firebolt ring now needs a Fire Infusion → 1 spirit per cast (~5 alive, was "~10, 2 per cast"). Table now has
+  Clearing and Bosses columns. Living Bomb seeds explode only after enough damage → slow on bosses (unverified in game).

@@ -119,7 +119,7 @@
     "Tier 2 support: cut it from an Uncut Support Gem of level 2 or higher, which start dropping in zones of area level 16+. Supports have no character level requirement."
    ]
   ],
-  "note": "Each fire spell you cast spawns up to 2. Limit 12, 6.3 s each (the tree adds +2 limit and duration). 3,733 DPS per spirit → about 44,790 with 12.0 alive at your mana regeneration — your best damage per Spirit by far. Gem tier 4.",
+  "note": "Each ember spawns 1 where it lands (max 2 per cast). Limit 12, 6.3 s each (the tree adds +2 limit and duration). 3,733 DPS per spirit → about 40,167 with 10.8 alive using the E rhythm (7 embers every 4.1 s) — your best damage per Spirit by far. Gem tier 4.",
   "lv": "Uncut 4 · zone 11+ · char 10",
   "lvtip": "Tier 4 skill gem: cut it from an Uncut Skill Gem of level 4 or higher. Those start dropping in zones of area level 11+. Equipping it needs character level 10."
  },
@@ -128,9 +128,9 @@
   "name": "Ember Fusillade",
   "kind": "skill",
   "spirit": null,
-  "sub": "E — hold it; feeds Raging Spirits · keep it at gem level 5",
+  "sub": "E — clearing and bosses · 3 s on, 1½ s off · keep at gem level 5",
   "sup": [],
-  "note": "Its own damage doesn't matter — each cast just spawns 2 Raging Spirits. Don't level it: at gem level 5 it costs 6 mana per cast (37 at level 20), so mana never runs out. Cheapest fire spell per cast of all 12 tested.",
+  "note": "Its own damage doesn't matter — each ember spawns a Raging Spirit where it lands. Embers only fly once you stop casting for 1.3 s, so don't hold E non-stop: cast 7, let go. Don't level it: at gem level 5 it costs 6 mana per cast (37 at level 20), so mana never runs out. Cheapest fire spell per cast of all 12 tested.",
   "lv": "Uncut 5 · zone 15+ · char 14",
   "lvtip": "Tier 5 skill gem: cut it from an Uncut Skill Gem of level 5 or higher. Those start dropping in zones of area level 15+. Equipping it needs character level 14."
  },
