@@ -19,7 +19,7 @@ local WSUP=paste("Label: WSUP\nMuster 1/0 1\nFeeding Frenzy II 1/0 1\nHulking Mi
 add("Ravenous Swarm","Ravenous Swarm 20/0 1\nFeeding Frenzy II 1/0 1\nConcentrated Area 1/0 1\nHeavy Swing 1/0 1\nHeft 1/0 1\nMinion Mastery 1/0 1")
 add("Raging Spirits","Raging Spirits 20/0 1\nFeeding Frenzy II 1/0 1\nMuster 1/0 1\nElemental Penetration 1/0 1\nFire Attunement 1/0 1\nElemental Armament II 1/0 1")
 local bg=add("Skeletal Brute","Skeletal Brute 20/0 1\nFeeding Frenzy II 1/0 1\nPure Brutality 1/0 1\nMuster 1/0 1\nHeavy Swing 1/0 1\nHeft 1/0 1") bg.gemList[1].count=BRUTEN or 6 B.skillsTab:ProcessSocketGroup(bg)
-add("Ember Fusillade","Ember Fusillade 5/0 1")
+add("Flame Wall","Flame Wall 1/0 1")
 add("Pain Offering","Pain Offering 20/0 1")
 add("Vulnerability","Vulnerability 20/0 1")
 calc()

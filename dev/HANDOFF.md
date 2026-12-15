@@ -827,3 +827,11 @@ progress.json, dev/HANDOFF.md, README.md, dev/pob_harness/* (fetched from GitHub
 - Spell table re-checked for clearing vs bosses (1.0 rules: fire projectile = 1 spirit on hit; fire area = 1 per 1.5 m radius; max 2/cast).
   Fixed: Fireball's firebolt ring now needs a Fire Infusion → 1 spirit per cast (~5 alive, was "~10, 2 per cast"). Table now has
   Clearing and Bosses columns. Living Bomb seeds explode only after enough damage → slow on bosses (unverified in game).
+
+## v3.19 (2026-12-14) — E = Flame Wall (hold it)
+- Adam asked for a fire spell he can simply hold. Re-check: channelled fire spells (Incinerate = fuel from mana spent on other skills,
+  Volcano/Flameblast = release) can't be held for spirits. Flame Wall (Uncut 1, AreaSpell, UsableWhileMoving, castTime 1.0) is a fire
+  AREA spell → summons 2 spirits per cast with no target (maxroll Lich/Storm Mage guides: "Cast Flame Wall to spawn two Raging Spirits";
+  RS Lich guides spam level-1 Flame Wall). The v3.15–3.18 table's "~1 per wall" was wrong.
+- final.lua: Flame Wall 1/0 1 replaces Ember Fusillade 5. report2 rsAlive = min(limit, 2*casts/s*duration) = 12 (12.6). Army 139,198.
+  Mana 10/s vs 28 regen. Ember stays in the table as the runner-up (rhythm, ~11). Gem tick key changed to gem2:skill:Flame Wall.

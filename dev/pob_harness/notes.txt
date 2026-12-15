@@ -1,4 +1,4 @@
-MinionGuide v3.18 (guide and PoB code share one version number) - Druid / Shaman mass summoner (PoE2 1.0)
+MinionGuide v3.19 (guide and PoB code share one version number) - Druid / Shaman mass summoner (PoE2 1.0)
 Measured in PoB-PoE2 dev (2026-12-12, 868135a) with three local 1.0 fixes:
  1) Muster counts Undead kinds (PoB still uses the old stat).
  2) Spectre hidden damage scaling applies to attacks only (1.0 bugfix) - PoB overstates spell spectres ~3x.
@@ -6,9 +6,9 @@ Measured in PoB-PoE2 dev (2026-12-12, 868135a) with three local 1.0 fixes:
 Gear here is an EXAMPLE full Energy Shield set plus a rare Energy Shield shield in the off-hand with realistic top rolls (ES beat Life by measurement). Config caps all resistances at 75% - that is your gear's job.
 Charm slots (6 = max): Bijouborne belt (3 + 2) + Act 2 Valley of the Titans relic reward (+1, set in Config > Quest Rewards). Sacred Flow = +240 Spirit. No Bijouborne: rare 3-slot belt + Rune of Liberation in the sceptre = 5 slots.
 
-Army: 5x Diretusk Boar spectre (bind in Act 3), 2x Skeletal Brute, Raging Spirits (spawned by casting Ember Fusillade), Ravenous Swarm,
+Army: 5x Diretusk Boar spectre (bind in Act 3), 2x Skeletal Brute, Raging Spirits (spawned by holding Flame Wall), Ravenous Swarm,
 Skeletal Sniper, Skeletal Warrior (granted by the sceptre - supports are in the sceptre's skill group), Skeletal Cleric.
-Buttons (4): E Ember Fusillade in bursts (gem level 5: ~3 s casting = 7 embers, ~1.5 s off so they fly - clearing and bosses) - W Pain Offering - Q Shattering Roar - Right-click Vulnerability.
+Buttons (4): E hold Flame Wall (gem level 1: 2 Raging Spirits per cast, no target needed - clearing and bosses) - W Pain Offering - Q Shattering Roar - Right-click Vulnerability.
 Ascendancy: Sacred Flow > Reactive Growth > Avatar of Evolution > Turning of the Seasons. Keep charm slots EMPTY.
 Attribute nodes: first 15 Int, rest Str.
 Tree dropdown: 4 levelling checkpoints + final.
