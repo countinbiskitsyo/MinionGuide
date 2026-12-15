@@ -1,0 +1,76 @@
+arb-over
+Arbiter of Ash — overview
+
+    <ul>
+      <li><b>Where:</b> the Burning Monolith, inside the Precursor Fortress. Your <b>first</b> kill is the quest version (fragments from the two Enigma Chambers), and it gives <b>unlimited revivals</b> — use it to practise. Repeat kills need three Crisis Fragments from Citadels.</li>
+      <li><b>Health:</b> about 5 million. At about <b>55%</b> he turns immune, takes his sword and starts phase 2 — and <b>heals back to full</b>, so phase 1 is only the first half.</li>
+      <li><b>Damage:</b> mostly fire, plus physical sword hits. When he <b>flashes red with a sound</b>, that attack must be dodged — no amount of resistance helps.</li>
+      <li><b>Your job:</b> survive. Your minions do the damage whether or not you're attacking.</li>
+    </ul>
+  
+=====
+arb-prep
+Before you go
+
+    <p><b>Raise your maximum fire resistance.</b> Once your fire resistance is over the cap, every +1% maximum counts straight away:</p>
+    <div class="tw"><table>
+      <tr><th>Source</th><th>Gain</th><th>Note</th></tr>
+      <tr><td>Shield suffix ("of the Solar Storm")</td><td>+1–3%</td><td>Best source. Competes with the all-resistance suffix.</td></tr>
+      <tr><td>Ruby jewel suffix ("of the Phoenix")</td><td>+1% each</td><td>Up to 3 (your jewel sockets). Swap in for this fight; Sapphires stay best for everyday damage.</td></tr>
+      <tr><td>Soul Core of Puhuarte, in gloves</td><td>+1%</td><td></td></tr>
+      <tr><td>Thane Myrk's Rune of Summer, in weapon</td><td>+2%</td><td>Only as a "Bonded" bonus — treat it as a maybe.</td></tr>
+    </table></div>
+    <p>Together: about <b>82%</b> instead of 75% — roughly 28% less fire damage taken. Guides recommend 80–85%. (The tree notable Unnatural Resilience is 22 points away — not worth it.)</p>
+    <ul>
+      <li><b>No charms</b> — the Shaman's Sacred Flow needs every charm slot empty. Ignite has to be handled by dodging and by your fire resistance.</li>
+      <li><b>Raging Spirits deal mostly fire damage</b> and Arbiter of Ash is a fire boss — expect them to hit for less here. Your Boars, Brutes and swarm carry this fight.</li>
+      <li><b>Health:</b> guides suggest 3,500–4,000+ effective health for the hits you can't avoid. The guide's finished build measures about 111,000 with capped resistances, Energy Shield gear and the shield. Your Boars have about 15,000 effective health each, so they hold the boss's attention instead of dying in the first slam.</li>
+    </ul>
+  
+=====
+arb-buttons
+Your buttons in this fight
+
+    <ol>
+      <li><b>Dodge-roll comes first.</b> When a mechanic starts, stop everything else.</li>
+      <li><b>W</b> — Pain Offering: keep it up. It's the one button worth pressing between mechanics.</li>
+      <li><b>Q</b> (Shattering Roar) and <b>right-click</b> (Vulnerability): only in safe windows — for example while he channels his Fire Beam.</li>
+      <li><b>E</b> — hold Flame Wall between mechanics to keep your Raging Spirits up.</li>
+      <li>Right after the phase-2 transition: refresh <b>W</b>, <b>Q</b> and <b>right-click</b>.</li>
+    </ol>
+    <div class="note">▸ <b>What resistance can and can't fix.</b> <b>Can't:</b> red-flash attacks, standing outside a Flame Seed ring, Hallways (fire winds) — all one-shots — and the physical part of sword hits. <b>Can:</b> fire projectiles, beams, burning ground, ignite, and the phase-2 Baiting Flame Seeds damage (guides measured about 3,500 at 85% maximum fire resistance — survivable for you).</div>
+  
+=====
+arb-p1
+Phase 1 — attacks and what to do
+
+    <div class="atk"><div><b class="n">Fire Beam</b><br><span class="tag tank">fire — reducible</span></div><div>He channels a straight beam. Walk sideways out of its line. While he channels, it's a safe moment for Q and right-click.</div></div>
+    <div class="atk"><div><b class="n">Fire projectiles</b><br><span class="tag tank">fire — reducible</span></div><div>Slow single fireballs. Sidestep them.</div></div>
+    <div class="atk"><div><b class="n">Bullet Hell orbs</b><br><span class="tag tank">fire — reducible</span></div><div>Two fire orbs spray small projectiles across the arena — several at once hurt badly. Move past or behind the orbs: the projectiles keep flying towards where you were.</div></div>
+    <div class="atk"><div><b class="n">Flame Seed</b><br><span class="tag kill">one-shot</span></div><div>A seed falls into a marked ring. <b>Walk into the ring</b> before it lands — everything outside explodes. He keeps attacking meanwhile, so stay calm and get inside.</div></div>
+    <div class="atk"><div><b class="n">Cascading Flame Seeds</b><br><span class="tag kill">one-shot</span></div><div>He dashes around dropping several rings that explode one after another. Go from ring to ring, moving right after each blast.</div></div>
+    <div class="atk"><div><b class="n">Hallways / Flaming Gales — the fire winds</b><br><span class="tag kill">one-shot</span></div><div>
+      He rises and fire blasts cover almost the whole arena, leaving one narrow safe lane. More resistance won't save you — only the lane does.
+      <ol>
+        <li><b>Listen for his voice line</b> — it now plays as Hallways begins. Treat it as "stop everything".</li>
+        <li><b>Look for the faint blue tint</b> — that marks the safe lane between the blasts.</li>
+        <li><b>Commit — don't hover at the edge.</b> Hesitating on the border is the classic death.</li>
+        <li><b>Stand at mid-range</b>, not at the arena's edge — near the middle, any lane is a short run away.</li>
+        <li><b>Keep your dodge-roll ready</b> — walk for routine dodging; the roll is your fastest way to a far lane.</li>
+        <li><b>Stand away from your army</b> — dozens of skeletons and explosions hide a faint tint.</li>
+        <li><b>Practise just this</b> on the quest version: unlimited revivals, ignore his health.</li>
+      </ol>
+    </div></div>
+  
+=====
+arb-p2
+Phase 2 — attacks and what to do
+
+    <div class="atk"><div><b class="n">The transition</b></div><div>At about 55% he becomes immune, goes to the centre and takes his sword — and heals to full. Don't waste buttons into the immunity; reposition to mid-range and refresh W, Q and right-click.</div></div>
+    <div class="atk"><div><b class="n">Sword slashes and combos</b><br><span class="tag phys">physical — not reduced by fire res</span></div><div>Keep moving around him and out of the sword's reach. Fire resistance does nothing for the physical part.</div></div>
+    <div class="atk"><div><b class="n">Sword Beam</b></div><div>He points the sword and fires a long beam. Get out of the line the sword points along first, then stay in a clear area.</div></div>
+    <div class="atk"><div><b class="n">Baiting Flame Seeds — the hardest attack</b><br><span class="tag tank">reducible with ~85% max fire res</span></div><div>He drops two rings right in front of him, fires his Sword Beam over the first and slams the second. <b>Stay just outside the first ring until the beam fires, then step in.</b> For the second, stand to the side of the ring so the slam's line misses you. With high maximum fire resistance and your Energy Shield you can survive it even when the timing beats you.</div></div>
+    <div class="atk"><div><b class="n">Chill and Blackflame Seeds</b></div><div>A white and a black orb appear. When he uses one (chilled or burning ground across the arena), <b>step on the other</b> to cancel it.</div></div>
+    <div class="atk"><div><b class="n">Pulsing Orb — ring of fire projectiles</b><br><span class="tag tank">fire — reducible</span></div><div>A ring of projectiles spreads outward; if one hits you <b>or a minion</b>, the whole ring explodes. <b>Move away from your army</b> and pass through a visible gap.</div></div>
+    <div class="atk"><div><b class="n">Diving Slam</b></div><div>He dives at a ring's safe spot. Wait for the dive to land, step into the safe area, then dodge away from the follow-up slash.</div></div>
+  

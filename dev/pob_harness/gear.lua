@@ -19,5 +19,6 @@ GEARS.LIFE2=A(it("Abyssal Cuirass","+250 to maximum Life\n110% increased Armour"
 local BIJ="Rarity: Unique\nBijouborne\nDouble Belt\nImplicits: 2\nHas 3 Charm Slot\n30% increased Charm Charges gained\n+100 to maximum Mana\n10% reduced Charm Effect Duration\n+25 to Dexterity\nHas +2 Charm Slots\n30% increased Charm Charges gained"
 GEARS.ES2B={} for k,v in pairs(GEARS.ES2) do GEARS.ES2B[k]=v end GEARS.ES2B["Belt"]=BIJ GEARS.ES2B["Weapon 2"]="Rarity: Rare\nT Shield\nSectarian Crest Shield\nQuality: 20\nItem Level: 80\n+70 to maximum Energy Shield\n100% increased Armour and Energy Shield\n27% increased Block chance"
 GEARS.ES2BR={} for k,v in pairs(GEARS.ES2B) do GEARS.ES2BR[k]=v end GEARS.ES2BR["Weapon 1"]=W..""
+for _,n in ipairs({"ESL2","LIFE2"}) do local g={} for k,v in pairs(GEARS[n]) do g[k]=v end g["Belt"]=GEARS.ES2B["Belt"] g["Weapon 2"]=GEARS.ES2B["Weapon 2"] GEARS[n.."B"]=g end
 GEAR=GEARS[PROFILE or "ES"]
 CUSTOM="+150% to all Elemental Resistances\n+150% to Chaos Resistance"

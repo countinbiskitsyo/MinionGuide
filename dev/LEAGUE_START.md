@@ -71,8 +71,10 @@ support, Spirit gem, ascendancy node and passive must win a fresh measurement.
   offering, mark, warcry, command, Spirit buff and meta/trigger gem against the army (`cand.lua`):
   army ×, EHP ×, Spirit cost converted to lost copies of the stackable minion.
 - PoB can't value many defensive buffs (conditional / dynamic). Name them and judge by their text.
-- Spam skill: cheapest mana per cast; check if a lower gem level is enough (Ember Fusillade at gem
-  level 5 = 6 mana vs 37 at 20).
+- Spam skill (spawns Raging Spirits): check each fire spell at the LOWEST gem level it can exist at (uncut tier N =
+  gem level N). Fire AREA spells summon 2 per cast with no target (Flame Wall, level 1, 10 mana); projectiles only on hit
+  (Ember Fusillade embers fly only after 1.3 s without casting — can't be held). Prefer a spell you can simply hold.
+- Check which item bases grant skills (Data/Bases/*.lua implicit): only 7 of 16 sceptres grant Skeletal Warrior.
 
 ## 6. Passive tree (measured, thorough)
 1. Score (treeswap4.lua):  ln(army DPS, with spare Spirit converted to extra minion copies and temporary-minion uptime)

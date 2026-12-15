@@ -835,3 +835,15 @@ progress.json, dev/HANDOFF.md, README.md, dev/pob_harness/* (fetched from GitHub
   RS Lich guides spam level-1 Flame Wall). The v3.15–3.18 table's "~1 per wall" was wrong.
 - final.lua: Flame Wall 1/0 1 replaces Ember Fusillade 5. report2 rsAlive = min(limit, 2*casts/s*duration) = 12 (12.6). Army 139,198.
   Mana 10/s vs 28 regen. Ember stays in the table as the runner-up (rhythm, ~11). Gem tick key changed to gem2:skill:Flame Wall.
+
+## v3.20 (2026-12-14) — full consistency pass
+- Read every line of all 5 build pages, boss pages, README and LEAGUE_START against the current build (tree G, shield, Bijouborne,
+  Flame Wall, 5 Boars + 2 Brutes).
+- Fixed: only 7 of 16 sceptre bases grant Skeletal Warrior (Rattling 1, Lupine 12, Ochre 21, Devouring 33, Devotional 45, Aromatic 54,
+  Hallowed 61; the others grant auras) — levelling note, Warrior card, new sceptre "0. Base" gear row. Flame Wall added to the levelling
+  notes and Flame Wall tooltip (desc.json); Arbiter tips "Ember" → Flame Wall; boss tips Boar EHP 18,000 → 15,000, Arbiter "your EHP
+  about 51,000" → 111,000; footer "two fixes, 12-11" → three fixes, 12-12.
+- Re-measured on tree G (ucmp3.out): shield 50,045 → 111,118 EHP (+122%, was "+68%"); Silks +30% EHP (was 32%); Prism Guardian −21% EHP
+  vs rare shield; Carrion Call half the EHP; bodies −15…−27%; Bones −24%. ES vs Life with shield+Bijouborne: ES 111,118 · ES+Life 68,689 ·
+  Life+Armour 40,779 (gear.lua ESL2B/LIFE2B).
+- LEAGUE_START: spam-skill rule (lowest gem level, area spells spawn 2 with no target, prefer holdable) + check item-base granted skills.

@@ -44,19 +44,23 @@ local FOC="Rarity: Rare\nT Focus\nTasalian Focus\nQuality: 20\nItem Level: 80\n+
 local SH="Rarity: Rare\nT Shield\nSectarian Crest Shield\nQuality: 20\nItem Level: 80\n+70 to maximum Energy Shield\n100% increased Armour and Energy Shield\n27% increased Block chance"
 local SH2=SH.."\n+2% to all Maximum Elemental Resistances"
 local VAR={
- {"OFFHAND rare ES focus",{["Weapon 2"]=FOC}},
- {"OFFHAND rare shield",{["Weapon 2"]=SH}},
- {"OFFHAND rare shield +2 max res",{["Weapon 2"]=SH2}},
+ {"OFFHAND none",{["Weapon 2"]=""}},
  {"OFFHAND Prism Guardian",{["Weapon 2"]="Prism Guardian"}},
  {"OFFHAND Carrion Call",{["Weapon 2"]="Carrion Call"}},
+ {"OFFHAND rare ES focus",{["Weapon 2"]=FOC}},
  {"BODY Silks of Veneration",{["Body Armour"]="Silks of Veneration"}},
  {"BODY Gloamgown",{["Body Armour"]="Gloamgown"}},
+ {"BODY Enfolding Dawn",{["Body Armour"]="Enfolding Dawn"}},
+ {"BODY Necromantle",{["Body Armour"]="Necromantle"}},
+ {"BODY Pariah's Embrace",{["Body Armour"]="Pariah's Embrace"}},
  {"BODY Sacrosanctum",{["Body Armour"]="Sacrosanctum"}},
  {"BOOTS Bones of Ullr",{["Boots"]="Bones of Ullr"}},
+ {"HELM Elevore",{["Helmet"]="Elevore"}},
+ {"HELM Alpha's Howl",{["Helmet"]="Alpha's Howl"}},
  {"AMULET Ligurium Talisman",{["Amulet"]="Ligurium Talisman"}},
- {"Prism + Silks",{["Weapon 2"]="Prism Guardian",["Body Armour"]="Silks of Veneration"}},
- {"rare shield + Silks",{["Weapon 2"]=SH,["Body Armour"]="Silks of Veneration"}},
- {"Prism + Silks + Ligurium",{["Weapon 2"]="Prism Guardian",["Body Armour"]="Silks of Veneration",["Amulet"]="Ligurium Talisman"}},
- {"rare 3-slot belt",{["Belt"]="Rarity: Rare\nT Belt\nPlate Belt\nItem Level: 80\nHas 3 Charm Slots\n+20 to Strength"}},
+ {"SCEPTRE The Dark Defiler",{["Weapon 1"]="The Dark Defiler"}},
+ {"SCEPTRE Font of Power",{["Weapon 1"]="Font of Power"}},
+ {"SCEPTRE Sylvan's Effigy",{["Weapon 1"]="Sylvan's Effigy"}},
+ {"BELT rare 3-slot",{["Belt"]="Rarity: Rare\nT Belt\nPlate Belt\nItem Level: 80\nHas 3 Charm Slots\n+20 to Strength"}},
 }
 for _,c in ipairs(VAR) do try(c[1],c[2]) end

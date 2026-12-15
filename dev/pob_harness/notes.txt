@@ -1,4 +1,4 @@
-MinionGuide v3.19 (guide and PoB code share one version number) - Druid / Shaman mass summoner (PoE2 1.0)
+MinionGuide v3.20 (guide and PoB code share one version number) - Druid / Shaman mass summoner (PoE2 1.0)
 Measured in PoB-PoE2 dev (2026-12-12, 868135a) with three local 1.0 fixes:
  1) Muster counts Undead kinds (PoB still uses the old stat).
  2) Spectre hidden damage scaling applies to attacks only (1.0 bugfix) - PoB overstates spell spectres ~3x.

@@ -94,7 +94,7 @@ out.append('''<div class="bpage" id="b-how" data-nav="How to boss" style="--c:va
 <li><b>Open:</b> Q (Shattering Roar) + W (Pain Offering), then right-click Vulnerability on the boss. <b>Hold E</b> (Flame Wall) between mechanics to keep 12 Raging Spirits up — start before the boss is targetable.</li>
 <li><b>Red flash + sound = dodge.</b> No amount of Energy Shield or resistance survives those.</li>
 <li><b>Phase transitions:</b> bosses go immune between phases. Don't spend W/Q/right-click into immunity — refresh them right after.</li>
-<li><b>Let the Boars and Brutes stand in front</b> (Boars about 18,000 effective HP each). Stay at mid-range behind them; Raging Spirits and swarm can't be targeted.</li>
+<li><b>Let the Boars and Brutes stand in front</b> (Boars about 15,000 effective HP each). Stay at mid-range behind them; Raging Spirits and swarm can't be targeted.</li>
 <li><b>Energy Shield recharges</b> when you stop taking damage for a moment — step out of the fight briefly instead of trading hits.</li>
 <li><b>Resistances capped</b> (75%) before Act 4 bosses; fire and lightning matter most from Act 5 on.</li>
 <li><b>No charms</b> — Sacred Flow needs every charm slot empty (each empty slot = Spirit).</li>
