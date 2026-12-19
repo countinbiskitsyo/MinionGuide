@@ -224,14 +224,14 @@
     "Tier 3 support: cut it from an Uncut Support Gem of level 3 or higher, which start dropping in zones of area level 33+. Supports have no character level requirement."
    ],
    [
-    "Master's Will",
+    "Bidding II",
     "int",
     null,
     null,
     null,
-    "Command cooldowns 80% faster — Gas Arrow every 2.2 s instead of 4, Explosive Demise every 1.7 s. Gem tier 5: cut it from an Uncut Support Gem of level 5+. Until then: Bidding II (or I).",
-    "Uncut 5 · zone 55+",
-    "Tier 5 support: cut it from an Uncut Support Gem of level 5 or higher, which start dropping in zones of area level 55+. Supports have no character level requirement."
+    "More damage on every command — the gas explosion hits 30% harder. Your mana, not the cooldown, decides how often you can afford the combo, so more damage per press beats Master's Will (faster cooldown, same cost): +30% damage per mana. Gem tier 4: cut it from an Uncut Support Gem of level 4+. Until then: Bidding I.",
+    "Uncut 4 · zone 45+",
+    "Tier 4 support: cut it from an Uncut Support Gem of level 4 or higher, which start dropping in zones of area level 45+. Supports have no character level requirement."
    ],
    [
     "Fire Penetration II",
@@ -254,7 +254,7 @@
     "Tier 1 support: cut it from an Uncut Support Gem of level 1 or higher, which start dropping in zones of area level 1+. Supports have no character level requirement."
    ]
   ],
-  "note": "2,721 DPS each with their arrows, 10,885 for all 4 (26 Spirit each), and a Muster kind. Their real job is the command: Gas Arrow — each Sniper drops a poison gas cloud. In 1.0 a cloud explodes only when a Detonator hits it (Flame Wall and ignited enemies no longer do): your Arsonist's Explosive Demise. Each cloud explodes for 630% attack damage, all fire: 18,609 to everything in it. 4 clouds every 2.2 s = 33,171 damage per second. Fire supports on purpose: never Pure Brutality here — it makes the Sniper deal no elemental damage, so the explosion would do 0. Gem quality adds up to 50% more fire damage on the command (PoB doesn't count it — worth a Gemcutter's Prism).",
+  "note": "2,721 DPS each with their arrows, 10,885 for all 4 (26 Spirit each), and a Muster kind. Their real job is the command: Gas Arrow — each Sniper drops a poison gas cloud. In 1.0 a cloud explodes only when a Detonator hits it (Flame Wall and ignited enemies no longer do): your Arsonist's Explosive Demise. Each cloud explodes for 630% attack damage, all fire: 24,134 to everything in it. 4 clouds per combo = 96,535 damage; at most one combo every 3.1 s, and in practice as often as your mana allows (Gas Arrow costs ~124 mana). Fire supports on purpose: never Pure Brutality here — it makes the Sniper deal no elemental damage, so the explosion would do 0. Gem quality adds up to 50% more fire damage on the command (PoB doesn't count it — worth a Gemcutter's Prism).",
   "lv": "Uncut 1 · zone 1+ · char 1",
   "lvtip": "Tier 1 skill gem: cut it from an Uncut Skill Gem of level 1 or higher. Those start dropping in zones of area level 1+. Equipping it needs character level 1."
  },
@@ -296,14 +296,14 @@
     "Tier 5 support: cut it from an Uncut Support Gem of level 5 or higher, which start dropping in zones of area level 55+. Supports have no character level requirement."
    ],
    [
-    "Master's Will",
+    "Bidding II",
     "int",
     null,
     null,
     null,
-    "Command cooldowns 80% faster — Gas Arrow every 2.2 s instead of 4, Explosive Demise every 1.7 s. Gem tier 5: cut it from an Uncut Support Gem of level 5+. Until then: Bidding II (or I).",
-    "Uncut 5 · zone 55+",
-    "Tier 5 support: cut it from an Uncut Support Gem of level 5 or higher, which start dropping in zones of area level 55+. Supports have no character level requirement."
+    "More damage on every command — the gas explosion hits 30% harder. Your mana, not the cooldown, decides how often you can afford the combo, so more damage per press beats Master's Will (faster cooldown, same cost): +30% damage per mana. Gem tier 4: cut it from an Uncut Support Gem of level 4+. Until then: Bidding I.",
+    "Uncut 4 · zone 45+",
+    "Tier 4 support: cut it from an Uncut Support Gem of level 4 or higher, which start dropping in zones of area level 45+. Supports have no character level requirement."
    ],
    [
     "Fire Attunement",
@@ -316,7 +316,7 @@
     "Tier 1 support: cut it from an Uncut Support Gem of level 1 or higher, which start dropping in zones of area level 1+. Supports have no character level requirement."
    ]
   ],
-  "note": "The detonator. Its command, Explosive Demise, blows up one of your minions — your Skeletal Warrior, because Sacrificial Lamb II makes it the target — and since 1.0 that exploding minion counts as a Detonator: every gas cloud within 2.4 m explodes. The blast itself hits for 5,376 (2,396/s at one per Gas Arrow). Its bombs add 2,521 DPS and it is a sixth Muster kind. 34 Spirit. Gem tier 3.",
+  "note": "The detonator. Its command, Explosive Demise, blows up one of your minions — your Skeletal Warrior, because Sacrificial Lamb II makes it the target — and since 1.0 that exploding minion counts as a Detonator: every gas cloud within 2.4 m explodes. The blast itself hits for 6,973 (~114 mana a press). Its bombs add 2,521 DPS and it is a sixth Muster kind. 34 Spirit. Gem tier 3.",
   "lv": "Uncut 3 · zone 7+ · char 6",
   "lvtip": "Tier 3 skill gem: cut it from an Uncut Skill Gem of level 3 or higher. Those start dropping in zones of area level 7+. Equipping it needs character level 6."
  },

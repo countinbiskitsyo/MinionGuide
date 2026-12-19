@@ -130,3 +130,4 @@ support, Spirit gem, ascendancy node and passive must win a fresh measurement.
   `add_levels.py`; `build_index.py`. Check the page in headless Chrome (no JS errors), re-import the
   PoB code and compare numbers. Update HANDOFF (START HERE + history) and README. Zip and deliver.
 - Tell Adam plainly what was NOT measured and what to check in game.
+- Command skills cost mana and PoB ignores it: read the costs off the in-game tooltip (or Data/Skills levels) and budget mana per second for the whole boss rotation (curses + spam skill + commands) against regen before valuing a combo or cooldown supports.

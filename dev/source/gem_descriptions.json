@@ -29,5 +29,6 @@
  "Skeletal Arsonist": "Activate to summon bomb-throwing, Reviving Skeletal Arsonists that can detonate other Minions on Command.",
  "Master's Will": "Supports Minion Skills. Supported Minions have significantly increased Cooldown Recovery Rate with Command Skills.",
  "Fire Penetration II": "Supports any Skill that Hits, making those Hits ignore the target's Fire resistance.",
- "Sacrificial Lamb II": "Supports Skills which create Minions, causing your Skills which can target Minions to prioritise targeting Minions from the Supported Skill before your other Minions where possible, as well as causing them to always be considered Detonatable."
+ "Sacrificial Lamb II": "Supports Skills which create Minions, causing your Skills which can target Minions to prioritise targeting Minions from the Supported Skill before your other Minions where possible, as well as causing them to always be considered Detonatable.",
+ "Bidding II": "Supports Minion Skills. Supported Minions deal more damage and have increased Cooldown Recovery Rate with Command Skills."
 }

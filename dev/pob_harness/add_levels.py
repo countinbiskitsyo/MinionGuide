@@ -3,7 +3,7 @@ H=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','source')
 SKD={"Raging Spirits":4,"Ember Fusillade":5,"Flame Wall":1,"Skeletal Brute":13,"Ravenous Swarm":4,"Skeletal Sniper":1,"Skeletal Cleric":13,"Pain Offering":5,"Vulnerability":7,"Summon Spectre":7,"Skeletal Arsonist":3}
 CHAR={1:1,2:3,3:6,4:10,5:14,6:18,7:22,8:26,9:31,10:36,11:41,12:46,13:52}
 SAREA={1:1,2:4,3:7,4:11,5:15,6:19,7:23,8:27,9:32,10:37,11:42,12:47,13:53}
-TIER={"Master's Will":5,"Fire Penetration II":5,"Sacrificial Lamb II":3,"Muster":3,"Feeding Frenzy II":4,"Concentrated Area":1,"Controlled Destruction":1,"Chaos Attunement":3,"Elemental Penetration":2,"Fire Attunement":1,"Rapid Attacks II":4,"Pure Brutality":5,"Heavy Swing":4,"Heft":5,"Elemental Army":1,"Minion Mastery":5,"Lightning Attunement":1,"Elemental Armament II":2,"Hulking Minions":4}
+TIER={"Bidding II":4,"Master's Will":5,"Fire Penetration II":5,"Sacrificial Lamb II":3,"Muster":3,"Feeding Frenzy II":4,"Concentrated Area":1,"Controlled Destruction":1,"Chaos Attunement":3,"Elemental Penetration":2,"Fire Attunement":1,"Rapid Attacks II":4,"Pure Brutality":5,"Heavy Swing":4,"Heft":5,"Elemental Army":1,"Minion Mastery":5,"Lightning Attunement":1,"Elemental Armament II":2,"Hulking Minions":4}
 UAREA={1:1,2:16,3:33,4:45,5:55}
 p=os.path.join(H,'gems.json');g=json.load(open(p))
 for x in g:

@@ -6,7 +6,7 @@
 **Session start:** `git clone https://github.com/countinbiskitsyo/MinionGuide`, read this file, rebuild with `python3 dev/source/build_index.py`.
 Ask which version the site shows before assuming earlier zips were uploaded.
 
-**Current versions:** Guide **v3.24** (see the v3.21/v3.22 sections at the end) (PoE2 1.0, Druid / Shaman; the Boss guide is now a TAB inside index.html) · PoB code = same number (v3.24; separate PoB numbering dropped).
+**Current versions:** Guide **v3.25** (see the v3.21/v3.22 sections at the end) (PoE2 1.0, Druid / Shaman; the Boss guide is now a TAB inside index.html) · PoB code = same number (v3.25; separate PoB numbering dropped).
 
 **NEW LEAGUE / NEW PATCH:** follow `dev/LEAGUE_START.md` step by step (full re-evaluation: class, army, supports, buttons, tree incl.
 minion survival and notables PoB can't measure). Adam's page has a **New league kit ⤓** button (page footer, next to Clear all ticks) that
@@ -911,3 +911,17 @@ progress.json, dev/HANDOFF.md, README.md, dev/pob_harness/* (fetched from GitHub
 - final.lua now takes SNSUP, WSUPS, RSSUP, ARSN, ARSUP; report2 writes R.gas {hit, cd, cycle, dps, demiseHit, demiseDps} and
   R.btn.Combo. Guide: Arsonist card (gem10), Warrior Sac Lamb II, Sniper/RS supports, 6-key rotation, combo note, boss tip,
   levelling, budget, tree/asc notes, shopping list maps. LEAGUE_START lesson added.
+
+## v3.25 (2026-12-18) — mana: the combo is a burst; Bidding II replaces Master's Will
+- In game (gem level 7): Command Gas Arrow 20 mana, Explosive Demise 19 — matches PoB data tables (other.lua; Sniper 20 @7, 103 @22;
+  Arsonist 95 @22). PoB does NOT apply/show command costs. Fire Penetration II has manaMultiplier 20 -> ~124 + ~114 = ~238 per combo.
+- Boss rotation without combo already needs ~46 mana/s (Flame Wall 10, Pain Offering 122/7.6 s, Vulnerability 178/9 s) vs 28.3
+  regen (787 pool, Mind Over Matter drains more). 70% inc. mana regen = +11.1/s (regen.lua). ~+111% inc. regen covers the base rotation.
+- Efficiency I/II can't support Spirit-reserving skills (minion gems) -> no cost reduction for commands.
+- bidv.lua: Master's Will -> Bidding II on Sniper+Arsonist: per combo 79,813 -> 103,508 (+30%), cycle 2.24 -> 3.10 s; unlimited-mana
+  DPS only -6%. Mana-limited, Bidding II wins at any surplus below ~76 mana/s. Arsonist Fire Pen II -> Concentrated Area saves 19 mana
+  but net ~+0.3% — not changed. Army choice unchanged: minions alone 137,712 >= best no-combo mix 137,509.
+- Guide: combo note rewritten as a burst (damage/mana per combo), new "Mana budget on bosses" note, Flame Wall mana note, rotation
+  priority (W > Vulnerability > combo), first-hours check, gear (mana regen on rings #2, amulet #4, sceptre #3 as DAMAGE; mana
+  flask required), stat priority manareg row = 1.020 (combo value of +6.4 mana/s), army table shows per-combo damage, boss tip.
+  ENV46 = ENV45 with Bidding II. notes.txt has the mana paragraph.

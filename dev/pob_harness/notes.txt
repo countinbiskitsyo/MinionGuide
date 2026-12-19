@@ -1,4 +1,4 @@
-MinionGuide v3.24 (guide and PoB code share one version number) - Druid / Shaman mass summoner (PoE2 1.0)
+MinionGuide v3.25 (guide and PoB code share one version number) - Druid / Shaman mass summoner (PoE2 1.0)
 Measured in PoB-PoE2 dev (2026-12-12, 868135a) with three local 1.0 fixes:
  1) Muster counts Undead kinds (PoB still uses the old stat).
  2) Spectre hidden damage scaling applies to attacks only (1.0 bugfix) - PoB overstates spell spectres ~3x.
@@ -12,6 +12,9 @@ Skeletal Warrior (granted by the sceptre - Sacrificial Lamb II makes it the mini
 Keys (6): E hold Flame Wall (gem level 1: 2 Raging Spirits per cast) - W Pain Offering - Q Shattering Roar - Right-click Vulnerability
 - combo: Gas Arrow (Snipers) then Explosive Demise (Arsonist). In 1.0 gas clouds explode ONLY when a Detonator hits them (not Flame Wall/ignite);
 the exploding Warrior counts as a Detonator. Explosions are not in PoB's DPS (local patch: gasexp.lua).
+Mana: the commands cost mana (Gas Arrow ~124, Explosive Demise ~114 at gem level 22 with Fire Penetration II; PoB doesn't show command costs).
+Bossing (Flame Wall + Pain Offering + Vulnerability) already needs ~46 mana/s vs 28 regen - the combo is a burst limited by mana:
+Bidding II (more damage per combo) beats Master's Will (faster combos you can't pay for). Get % increased Mana Regeneration on rings/amulet/sceptre and use a mana flask.
 Ascendancy: Sacred Flow > Reactive Growth > Avatar of Evolution > Turning of the Seasons. Keep charm slots EMPTY.
 Attribute nodes: first 15 Int, rest Str.
 Tree dropdown: 4 levelling checkpoints + final.
