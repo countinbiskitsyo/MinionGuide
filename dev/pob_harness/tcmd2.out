@@ -1,0 +1,29 @@
+BASE score=36.4992 army=137712 expl=35567 (hit 18609 cd 2.24) tot=173279 ehp=111118 spirit 514/520
+ADD At your Command (35560)              pts=4 dScore=+0.0575 perPt=+0.0144 army=144799 expl=38727 hit=20262 cd=2.24 ehp=111118
+ADD Command Skill Damage (32847)         pts=4 dScore=+0.0697 perPt=+0.0174 army=144799 expl=40984 hit=21443 cd=2.24 ehp=111118
+ADD Command Skill Damage (25927)         pts=3 dScore=+0.0599 perPt=+0.0200 army=144799 expl=39178 hit=20498 cd=2.24 ehp=111118
+ADD Command Skill Damage (41511)         pts=3 dScore=+0.0575 perPt=+0.0192 army=144799 expl=38727 hit=20262 cd=2.24 ehp=111118
+ADD Command Skill Cooldown (6077)        pts=3 dScore=+0.0733 perPt=+0.0244 army=144799 expl=41661 hit=19554 cd=2.01 ehp=111118
+ADD Command Skill Cooldown (35645)       pts=4 dScore=+0.0931 perPt=+0.0233 army=144799 expl=45381 hit=19554 cd=1.85 ehp=111118
+ADD Minion Damage and Command Speed (4345) pts=1 dScore=+0.0247 perPt=+0.0247 army=139834 expl=37776 hit=18893 cd=2.15 ehp=111118
+ADD Minion Damage and Command Speed (14598) pts=2 dScore=+0.0500 perPt=+0.0250 army=141963 expl=40198 hit=19176 cd=2.05 ehp=111118
+ADD Minion Damage and Command Speed (50837) pts=3 dScore=+0.0721 perPt=+0.0240 army=144089 expl=42151 hit=19459 cd=1.98 ehp=111118
+ADD Minion Damage and Command Skill Cooldown (43979) pts=4 dScore=+0.0945 perPt=+0.0236 army=146217 expl=44240 hit=19743 cd=1.91 ehp=111118
+ADD Endless Dance (62210)                pts=3 dScore=+0.0000 perPt=+0.0000 army=137712 expl=35567 hit=18609 cd=2.24 ehp=111118
+ADD Hidden Hand (14258)                  pts=5 dScore=+0.0035 perPt=+0.0007 army=137712 expl=35567 hit=18609 cd=2.24 ehp=111285
+ADD Friend to Many (64139)               pts=0 dScore=+0.0000 perPt=+0.0000 army=137712 expl=35567 hit=18609 cd=2.24 ehp=111118
+ADD Mentorship (39857)                   pts=0 dScore=+0.0000 perPt=+0.0000 army=137712 expl=35567 hit=18609 cd=2.24 ehp=111118
+ADD Replenishing Horde (21251)           pts=0 dScore=+0.0000 perPt=+0.0000 army=137712 expl=35567 hit=18609 cd=2.24 ehp=111118
+DEL Dead can Dance                       pts=1 dScore=-0.0586 perPt=-0.0586 army=137712 expl=35567 ehp=111118
+DEL Living Death                         pts=1 dScore=-0.0754 perPt=-0.0754 army=137712 expl=35567 ehp=111118
+DEL Silent Guardian                      pts=1 dScore=-0.0661 perPt=-0.0661 army=137712 expl=35567 ehp=111118
+DEL Necrotised Flesh                     pts=1 dScore=-0.0936 perPt=-0.0936 army=137712 expl=35567 ehp=111118
+DEL Holy Protector                       pts=1 dScore=-0.1432 perPt=-0.1432 army=137712 expl=35567 ehp=104714
+DEL Relentless Fallen                    pts=1 dScore=-0.0426 perPt=-0.0426 army=130489 expl=35567 ehp=111118
+DEL Expendable Army                      pts=2 dScore=-0.0924 perPt=-0.0462 army=123866 expl=34122 ehp=111118
+DEL Illuminated Crown                    pts=1 dScore=-0.0378 perPt=-0.0378 army=137712 expl=35567 ehp=109350
+DEL Natural Essence                      pts=2 dScore=-0.0983 perPt=-0.0491 army=137712 expl=35567 ehp=105847
+DEL Pure Energy                          pts=3 dScore=-0.1680 perPt=-0.0560 army=137365 expl=35567 ehp=103276
+DEL Dampening Shield                     pts=5 dScore=-0.2423 perPt=-0.0485 army=137365 expl=35567 ehp=100091
+DEL Iron Slippers                        pts=1 dScore=-0.2126 perPt=-0.2126 army=137712 expl=35567 ehp=96437
+DEL Bastion of the Forest                pts=3 dScore=-0.1249 perPt=-0.0416 army=137365 expl=35567 ehp=103951

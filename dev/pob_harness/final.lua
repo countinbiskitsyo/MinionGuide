@@ -14,10 +14,11 @@ groups={}
 local function add(label,txt) local g,i=paste("Label: "..label.."\n"..txt) groups[label]={g,i} return g,i end
 local g,i=spectreGroup(SPECLABEL or "Zealous Excavator",EXC,EXCSK or 1,EXCSUP,EXCN or 1) groups["Zealous Excavator"]={g,i}
 add("Skeletal Cleric","Skeletal Cleric 20/0 1\nElemental Army 1/0 1\nMinion Mastery 1/0 1")
-add("Skeletal Sniper","Skeletal Sniper 20/0 1\nFeeding Frenzy II 1/0 1\nMuster 1/0 1\nPure Brutality 1/0 1\nHeft 1/0 1\nRapid Attacks II 1/0 1")
-local WSUP=paste("Label: WSUP\nMuster 1/0 1\nFeeding Frenzy II 1/0 1\nHulking Minions 1/0 1\nPure Brutality 1/0 1\nHeavy Swing 1/0 1")
+local sng=add("Skeletal Sniper","Skeletal Sniper 20/0 1\n"..(SNSUP or "Feeding Frenzy II 1/0 1\nMuster 1/0 1\nFire Attunement 1/0 1\nElemental Armament II 1/0 1\nElemental Penetration 1/0 1")) sng.gemList[1].count=SNIPERN or 1 B.skillsTab:ProcessSocketGroup(sng)
+local WSUP=paste("Label: WSUP\n"..(WSUPS or "Muster 1/0 1\nFeeding Frenzy II 1/0 1\nHulking Minions 1/0 1\nPure Brutality 1/0 1\nHeavy Swing 1/0 1"))
+if (ARSN or 0)>0 then local ag=add("Skeletal Arsonist","Skeletal Arsonist 20/0 1\n"..(ARSUP or "Commandment 1/0 1\nMuster 1/0 1\nFeeding Frenzy II 1/0 1")) ag.gemList[1].count=ARSN B.skillsTab:ProcessSocketGroup(ag) end
 add("Ravenous Swarm","Ravenous Swarm 20/0 1\nFeeding Frenzy II 1/0 1\nConcentrated Area 1/0 1\nHeavy Swing 1/0 1\nHeft 1/0 1\nMinion Mastery 1/0 1")
-add("Raging Spirits","Raging Spirits 20/0 1\nFeeding Frenzy II 1/0 1\nMuster 1/0 1\nElemental Penetration 1/0 1\nFire Attunement 1/0 1\nElemental Armament II 1/0 1")
+add("Raging Spirits","Raging Spirits 20/0 1\n"..(RSSUP or "Feeding Frenzy II 1/0 1\nMuster 1/0 1\nElemental Penetration 1/0 1\nFire Attunement 1/0 1\nElemental Armament II 1/0 1"))
 local bg=add("Skeletal Brute","Skeletal Brute 20/0 1\nFeeding Frenzy II 1/0 1\nPure Brutality 1/0 1\nMuster 1/0 1\nHeavy Swing 1/0 1\nHeft 1/0 1") bg.gemList[1].count=BRUTEN or 6 B.skillsTab:ProcessSocketGroup(bg)
 add("Flame Wall","Flame Wall 1/0 1")
 add("Pain Offering","Pain Offering 20/0 1")

@@ -12,7 +12,7 @@ Tick off every skill gem, support gem, ascendancy point, spectre and passive-tre
 
 The Build guide has five pages. Long pages start with a row of jump links to their parts.
 
-1. **Gems** — everything you socket, on one page: (1) what you press — the 4 buttons; (2) your army — summary table plus every minion gem and its supports as tick-off chips; (3) levelling the army and the spectre to bind in each act; (4) which fire spell to hold on E. Diamond colour shows the gem type; measured gains sit inside each chip.
+1. **Gems** — everything you socket, on one page: (1) what you press — the 4 buttons plus the combo (Gas Arrow, then Explosive Demise); (2) your army — summary table plus every minion gem and its supports as tick-off chips; (3) levelling the army and the spectre to bind in each act; (4) which fire spell to hold on E; (5) the shopping list — every gem to cut, alphabetical, with a Print button for a one-page checklist. Diamond colour shows the gem type; measured gains sit inside each chip.
 2. **Ascendancy** — the four Shaman nodes in the order the path allows.
 3. **Passive tree** — all 123 points in 24 phases, allocated top to bottom, plus the checkpoint table ("Am I on track?").
 4. **Gear & stats** — (1) upgrade order and which uniques to buy; (2) every slot with its stats in priority order; (3) every stat ranked, with plain-words explanations, a step-by-step item comparison and a glossary.

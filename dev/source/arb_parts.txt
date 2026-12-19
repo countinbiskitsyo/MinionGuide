@@ -23,7 +23,7 @@ Before you go
     <p>Together: about <b>82%</b> instead of 75% — roughly 28% less fire damage taken. Guides recommend 80–85%. (The tree notable Unnatural Resilience is 22 points away — not worth it.)</p>
     <ul>
       <li><b>No charms</b> — the Shaman's Sacred Flow needs every charm slot empty. Ignite has to be handled by dodging and by your fire resistance.</li>
-      <li><b>Raging Spirits deal mostly fire damage</b> and Arbiter of Ash is a fire boss — expect them to hit for less here. Your Boars, Brutes and swarm carry this fight.</li>
+      <li><b>Raging Spirits deal mostly fire damage</b> and Arbiter of Ash is a fire boss — expect them to hit for less here. Your Boars, Brute and swarm carry this fight (Gas Arrow explosions are fire too).</li>
       <li><b>Health:</b> guides suggest 3,500–4,000+ effective health for the hits you can't avoid. The guide's finished build measures about 111,000 with capped resistances, Energy Shield gear and the shield. Your Boars have about 15,000 effective health each, so they hold the boss's attention instead of dying in the first slam.</li>
     </ul>
   

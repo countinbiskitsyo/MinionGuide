@@ -1,7 +1,7 @@
 import re,html,os
 H=os.path.dirname(os.path.abspath(__file__))
-PF='resists both your Boars\' and Brutes\' physical and your Raging Spirits\' fire — a longer fight; keep W (Pain Offering) and right-click (Vulnerability) up.'
-FR='resists fire — your Raging Spirits hit for less; Boars, Brutes and swarm carry it.'
+PF='resists both your Boars\' and Brute\'s physical and your fire (Raging Spirits, Gas Arrow explosions) — a longer fight; keep W (Pain Offering) and right-click (Vulnerability) up.'
+FR='resists fire — your Raging Spirits and Gas Arrow explosions hit for less; Boars, Brute and swarm carry it.'
 B=[
 # act, area, lvl, name, kind, damage, tips, build-note
 (1,'The Riverbank',1,'The Bloated Miller','req','Physical',['Slow slams — walk out of the swing.','A warm-up fight: let your first minions tank.'],''),
@@ -57,7 +57,7 @@ B=[
 (5,'The Cisterns',55,'The Vermin Lord','req','Physical, Chaos',['Fight from its side — swipes don\'t reach there.','Rolling slam can\'t be parried — get out of its path.','Never stand in front of its face (vomit).'],''),
 (5,'Plaza of Patrons',55,'The Profane Colossus','opt','Physical, Chaos',['45% cold resistance, takes extra fire damage.','Statues join: arrow rings and spear cascades — keep moving.','Spreading goop pools: move to clean ground.'],'Takes extra fire damage — your Raging Spirits shine here.'),
 (5,'The Grand Arena',56,'Thrax, Cyclops of Trarthus','opt','Physical, Fire',['Ball spin: leave the circle until it ends.','Hulk smash (arms raised) can\'t be parried — stay away.','Second half: burning ball and fire on the ground.'],''),
-(5,'Eternal Pantheon',56,'Phanos, Last Disciple of Auria','opt','Fire, Physical, Chaos',['Fire beam — step out of its line.','Giga slam can\'t be parried — leave the area.','Divine, chaos and exalt beams: keep moving.'],'90% fire resistance — your Raging Spirits barely hurt him. Boars, Brutes and swarm do it; consider skipping (optional).'),
+(5,'Eternal Pantheon',56,'Phanos, Last Disciple of Auria','opt','Fire, Physical, Chaos',['Fire beam — step out of its line.','Giga slam can\'t be parried — leave the area.','Divine, chaos and exalt beams: keep moving.'],'90% fire resistance — your Raging Spirits and Gas Arrow barely hurt him. Boars, Brute and swarm do it; consider skipping (optional).'),
 (5,'The Hallowed Tombs',56,'Caelus, Blighted Knight','opt','Fire, Lightning, Physical',['Move off the fire after each sword slam.','Tracking and summoned swords — don\'t stand between him and his blades when he recalls them.','Watch for his clone\'s cleave.'],''),
 (5,'Blighted Crypt',58,'Heart of the Blight','opt','Mixed',['A defence event, not a single boss: fight with your back to a wall.','Kill the small monsters first, then the Blighted Revulsion.'],'Perfect for an army — swarms and Raging Spirits clear the waves.'),
 (5,'Den of Pleasure',59,'Armando, the Showman','opt','Fire',['Smoke puffs, radial smoke and a big cloud — leave before they burst.','Keep moving out of the spotlight; find the real Armando among his smoke clones.'],'Resists fire (45%). '+FR),
@@ -91,10 +91,10 @@ def boss(name,area,lvl,kind,dmg,tips,note):
 out=[]
 out.append('''<div class="bpage" id="b-how" data-nav="How to boss" style="--c:var(--c8)"><p class="bact">How to fight bosses with this build</p><div class="ref">
 <ul><li><b>You survive, the army kills.</b> Every boss below is won by staying alive — your minions keep hitting whether you attack or not.</li>
-<li><b>Open:</b> Q (Shattering Roar) + W (Pain Offering), then right-click Vulnerability on the boss. <b>Hold E</b> (Flame Wall) between mechanics to keep 12 Raging Spirits up — start before the boss is targetable.</li>
+<li><b>Open:</b> Q (Shattering Roar) + W (Pain Offering), then right-click Vulnerability on the boss. <b>Hold E</b> (Flame Wall) between mechanics to keep 12 Raging Spirits up — start before the boss is targetable. <b>Combo:</b> Gas Arrow under the boss, then Explosive Demise — the Arsonist blows up your Warrior inside the clouds and they explode (about +26%).</li>
 <li><b>Red flash + sound = dodge.</b> No amount of Energy Shield or resistance survives those.</li>
 <li><b>Phase transitions:</b> bosses go immune between phases. Don't spend W/Q/right-click into immunity — refresh them right after.</li>
-<li><b>Let the Boars and Brutes stand in front</b> (Boars about 15,000 effective HP each). Stay at mid-range behind them; Raging Spirits and swarm can't be targeted.</li>
+<li><b>Let the Boars and the Brute stand in front</b> (Boars about 15,000 effective HP each). Stay at mid-range behind them; Raging Spirits and swarm can't be targeted.</li>
 <li><b>Energy Shield recharges</b> when you stop taking damage for a moment — step out of the fight briefly instead of trading hits.</li>
 <li><b>Resistances capped</b> (75%) before Act 4 bosses; fire and lightning matter most from Act 5 on.</li>
 <li><b>No charms</b> — Sacred Flow needs every charm slot empty (each empty slot = Spirit).</li>

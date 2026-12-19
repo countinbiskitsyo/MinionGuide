@@ -12,7 +12,8 @@ support, Spirit gem, ascendancy node and passive must win a fresh measurement.
   **minion survival close behind** (minions resummon, but if they all die his DPS is zero), then army size, DPS and Spirit. Resistances are always capped (elemental 75%, chaos as high as gear allows).
 - The most efficient MASS summoner: as many minions as possible, lots of Spirit, good survivability
   for himself AND his minions. Not tied to a class or ascendancy.
-- **At most 4 buttons** he has to press (dodge roll not counted). Prefer passive/automatic effects
+- **At most 4 buttons** he has to press (dodge roll not counted). Exception he chose in v3.22: the Skeletal Snipers'
+  Gas Arrow + Arsonist Explosive Demise as keys 5 and 6 (v3.24 combo) — ask again each league. Prefer passive/automatic effects
   (Spirit gems, auras, triggered skills) over buttons. A corpse-free spam skill is welcome.
 - No uniques required (list them only as optional upgrades).
 - Delivery rules: every delivery bumps the version; one zip `MinionBuildGuide_v<major>_<minor>.zip`
@@ -75,6 +76,13 @@ support, Spirit gem, ascendancy node and passive must win a fresh measurement.
   gem level N). Fire AREA spells summon 2 per cast with no target (Flame Wall, level 1, 10 mana); projectiles only on hit
   (Ember Fusillade embers fly only after 1.3 s without casting — can't be held). Prefer a spell you can simply hold.
 - Check which item bases grant skills (Data/Bases/*.lua implicit): only 7 of 16 sceptres grant Skeletal Warrior.
+- Minion COMMAND skills count too: measure each command's stat sets (Impact / Cloud / Explosion). PoB 868135a returned 0 for
+  Gas Arrow's Explosion set — gasexp.lua patches it (baseMultiplier 6.3 + 100% phys→fire on the first stat set).
+- Check HOW combos trigger in the current patch before building on them: 1.0 removed "clouds detonate on ignited enemies"
+  (only Detonator skills now). v3.21–v3.23 wrongly assumed Flame Wall set them off; the user's in-game test settled it.
+  Read the skill description in PoB's own data (Data/Skills) and the patch notes, not pre-patch guides.
+- Read every support's full stat list against the damage type of ALL the minion's skills: Pure Brutality is
+  "deal_no_elemental_damage" — on the Sniper it zeroed the fire explosion (v3.20 had it; fixed in v3.21).
 
 ## 6. Passive tree (measured, thorough)
 1. Score (treeswap4.lua):  ln(army DPS, with spare Spirit converted to extra minion copies and temporary-minion uptime)

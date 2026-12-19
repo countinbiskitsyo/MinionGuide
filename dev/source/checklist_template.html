@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>MinionGuide — Minion Army Shaman v3.20</title>
+<title>MinionGuide — Minion Army Shaman v3.24</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
@@ -234,6 +234,9 @@ details.boss>summary::before{transform:none!important}details.boss[open]>summary
  table.spam td[data-label="Spell"],table.spam td[data-label="Minion"]{font-size:17px;padding-bottom:4px;display:block}
  table.spam td[data-label="Spell"]::before,table.spam td[data-label="Minion"]::before{display:none}
 }
+@media print{html,body.plist{background:#fff!important}body.plist>*:not(#shopPrint){display:none!important}body.plist #shopPrint{display:flex!important;height:9.9in;align-items:center;justify-content:center;flex-direction:column}#shopPrint table{border-collapse:collapse;font:10.5pt Helvetica,Arial,sans-serif}#shopPrint td,#shopPrint th{border-bottom:1px solid #bbb;padding:3px 10px;text-align:left}#shopPrint h1{font:bold 17pt Helvetica,Arial,sans-serif;margin:0 0 2px}#shopPrint p{font:9pt Helvetica,Arial,sans-serif;margin:0 0 10px;color:#444}@page{size:letter;margin:.4in}}
+#shopPrint{display:none}
+table.shop{width:100%;border-collapse:collapse;font-size:15px}table.shop th,table.shop td{text-align:left;padding:6px 10px;border-bottom:1px solid rgba(0,0,0,.1);vertical-align:top}table.shop th{font-family:Cinzel,Georgia,serif;font-size:13px}table.shop td:first-child,table.shop th:first-child{width:2em;text-align:center}@media (max-width:600px){table.shop{font-size:13px}table.shop th,table.shop td{padding:5px 4px}table.shop td:nth-child(3),table.shop th:nth-child(3){display:none}}
 </style>
 </head>
 <body>
@@ -241,20 +244,20 @@ details.boss>summary::before{transform:none!important}details.boss[open]>summary
   <header class="hero">
     <h1>Minion Army Druid — Shaman</h1>
     <p>Path of Exile 2 1.0 guide and checklist. Tick each gem, support, ascendancy point and tree phase as you get it.</p>
-    <span class="ver" data-tip="Guide version — the PoB code always matches it."><b>Guide v3.20</b> <span class="dim">· updated 2026-12-14</span></span>
+    <span class="ver" data-tip="Guide version — the PoB code always matches it."><b>Guide v3.24</b> <span class="dim">· updated 2026-12-19</span></span>
     <div class="total"><div class="label"><span id="totText">Collected 0 of 0</span><span id="totPct">0%</span></div><div class="bar"><i id="totBar"></i></div></div>
   </header>
   <div class="tabs" role="tablist" aria-label="Guide"><button type="button" role="tab" id="tabBuild" aria-selected="true" aria-controls="main">Build guide</button><button type="button" role="tab" id="tabBoss" aria-selected="false" aria-controls="bossMain" data-tip="Fight-by-fight boss tactics for this build.">Boss guide</button></div>
   <nav class="top" aria-label="Sections">
     <div class="navscroll" id="nav"></div><div class="navscroll" id="bossNav" hidden></div>
-    <button class="tog" id="pobBtn" type="button" aria-expanded="false" aria-controls="pobPanel" data-tip="Copies the Path of Building code (guide v3.20) to your clipboard.">Copy PoB code</button>
+    <button class="tog" id="pobBtn" type="button" aria-expanded="false" aria-controls="pobPanel" data-tip="Copies the Path of Building code (guide v3.24) to your clipboard.">Copy PoB code</button>
     <button class="tog" id="openAll" type="button" data-tip="Open every boss on this page.">Expand all</button>
     <button class="tog" id="closeAll" type="button" data-tip="Close every boss on this page.">Collapse all</button>
     <button class="tog" id="hideBtn" type="button" aria-pressed="false" data-tip="Hide everything you have already ticked, leaving only what you still need.">Hide collected</button>
     <button class="tog" id="syncBtn" type="button" data-tip="Optional: back up your ticks to your GitHub account.">Sync</button>
   </nav>
   <div class="status" id="status" role="status">Saved on this device only.</div>
-  <dialog id="pobDlg" aria-label="Path of Building code"><b>Path of Building code — guide v3.20</b><div class="meta">Copied to your clipboard. If not, it's selected below: press Ctrl+C. In PoB: Import/Export Build → paste → Import.</div><textarea id="pobText" readonly aria-label="Path of Building code"></textarea><button type="button" class="tog" id="pobClose">Close</button></dialog>
+  <dialog id="pobDlg" aria-label="Path of Building code"><b>Path of Building code — guide v3.24</b><div class="meta">Copied to your clipboard. If not, it's selected below: press Ctrl+C. In PoB: Import/Export Build → paste → Import.</div><textarea id="pobText" readonly aria-label="Path of Building code"></textarea><button type="button" class="tog" id="pobClose">Close</button></dialog>
   <div id="toast" role="status" aria-live="polite"></div>
   <main id="main"></main>
   <main id="bossMain" hidden>
@@ -315,20 +318,35 @@ function gemCards(list){
   }).join('');
   return {leg,cards};
 }
+function shopList(){
+  const SH={'Skeletal Brute':'Brute','Raging Spirits':'Raging Spirits','Ravenous Swarm':'Swarm','Skeletal Sniper':'Sniper','Summon Spectre':'Spectre','Skeletal Warrior':'Warrior','Skeletal Cleric':'Cleric','Skeletal Arsonist':'Arsonist'};
+  const GO={'Flame Wall':'E — spawns Raging Spirits','Pain Offering':'W','Vulnerability':'Right-click','Raging Spirits':'Spawned by Flame Wall','Skeletal Brute':'Q (Shattering Roar)','Summon Spectre':'Bind Diretusk Boar','Skeletal Arsonist':'Explosive Demise (combo key 2)'};
+  const rows=[],sup={};
+  (D.gems||[]).forEach(g=>{
+    if(g.name!=='Skeletal Warrior') rows.push([g.name,g.kind==='skill'?'Skill':'Spirit',GO[g.name]||(/×(\d+)/.test(g.sub||'')&&g.name!=='Summon Spectre'&&g.name!=='Skeletal Brute'?'×'+g.sub.match(/×(\d+)/)[1]+(g.name==='Skeletal Sniper'?' · Gas Arrow (combo key 1)':''):'—')]);
+    (g.sup||[]).forEach(x=>{(sup[x[0]]=sup[x[0]]||[]).push(g.name)});
+  });
+  Object.keys(sup).forEach(n=>{const h=sup[n];rows.push([n,'Support',h.length===1?(h[0]==='Skeletal Warrior'?'Skeletal Warrior (sceptre)':h[0]):h.map(x=>SH[x]||x).join(', ')+' ('+h.length+')'])});
+  rows.sort((a,b)=>a[0].localeCompare(b[0]));
+  const t=`<table class="shop"><tr><th>☐</th><th>Gem</th><th>Type</th><th>Goes on</th></tr>${rows.map(r=>`<tr><td>☐</td><td>${esc(r[0])}</td><td>${r[1]}</td><td>${esc(r[2])}</td></tr>`).join('')}</table>`;
+  return {t,n:rows.length};
+}
+document.addEventListener('click',e=>{if(e.target&&e.target.id==='shopPrintBtn'){let p=document.getElementById('shopPrint');if(!p){p=document.createElement('div');p.id='shopPrint';document.body.appendChild(p);}const S=shopList();const v=(document.querySelector('.ver b')||{}).textContent||'';p.innerHTML=`<h1>Minion army gem list</h1><p>${esc(v)} · Druid / Shaman · (n) = copies to cut</p>`+S.t.replace('class="shop"','');document.body.classList.add('plist');setTimeout(()=>{window.print();document.body.classList.remove('plist');},50);}});
 const jump=a=>`<nav class="jump" aria-label="On this page">${a.map(([id,t])=>`<a href="#${id}" data-jump="${id}">${t}</a>`).join('')}</nav>`;
 section('gems','--c1','Gems — buttons and army','w-full',(()=>{
-  const ORD=['Summon Spectre','Skeletal Brute','Raging Spirits','Ravenous Swarm','Skeletal Sniper','Skeletal Warrior','Skeletal Cleric'];
+  const ORD=['Summon Spectre','Skeletal Brute','Raging Spirits','Ravenous Swarm','Skeletal Sniper','Skeletal Arsonist','Skeletal Warrior','Skeletal Cleric'];
   const B=gemCards(D.gems.filter(g=>BUTTONS.has(g.name)));
   const A=gemCards(D.gems.filter(g=>!BUTTONS.has(g.name)).sort((a,b)=>ORD.indexOf(a.name)-ORD.indexOf(b.name)));
   const lev=D.lev.map(r=>{ const k='lev:'+strip(r[0]);
     return `<div class="row" data-row><button type="button" class="tick" role="checkbox" aria-checked="false" aria-label="${esc(strip(r[0])+' spectre')}" data-key="${esc(k)}" data-tip="Tick once you have bound this spectre.">${TICK}</button><div class="head"><b>${r[0]}</b><span class="meta">${r[2]}</span></div><div class="detail">${r[1]}</div></div>`;}).join('');
-  const LN=D.levNotes||[];
-  return jump([['g-buttons','1 · What you press'],['g-army','2 · Your army'],['g-lev','3 · Levelling the army'],['g-spell','4 · Fire spell on E']])+B.leg
-    +`<h3 class="subh" id="g-buttons"><span class="sn">1</span>What you press — 4 buttons</h3><p class="sub">Everything else runs by itself.</p><div class="ggrid">${B.cards}</div>`+notes(D.skillNotes)
+  const LN=D.levNotes||[]; const SHOP=shopList();
+  return jump([['g-buttons','1 · What you press'],['g-army','2 · Your army'],['g-lev','3 · Levelling the army'],['g-spell','4 · Fire spell on E'],['g-shop','5 · Shopping list']])+B.leg
+    +`<h3 class="subh" id="g-buttons"><span class="sn">1</span>What you press — 4 buttons + the combo</h3><p class="sub">The combo is two commands: Gas Arrow (Snipers) then Explosive Demise (Arsonist) — see their cards below and ⑤ How to play. Everything else runs by itself.</p><div class="ggrid">${B.cards}</div>`+notes(D.skillNotes)
     +`<h3 class="subh" id="g-army"><span class="sn">2</span>Your army — runs by itself</h3>`+(D.army||'')+`<div class="ggrid">${A.cards}</div>`+notes(D.gemNotes)
     +`<h3 class="subh" id="g-lev"><span class="sn">3</span>Levelling the army</h3>`+notes(LN.filter(n=>/Levelling army|Early acts/.test(n)))
     +`<h4 class="subh2">Spectres by act</h4><div class="levrows">${lev}</div>`+notes(LN.filter(n=>!/Levelling army|Early acts|PoB code/.test(n)))
-    +`<h3 class="subh" id="g-spell"><span class="sn">4</span>Which fire spell on E — and how to press it</h3><div class="ref">${D.spam||''}</div>`;
+    +`<h3 class="subh" id="g-spell"><span class="sn">4</span>Which fire spell on E — and how to press it</h3><div class="ref">${D.spam||''}</div>`
+    +`<h3 class="subh" id="g-shop"><span class="sn">5</span>Shopping list — every gem to cut</h3><p class="sub">All ${SHOP.n} gems in one alphabetical list. (n) = how many copies of a support to cut — one per skill it goes on. <button type="button" class="tog" id="shopPrintBtn">Print the list</button></p><div class="ref">${SHOP.t}</div>`;
 })(),{check:true,nav:'Gems',sub:'Every gem and support you socket, on one page — tick each as you get it. Diamond colour = gem type; multipliers in a chip are measured gains.'});
 // ② Ascendancy
 section('asc','--c3','Ascendancy','w-half',D.asc.map(r=>{

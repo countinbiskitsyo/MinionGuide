@@ -25,5 +25,9 @@
  "Skeletal Warrior": "Activate to summon Reviving Skeletal Warriors.",
  "Summon Spectre": "Summon the spirit of the bound monster as a Reviving Minion.",
  "Vulnerability": "Curse all targets in an area after a short delay, making Hits against them ignore a portion of their Armour.",
- "Flame Wall": "Create a wall of Fire in front of you, which Ignites everything within its area. Any Projectiles fired through the wall by you and Allies deal added Fire damage. Consumes a Lightning Infusion if possible to also add Lightning damage to the Projectiles."
+ "Flame Wall": "Create a wall of Fire in front of you, which Ignites everything within its area. Any Projectiles fired through the wall by you and Allies deal added Fire damage. Consumes a Lightning Infusion if possible to also add Lightning damage to the Projectiles.",
+ "Skeletal Arsonist": "Activate to summon bomb-throwing, Reviving Skeletal Arsonists that can detonate other Minions on Command.",
+ "Master's Will": "Supports Minion Skills. Supported Minions have significantly increased Cooldown Recovery Rate with Command Skills.",
+ "Fire Penetration II": "Supports any Skill that Hits, making those Hits ignore the target's Fire resistance.",
+ "Sacrificial Lamb II": "Supports Skills which create Minions, causing your Skills which can target Minions to prioritise targeting Minions from the Supported Skill before your other Minions where possible, as well as causing them to always be considered Detonatable."
 }

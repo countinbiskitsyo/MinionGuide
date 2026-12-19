@@ -6,7 +6,7 @@
 **Session start:** `git clone https://github.com/countinbiskitsyo/MinionGuide`, read this file, rebuild with `python3 dev/source/build_index.py`.
 Ask which version the site shows before assuming earlier zips were uploaded.
 
-**Current versions:** Guide **v3.13** (PoE2 1.0, Druid / Shaman; the Boss guide is now a TAB inside index.html) · PoB code = same number (v3.13; separate PoB numbering dropped).
+**Current versions:** Guide **v3.24** (see the v3.21/v3.22 sections at the end) (PoE2 1.0, Druid / Shaman; the Boss guide is now a TAB inside index.html) · PoB code = same number (v3.24; separate PoB numbering dropped).
 
 **NEW LEAGUE / NEW PATCH:** follow `dev/LEAGUE_START.md` step by step (full re-evaluation: class, army, supports, buttons, tree incl.
 minion survival and notables PoB can't measure). Adam's page has a **New league kit ⤓** button (page footer, next to Clear all ticks) that
@@ -847,3 +847,67 @@ progress.json, dev/HANDOFF.md, README.md, dev/pob_harness/* (fetched from GitHub
   vs rare shield; Carrion Call half the EHP; bodies −15…−27%; Bones −24%. ES vs Life with shield+Bijouborne: ES 111,118 · ES+Life 68,689 ·
   Life+Armour 40,779 (gear.lua ESL2B/LIFE2B).
 - LEAGUE_START: spam-skill rule (lowest gem level, area spells spawn 2 with no target, prefer holdable) + check item-base granted skills.
+
+## v3.21 (2026-12-18) — Gas Arrow combo, Sniper on fire supports, in-game findings
+- User loves the Sniper Gas Arrow + Flame Wall/Raging Spirits detonation and asked to lean into it while keeping the mass army.
+- KEY FIND: Pure Brutality = "deal_no_elemental_damage" (Data/Skills/sup_str.lua). Gas Arrow's explosion converts 100% phys→fire,
+  so the old Sniper set (FF II, Muster, Pure Brutality, Heft, Rapid Attacks II) made the explosion deal 0.
+- PoB 868135a shows the Sniper Gas Arrow "Explosion" stat set as 0 (statSet 3 with conversion breaks). Workaround in
+  gas_explosion.lua: patch the command's skill-level baseMultiplier to 6.3 and add the 100% phys→fire constantStat to statSet 1.
+  Search: Muster + FF II fixed, best 3 of 11 (gas_explosion.out). Chosen: Fire Attunement, Elemental Armament II, Elemental
+  Penetration → explosion 19,845 per cloud (4,929 DPS at the 4.03 s cooldown), Sniper basic 3,666 → 2,646. Concentrated Area instead
+  of EA II: 20,639 but a smaller cloud blast (bad for chaining) — not taken. Gem quality 20: 23,879 in PoB; the 0–50% more fire on the
+  command is altQuality in PoB data, not counted.
+- Army total (minions only) 139,198 → 138,178 (−0.7%); the explosion is AoE on top and not in the total. EHP/Spirit unchanged.
+  Supports now 19 Int, 13 Str, 0 Dex (ReqDex 0).
+- Guide: Sniper card + army row; ⑥ combo note (optional 5th key, mapping; ~+4% on bosses); levelling notes: temporary supports,
+  charms until Sacred Flow only (Thawing + Stone, Ruby if fire short), rare-belt mod order (charm slots → res → Armour → Str → Chaos;
+  belt.lua); ① notes: other skeleton types re-tested (alt.lua: Storm Mage +2.2% for one Brute, not worth it), Support Gem Capacity.
+- Not done / open: 2 Snipers for 1 Brute (more clouds) — rough math ≈ +1.5% single target, more AoE, −1 tank; offered, not applied.
+  Armour Explosion on Ravenous Swarm as an automatic detonator — untested (Swarm breaks armour). Ravenous Swarm count in game still open.
+
+## v3.22 (2026-12-18) — Gas Arrow direction: army 5 Boars + 1 Brute + 3 Snipers, full guide pass
+- User chose (AskUserQuestion) to lean into the Gas Arrow + Flame Wall combo: 1 Brute → 2 more Snipers. ENV43.txt = ENV42 with
+  BRUTEN=1 SNIPERN=3 (final.lua now sets the Sniper count from SNIPERN). Spirit 520/520.
+- report2.lua now dofiles gasexp.lua and writes R.gas {hit, cd, dps, count} and R.btn.GasArrow. Numbers: minions 136,496 +
+  explosions 14,787 (3 × 19,845 / 4.03 s) = 151,283 (v3.21 layout 143,107, +5.7%; −1.2% if Gas Arrow is never pressed).
+  Gas Arrow ≈ +11% — same as Vulnerability (+12%) and Shattering Roar (+10%).
+- Buttons: 4 + Gas Arrow (5th key accepted by the user; LEAGUE_START notes the exception). Mapping 3 keys, bossing 5.
+- Tree re-check (tcmd.lua, snapshot/restore): command nodes (Command Skill Cooldown, Minion Damage and Command Speed, Command
+  Skill Damage, At your Command) ≈ +0.023 score/pt; cheapest notables to give up cost ≥ 0.038/pt → tree unchanged. Puppet Master
+  nodes (Hidden Hand, Endless Dance) ~0. Small-node removals not tested.
+- Guide pass: army table + total incl. explosions, Brute/Sniper cards, Spirit budget + 5/4-slot variants, army-choice note,
+  levelling, Flame Wall card/verdict, ① buttons header, ⑤ rotation (mapping 3, bossing 5, combo note), first-hours check,
+  gear (Silks/Bijouborne wording, budget items measured, Sniper gem quality), boss guide (Brute singular, fire-resist notes
+  include Gas Arrow, general boss tip adds Gas Arrow), README, LEAGUE_START lessons.
+- Gem shopping list doc + PDF (/home/claude/out/mk.py) updated: Rapid Attacks II removed; FA/EA II/EP on Sniper; Heft and
+  Pure Brutality one fewer.
+
+## v3.23 (2026-12-18) — gem shopping list inside the guide
+- ① Gems part 5 "Shopping list": built in the page from D.gems by shopList() (template), so it always matches the gem cards:
+  skills/Spirit gems + every support with the skills it goes on and copy count; Skeletal Warrior omitted (from the sceptre).
+- "Print the list" button: fills #shopPrint, adds body.plist, window.print(); print CSS hides everything else and centres the
+  table on one Letter page. Phone: "Type" column hidden. The separate Doc/PDF are no longer needed.
+
+## v3.24 (2026-12-19) — combo rebuilt for the real 1.0 rule (Arsonist detonator), full re-optimisation
+- 1.0 patch notes + PoB 1.0 data: "Poison clouds no longer detonate when touching an ignited enemy"; Gas Arrow text = explodes only
+  if hit by a Detonator. User's in-game test: Flame Wall alone = no explosion. v3.21–v3.23 were WRONG on this (Flame Wall combo).
+- Detonator that works with sceptre+shield on bosses: Skeletal Arsonist command Explosive Demise (1.0: exploding minions count as
+  Detonators) on a Skeletal Warrior with Sacrificial Lamb II (always Detonatable). Detonate Dead also detonates but needs corpses.
+  Fire Trap needs a melee weapon; Shankgonne boots (Black Powder Blitz dodge) put a cooldown on dodge — rejected. No way to auto-fire
+  commands (no meta gem/totem accepts them). User chose 6 keys (E, W, Q, RMB + Gas Arrow + Explosive Demise).
+- snsup.out: every support's marginal on the Sniper (basic, explosion hit, cooldown, poison base). sncombo.out: 1,122 family-legal
+  5-support sets (FF II, Muster, Bidding II/Master's Will, Commandment, Fire Pen II, Elem Pen, FA, EA II, Conc Area, Chaos Att,
+  Elem Focus, Fire Mastery). Best kept-arrows set: FF II, Muster, Master's Will, Fire Penetration II, Fire Attunement
+  (explosion 18,609/cloud, cd 2.24 s). Commandment set ties but kills the arrows.
+- armymix2.out: 97 mixes (Boars 4–5, Brutes 0–2, Snipers 0–4, Arsonist 0–1, Swarm 0–1), full composite score with explosions
+  = min(snipers,6)*hit/max(gas cd, demise cd). Winner 4B+1Br+4Sn+1Ar+Swarm. No-detonator best = 5B+2Br+1Sn (137,509).
+- opt3.out: Arsonist supports (Muster, FF II, Fire Pen II, Master's Will, FA); RS Elemental Penetration -> Fire Penetration II
+  (+2.3%); curses re-tested: Vulnerability still best (+9.6%), Elemental Weakness +3%.
+- Final (ENV45): minions 137,712 + explosions 33,171 + Demise 2,396 = 173,279 (+26% vs 137,509); EHP 111,118 unchanged; Spirit
+  514/520. tcmd2.out: command nodes <=0.025 score/pt vs cheapest notable 0.038 -> tree unchanged. Ascendancy 8th point: all
+  options within 0.2% (Fire Pen II makes Exposure ~worthless) -> kept Turning of the Seasons.
+- Cloud poison (necrotic, one per target): ~0.2 x phys+chaos of a 220% hit ~ 1,000 DPS per enemy — small, not in the score.
+- final.lua now takes SNSUP, WSUPS, RSSUP, ARSN, ARSUP; report2 writes R.gas {hit, cd, cycle, dps, demiseHit, demiseDps} and
+  R.btn.Combo. Guide: Arsonist card (gem10), Warrior Sac Lamb II, Sniper/RS supports, 6-key rotation, combo note, boss tip,
+  levelling, budget, tree/asc notes, shopping list maps. LEAGUE_START lesson added.

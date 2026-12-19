@@ -1,0 +1,22 @@
+BASE total=165558 army=131237 expl=33171 dem=1150 spirit=514 cycle=2.24
+ARS Commandment, Muster, Feeding Frenzy II                                           total=165558 army=131237 expl=33171 dem=1150 spirit=514 cycle=2.24
+ARS Commandment, Muster, Feeding Frenzy II, Fire Penetration II, Bidding II          total=166894 army=131237 expl=33171 dem=2486 spirit=514 cycle=2.24
+ARS Muster, Feeding Frenzy II, Fire Penetration II, Bidding II, Fire Attunement      total=169001 army=133758 expl=32224 dem=3019 spirit=514 cycle=2.31
+ARS Muster, Feeding Frenzy II, Fire Penetration II, Master's Will, Fire Attunement   total=169325 army=133758 expl=33171 dem=2396 spirit=514 cycle=2.24
+ARS Muster, Feeding Frenzy II, Fire Penetration II, Elemental Armament II, Fire Attunement total=161280 army=134255 expl=24787 dem=2238 spirit=514 cycle=3.00
+ARS Muster, Feeding Frenzy II, Fire Penetration II, Elemental Penetration, Fire Attunement total=160336 army=133758 expl=24787 dem=1790 spirit=514 cycle=3.00
+ARS Commandment, Muster, Feeding Frenzy II, Fire Penetration II, Fire Attunement     total=166804 army=131237 expl=33171 dem=2396 spirit=514 cycle=2.24
+RSBASE	169325.37670795
+RS swap Feeding Frenzy II      -> FirePenII total=159582 (-5.75%)
+RS swap Muster                 -> FirePenII total=157690 (-6.87%)
+RS swap Elemental Penetration  -> FirePenII total=173279 (+2.34%)
+RS swap Fire Attunement        -> FirePenII total=162067 (-4.29%)
+RS swap Elemental Armament II  -> FirePenII total=164730 (-2.71%)
+CURSE none total=154432 vuln=+9.64%
+CURSE Elemental Weakness   total=159298 (+3.15% vs none, -5.92% vs Vulnerability)
+CURSE Flammability         total=154432 (+0.00% vs none, -8.80% vs Vulnerability)
+CURSE Despair              total=154665 (+0.15% vs none, -8.66% vs Vulnerability)
+CURSE Enfeeble             total=154432 (+0.00% vs none, -8.80% vs Vulnerability)
+CURSE Temporal Chains      total=154851 (+0.27% vs none, -8.55% vs Vulnerability)
+CURSE Conductivity         total=154432 (+0.00% vs none, -8.80% vs Vulnerability)
+CURSE Hypothermia          total=154432 (+0.00% vs none, -8.80% vs Vulnerability)

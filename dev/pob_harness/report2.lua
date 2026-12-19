@@ -5,7 +5,7 @@ local R={groups={},btn={},stat={}}
 local o=calc()
 R.player={Spirit=o.Spirit,Reserved=o.SpiritReserved,Life=o.Life,ES=o.EnergyShield,Mana=o.Mana,ManaRegen=o.ManaRegenRecovery,EHP=o.TotalEHP,Str=o.Str,Dex=o.Dex,Int=o.Int,ReqStr=o.ReqStr,ReqDex=o.ReqDex,ReqInt=o.ReqInt,FireRes=o.FireResist,ColdRes=o.ColdResist,LightRes=o.LightningResist,ChaosRes=o.ChaosResist}
 do local g,i=unpack(groups["Skeletal Brute"]) B.mainSocketGroup=i local ob=calc() local m=ob.Minion or {} local r,ri=unpack(groups["Raging Spirits"]) B.mainSocketGroup=ri local orr=calc() local mr=orr.Minion or {} R.minion={BruteEHP=m.TotalEHP,BruteLife=m.Life,BruteFire=m.FireResist,BruteChaos=m.ChaosResist,RSEHP=mr.TotalEHP} local gx,ix=unpack(groups["Zealous Excavator"]) B.mainSocketGroup=ix local ox=calc() R.minion.SpecEHP=(ox.Minion or {}).TotalEHP end
-local LAB={"Zealous Excavator","Skeletal Brute","Ravenous Swarm","Raging Spirits","Skeletal Sniper","Skeletal Warrior","Skeletal Cleric"}
+local LAB={"Zealous Excavator","Skeletal Brute","Ravenous Swarm","Raging Spirits","Skeletal Sniper","Skeletal Warrior","Skeletal Cleric","Skeletal Arsonist"}
 local function gstat(lab) local g,i=unpack(groups[lab]) B.mainSocketGroup=i local oo=calc() local m=oo.Minion or {} return math.max(m.TotalDPS or 0,m.CombinedDPS or 0),groupStats(g),g,m.TotalEHP or 0 end
 function rsAlive() local g,i=unpack(groups["Raging Spirits"]) B.mainSocketGroup=i local oo=calc() local r=R.emberSpeed or 1.0 R.rsCycle=1/r return math.min(oo.ActiveMinionLimit or 10,PERCAST*r*(oo.Duration or 5)),oo.ActiveMinionLimit,oo.Duration end
 local function army() local t=0 for _,lab in ipairs(LAB) do local d,sp,g=gstat(lab) local mult=(lab=="Raging Spirits" and rsAlive()) or g.gemList[1].count or 1 t=t+d*mult end return t end
@@ -28,4 +28,5 @@ local asc={} for _,nm in ipairs({"Turning of the Seasons","Avatar of Evolution",
  local n for id,nn in pairs(B.spec.nodes) do if nn.dn==nm and nn.ascendancyName=="Shaman" then n=nn end end
  B.spec:DeallocNode(n) B.spec:BuildAllDependsAndPaths() local a,e=armyS() asc[nm]={a0/a,e0/e} B.spec:AllocNode(n,n.path) B.spec:BuildAllDependsAndPaths() end
 R.asc=asc
+dofile("/home/claude/work/gasexp.lua") do local h,cd,cyc,ed,dh,dd,n,dcd=COMBO() R.gas={hit=h,cd=cd,cycle=cyc,dps=ed,count=n,demiseHit=dh,demiseDps=dd,demiseCd=dcd} R.btn.Combo=(R.army+ed+dd)/R.army end
 local f=io.open(OUTJSON or "/home/claude/work/numbers.json","w") f:write(dk.encode(R,{indent=true})) f:close() print("ok",R.army)
