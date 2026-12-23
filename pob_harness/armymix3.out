@@ -1,0 +1,123 @@
+Loading main script...
+Unicode support detected
+Loading passive tree data for version '1_0'...
+Loading passive tree assets...
+Processing tree...
+missing node 24665
+missing node 63710
+missing node 35715
+missing node 28429
+missing node 26353
+missing node 950
+missing node 53403
+missing node 50198
+missing node 10889
+missing node 51916
+missing node 54579
+missing node 16732
+Uniques loaded
+Rares loaded
+Startup time: 0 ms
+MIX	35.9623	B4 R0 S0 A0 W0	army=99907	expl=0	demise=0	total=99907	spirit=308/530	ehp=111772	h=0	cd=4.00
+MIX	36.0101	B4 R0 S0 A0 W1	army=104796	expl=0	demise=0	total=104796	spirit=335/530	ehp=111772	h=0	cd=4.00
+MIX	36.0372	B4 R0 S0 A1 W0	army=107678	expl=0	demise=0	total=107678	spirit=342/530	ehp=111772	h=0	cd=4.00
+MIX	36.0816	B4 R0 S0 A1 W1	army=112567	expl=0	demise=0	total=112567	spirit=369/530	ehp=111772	h=0	cd=4.00
+MIX	36.0390	B4 R0 S1 A0 W0	army=107870	expl=0	demise=0	total=107870	spirit=334/530	ehp=111772	h=22970	cd=3.10
+MIX	36.0833	B4 R0 S1 A0 W1	army=112759	expl=0	demise=0	total=112759	spirit=361/530	ehp=111772	h=22970	cd=3.10
+MIX	36.1962	B4 R0 S1 A1 W0	army=116198	expl=7780	demise=2248	total=126226	spirit=368/530	ehp=111772	h=24134	cd=3.10
+MIX	36.2342	B4 R0 S1 A1 W1	army=121087	expl=7780	demise=2248	total=131115	spirit=395/530	ehp=111772	h=24134	cd=3.10
+MIX	36.0627	B4 R0 S2 A0 W0	army=110450	expl=0	demise=0	total=110450	spirit=360/530	ehp=111772	h=22970	cd=3.10
+MIX	36.1060	B4 R0 S2 A0 W1	army=115339	expl=0	demise=0	total=115339	spirit=387/530	ehp=111772	h=22970	cd=3.10
+MIX	36.2761	B4 R0 S2 A1 W0	army=118919	expl=15560	demise=2248	total=136727	spirit=394/530	ehp=111772	h=24134	cd=3.10
+MIX	36.3112	B4 R0 S2 A1 W1	army=123808	expl=15560	demise=2248	total=141616	spirit=421/530	ehp=111772	h=24134	cd=3.10
+MIX	36.0857	B4 R0 S3 A0 W0	army=113030	expl=0	demise=0	total=113030	spirit=386/530	ehp=111772	h=22970	cd=3.10
+MIX	36.1281	B4 R0 S3 A0 W1	army=117919	expl=0	demise=0	total=117919	spirit=413/530	ehp=111772	h=22970	cd=3.10
+MIX	36.3501	B4 R0 S3 A1 W0	army=121641	expl=23340	demise=2248	total=147229	spirit=420/530	ehp=111772	h=24134	cd=3.10
+MIX	36.3827	B4 R0 S3 A1 W1	army=126530	expl=23340	demise=2248	total=152118	spirit=447/530	ehp=111772	h=24134	cd=3.10
+MIX	36.1083	B4 R0 S4 A0 W0	army=115610	expl=0	demise=0	total=115610	spirit=412/530	ehp=111772	h=22970	cd=3.10
+MIX	36.1497	B4 R0 S4 A0 W1	army=120499	expl=0	demise=0	total=120499	spirit=439/530	ehp=111772	h=22970	cd=3.10
+MIX	36.4190	B4 R0 S4 A1 W0	army=124362	expl=31120	demise=2248	total=157730	spirit=446/530	ehp=111772	h=24134	cd=3.10
+MIX	36.4495	B4 R0 S4 A1 W1	army=129251	expl=31120	demise=2248	total=162619	spirit=473/530	ehp=111772	h=24134	cd=3.10
+MIX	36.0789	B4 R1 S0 A0 W0	army=112264	expl=0	demise=0	total=112264	spirit=349/530	ehp=111772	h=0	cd=4.00
+MIX	36.1216	B4 R1 S0 A0 W1	army=117153	expl=0	demise=0	total=117153	spirit=376/530	ehp=111772	h=0	cd=4.00
+MIX	36.1525	B4 R1 S0 A1 W0	army=120834	expl=0	demise=0	total=120834	spirit=383/530	ehp=111772	h=0	cd=4.00
+MIX	36.1922	B4 R1 S0 A1 W1	army=125723	expl=0	demise=0	total=125723	spirit=410/530	ehp=111772	h=0	cd=4.00
+MIX	36.1542	B4 R1 S1 A0 W0	army=121034	expl=0	demise=0	total=121034	spirit=375/530	ehp=111772	h=24134	cd=3.10
+MIX	36.1938	B4 R1 S1 A0 W1	army=125923	expl=0	demise=0	total=125923	spirit=402/530	ehp=111772	h=24134	cd=3.10
+MIX	36.3009	B4 R1 S1 A1 W0	army=129654	expl=8155	demise=2356	total=140165	spirit=409/530	ehp=111772	h=25297	cd=3.10
+MIX	36.3352	B4 R1 S1 A1 W1	army=134543	expl=8155	demise=2356	total=145054	spirit=436/530	ehp=111772	h=25297	cd=3.10
+MIX	36.1764	B4 R1 S2 A0 W0	army=123755	expl=0	demise=0	total=123755	spirit=401/530	ehp=111772	h=24134	cd=3.10
+MIX	36.2151	B4 R1 S2 A0 W1	army=128644	expl=0	demise=0	total=128644	spirit=428/530	ehp=111772	h=24134	cd=3.10
+MIX	36.3765	B4 R1 S2 A1 W0	army=132503	expl=16310	demise=2356	total=151169	spirit=435/530	ehp=111772	h=25297	cd=3.10
+MIX	36.4083	B4 R1 S2 A1 W1	army=137392	expl=16310	demise=2356	total=156058	spirit=462/530	ehp=111772	h=25297	cd=3.10
+MIX	36.1981	B4 R1 S3 A0 W0	army=126477	expl=0	demise=0	total=126477	spirit=427/530	ehp=111772	h=24134	cd=3.10
+MIX	36.2361	B4 R1 S3 A0 W1	army=131366	expl=0	demise=0	total=131366	spirit=454/530	ehp=111772	h=24134	cd=3.10
+MIX	36.4468	B4 R1 S3 A1 W0	army=135352	expl=24465	demise=2356	total=162173	spirit=461/530	ehp=111772	h=25297	cd=3.10
+MIX	36.4765	B4 R1 S3 A1 W1	army=140241	expl=24465	demise=2356	total=167062	spirit=488/530	ehp=111772	h=25297	cd=3.10
+MIX	36.2194	B4 R1 S4 A0 W0	army=129198	expl=0	demise=0	total=129198	spirit=453/530	ehp=111772	h=24134	cd=3.10
+MIX	36.2566	B4 R1 S4 A0 W1	army=134087	expl=0	demise=0	total=134087	spirit=480/530	ehp=111772	h=24134	cd=3.10
+MIX	36.5124	B4 R1 S4 A1 W0	army=138202	expl=32620	demise=2356	total=173177	spirit=487/530	ehp=111772	h=25297	cd=3.10
+MIX	36.5402	B4 R1 S4 A1 W1	army=143091	expl=32620	demise=2356	total=178066	spirit=514/530	ehp=111772	h=25297	cd=3.10
+MIX	36.1392	B4 R2 S0 A0 W0	army=119238	expl=0	demise=0	total=119238	spirit=390/530	ehp=111772	h=0	cd=4.00
+MIX	36.1794	B4 R2 S0 A0 W1	army=124127	expl=0	demise=0	total=124127	spirit=417/530	ehp=111772	h=0	cd=4.00
+MIX	36.2116	B4 R2 S0 A1 W0	army=128191	expl=0	demise=0	total=128191	spirit=424/530	ehp=111772	h=0	cd=4.00
+MIX	36.2490	B4 R2 S0 A1 W1	army=133080	expl=0	demise=0	total=133080	spirit=451/530	ehp=111772	h=0	cd=4.00
+MIX	36.2132	B4 R2 S1 A0 W0	army=128391	expl=0	demise=0	total=128391	spirit=416/530	ehp=111772	h=24134	cd=3.10
+MIX	36.2505	B4 R2 S1 A0 W1	army=133280	expl=0	demise=0	total=133280	spirit=443/530	ehp=111772	h=24134	cd=3.10
+MIX	36.3544	B4 R2 S1 A1 W0	army=137356	expl=8155	demise=2356	total=147867	spirit=450/530	ehp=111772	h=25297	cd=3.10
+MIX	36.3869	B4 R2 S1 A1 W1	army=142245	expl=8155	demise=2356	total=152756	spirit=477/530	ehp=111772	h=25297	cd=3.10
+MIX	36.2341	B4 R2 S2 A0 W0	army=131112	expl=0	demise=0	total=131112	spirit=442/530	ehp=111772	h=24134	cd=3.10
+MIX	36.2708	B4 R2 S2 A0 W1	army=136001	expl=0	demise=0	total=136001	spirit=469/530	ehp=111772	h=24134	cd=3.10
+MIX	36.4262	B4 R2 S2 A1 W0	army=140205	expl=16310	demise=2356	total=158871	spirit=476/530	ehp=111772	h=25297	cd=3.10
+MIX	36.4565	B4 R2 S2 A1 W1	army=145094	expl=16310	demise=2356	total=163760	spirit=503/530	ehp=111772	h=25297	cd=3.10
+MIX	36.2547	B4 R2 S3 A0 W0	army=133834	expl=0	demise=0	total=133834	spirit=468/530	ehp=111772	h=24134	cd=3.10
+MIX	36.2906	B4 R2 S3 A0 W1	army=138723	expl=0	demise=0	total=138723	spirit=495/530	ehp=111772	h=24134	cd=3.10
+MIX	36.4932	B4 R2 S3 A1 W0	army=143054	expl=24465	demise=2356	total=169875	spirit=502/530	ehp=111772	h=25297	cd=3.10
+MIX	36.5215	B4 R2 S3 A1 W1	army=147943	expl=24465	demise=2356	total=174764	spirit=529/530	ehp=111772	h=25297	cd=3.10
+MIX	36.2748	B4 R2 S4 A0 W0	army=136555	expl=0	demise=0	total=136555	spirit=494/530	ehp=111772	h=24134	cd=3.10
+MIX	36.3100	B4 R2 S4 A0 W1	army=141444	expl=0	demise=0	total=141444	spirit=521/530	ehp=111772	h=24134	cd=3.10
+MIX	36.5559	B4 R2 S4 A1 W0	army=145903	expl=32620	demise=2356	total=180879	spirit=528/530	ehp=111772	h=25297	cd=3.10
+MIX	36.0825	B5 R0 S0 A0 W0	army=112664	expl=0	demise=0	total=112664	spirit=374/530	ehp=111772	h=0	cd=4.00
+MIX	36.1250	B5 R0 S0 A0 W1	army=117553	expl=0	demise=0	total=117553	spirit=401/530	ehp=111772	h=0	cd=4.00
+MIX	36.1549	B5 R0 S0 A1 W0	army=121124	expl=0	demise=0	total=121124	spirit=408/530	ehp=111772	h=0	cd=4.00
+MIX	36.1945	B5 R0 S0 A1 W1	army=126013	expl=0	demise=0	total=126013	spirit=435/530	ehp=111772	h=0	cd=4.00
+MIX	36.1565	B5 R0 S1 A0 W0	army=121316	expl=0	demise=0	total=121316	spirit=400/530	ehp=111772	h=22970	cd=3.10
+MIX	36.1960	B5 R0 S1 A0 W1	army=126205	expl=0	demise=0	total=126205	spirit=427/530	ehp=111772	h=22970	cd=3.10
+MIX	36.3023	B5 R0 S1 A1 W0	army=130334	expl=7780	demise=2248	total=140362	spirit=434/530	ehp=111772	h=24134	cd=3.10
+MIX	36.3366	B5 R0 S1 A1 W1	army=135223	expl=7780	demise=2248	total=145251	spirit=461/530	ehp=111772	h=24134	cd=3.10
+MIX	36.1775	B5 R0 S2 A0 W0	army=123896	expl=0	demise=0	total=123896	spirit=426/530	ehp=111772	h=22970	cd=3.10
+MIX	36.2162	B5 R0 S2 A0 W1	army=128785	expl=0	demise=0	total=128785	spirit=453/530	ehp=111772	h=22970	cd=3.10
+MIX	36.3745	B5 R0 S2 A1 W0	army=133055	expl=15560	demise=2248	total=150863	spirit=460/530	ehp=111772	h=24134	cd=3.10
+MIX	36.4064	B5 R0 S2 A1 W1	army=137944	expl=15560	demise=2248	total=155752	spirit=487/530	ehp=111772	h=24134	cd=3.10
+MIX	36.1981	B5 R0 S3 A0 W0	army=126476	expl=0	demise=0	total=126476	spirit=452/530	ehp=111772	h=22970	cd=3.10
+MIX	36.2361	B5 R0 S3 A0 W1	army=131365	expl=0	demise=0	total=131365	spirit=479/530	ehp=111772	h=22970	cd=3.10
+MIX	36.4418	B5 R0 S3 A1 W0	army=135777	expl=23340	demise=2248	total=161365	spirit=486/530	ehp=111772	h=24134	cd=3.10
+MIX	36.4716	B5 R0 S3 A1 W1	army=140666	expl=23340	demise=2248	total=166254	spirit=513/530	ehp=111772	h=24134	cd=3.10
+MIX	36.2183	B5 R0 S4 A0 W0	army=129056	expl=0	demise=0	total=129056	spirit=478/530	ehp=111772	h=22970	cd=3.10
+MIX	36.2555	B5 R0 S4 A0 W1	army=133945	expl=0	demise=0	total=133945	spirit=505/530	ehp=111772	h=22970	cd=3.10
+MIX	36.5048	B5 R0 S4 A1 W0	army=138498	expl=31120	demise=2248	total=171866	spirit=512/530	ehp=111772	h=24134	cd=3.10
+MIX	36.1921	B5 R1 S0 A0 W0	army=125710	expl=0	demise=0	total=125710	spirit=415/530	ehp=111772	h=0	cd=4.00
+MIX	36.2302	B5 R1 S0 A0 W1	army=130599	expl=0	demise=0	total=130599	spirit=442/530	ehp=111772	h=0	cd=4.00
+MIX	36.2631	B5 R1 S0 A1 W0	army=134970	expl=0	demise=0	total=134970	spirit=449/530	ehp=111772	h=0	cd=4.00
+MIX	36.2987	B5 R1 S0 A1 W1	army=139859	expl=0	demise=0	total=139859	spirit=476/530	ehp=111772	h=0	cd=4.00
+MIX	36.2646	B5 R1 S1 A0 W0	army=135170	expl=0	demise=0	total=135170	spirit=441/530	ehp=111772	h=24134	cd=3.10
+MIX	36.3002	B5 R1 S1 A0 W1	army=140059	expl=0	demise=0	total=140059	spirit=468/530	ehp=111772	h=24134	cd=3.10
+MIX	36.4016	B5 R1 S1 A1 W0	army=144504	expl=8155	demise=2356	total=155015	spirit=475/530	ehp=111772	h=25297	cd=3.10
+MIX	36.4327	B5 R1 S1 A1 W1	army=149393	expl=8155	demise=2356	total=159904	spirit=502/530	ehp=111772	h=25297	cd=3.10
+MIX	36.2846	B5 R1 S2 A0 W0	army=137891	expl=0	demise=0	total=137891	spirit=467/530	ehp=111772	h=24134	cd=3.10
+MIX	36.3194	B5 R1 S2 A0 W1	army=142780	expl=0	demise=0	total=142780	spirit=494/530	ehp=111772	h=24134	cd=3.10
+MIX	36.4702	B5 R1 S2 A1 W0	army=147353	expl=16310	demise=2356	total=166019	spirit=501/530	ehp=111772	h=25297	cd=3.10
+MIX	36.4992	B5 R1 S2 A1 W1	army=152242	expl=16310	demise=2356	total=170908	spirit=528/530	ehp=111772	h=25297	cd=3.10
+MIX	36.3041	B5 R1 S3 A0 W0	army=140612	expl=0	demise=0	total=140612	spirit=493/530	ehp=111772	h=24134	cd=3.10
+MIX	36.3383	B5 R1 S3 A0 W1	army=145501	expl=0	demise=0	total=145501	spirit=520/530	ehp=111772	h=24134	cd=3.10
+MIX	36.5344	B5 R1 S3 A1 W0	army=150202	expl=24465	demise=2356	total=177023	spirit=527/530	ehp=111772	h=25297	cd=3.10
+MIX	36.3233	B5 R1 S4 A0 W0	army=143334	expl=0	demise=0	total=143334	spirit=519/530	ehp=111772	h=24134	cd=3.10
+MIX	36.2461	B5 R2 S0 A0 W0	army=132684	expl=0	demise=0	total=132684	spirit=456/530	ehp=111772	h=0	cd=4.00
+MIX	36.2822	B5 R2 S0 A0 W1	army=137573	expl=0	demise=0	total=137573	spirit=483/530	ehp=111772	h=0	cd=4.00
+MIX	36.3162	B5 R2 S0 A1 W0	army=142327	expl=0	demise=0	total=142327	spirit=490/530	ehp=111772	h=0	cd=4.00
+MIX	36.3500	B5 R2 S0 A1 W1	army=147216	expl=0	demise=0	total=147216	spirit=517/530	ehp=111772	h=0	cd=4.00
+MIX	36.3176	B5 R2 S1 A0 W0	army=142527	expl=0	demise=0	total=142527	spirit=482/530	ehp=111772	h=24134	cd=3.10
+MIX	36.3513	B5 R2 S1 A0 W1	army=147416	expl=0	demise=0	total=147416	spirit=509/530	ehp=111772	h=24134	cd=3.10
+MIX	36.4501	B5 R2 S1 A1 W0	army=152206	expl=8155	demise=2356	total=162717	spirit=516/530	ehp=111772	h=25297	cd=3.10
+MIX	36.3365	B5 R2 S2 A0 W0	army=145248	expl=0	demise=0	total=145248	spirit=508/530	ehp=111772	h=24134	cd=3.10
+DONE

@@ -1,0 +1,44 @@
+BASE basic=2061 hit=8467 cd=4.03 phys=1792
+SUP Ballistics                         basic= +10.1% hit= +10.2% cd=4.03 poisonBase= +10.1%
+SUP Bidding I                          basic=  +0.0% hit= +20.3% cd=3.37 poisonBase= +20.3%
+SUP Bidding II                         basic=  +0.0% hit= +30.2% cd=3.10 poisonBase= +30.2%
+SUP Brutus' Brain                      basic=-100.0% hit=-100.0% cd=4.03 poisonBase=-100.0%
+SUP Chaos Attunement                   basic= +20.0% hit= +33.3% cd=4.03 poisonBase= +20.0%
+SUP Chaos Mastery                      basic= +12.4% hit= +12.4% cd=4.03 poisonBase= +12.4%
+SUP Cold Attunement                    basic= +15.0% hit= -25.0% cd=4.03 poisonBase=  +0.0%
+SUP Commandment                        basic=-100.0% hit=  +0.0% cd=2.01 poisonBase=  +0.0%
+SUP Concentrated Area                  basic=  +0.0% hit= +30.0% cd=4.03 poisonBase= +30.0%
+SUP Deadly Poison I                    basic= -25.0% hit= -25.0% cd=4.03 poisonBase= -25.0%
+SUP Deadly Poison II                   basic= -30.0% hit= -30.0% cd=4.03 poisonBase= -30.0%
+SUP Deep Cuts I                        basic= -25.0% hit= -25.0% cd=4.03 poisonBase= -25.0%
+SUP Deep Cuts II                       basic= -30.0% hit= -30.0% cd=4.03 poisonBase= -30.0%
+SUP Dialla's Desire                    basic= +18.0% hit= +18.0% cd=4.03 poisonBase= +18.0%
+SUP Elemental Armament I               basic=  +0.0% hit= +20.0% cd=4.03 poisonBase=  +0.0%
+SUP Elemental Armament II              basic=  +0.0% hit= +25.0% cd=4.03 poisonBase=  +0.0%
+SUP Elemental Focus                    basic=  +0.0% hit= +25.0% cd=4.03 poisonBase=  +0.0%
+SUP Elemental Penetration              basic=  +0.0% hit= +50.0% cd=4.03 poisonBase=  +0.0%
+SUP Feeding Frenzy I                   basic=  -3.3% hit=  -3.3% cd=4.03 poisonBase=  -3.3%
+SUP Fire Attunement                    basic= +15.0% hit= +25.0% cd=4.03 poisonBase=  +0.0%
+SUP Fire Mastery                       basic= +12.4% hit= +12.4% cd=4.03 poisonBase= +12.4%
+SUP Fire Penetration II                basic=  +0.0% hit= +66.7% cd=4.03 poisonBase=  +0.0%
+SUP Frantic Rapid Attacks              basic= -37.3% hit= -50.0% cd=4.03 poisonBase= -50.0%
+SUP Heft                               basic= +19.5% hit=  +0.0% cd=4.03 poisonBase= +19.5%
+SUP Hulking Minions                    basic= +20.3% hit= +20.3% cd=4.03 poisonBase= +20.3%
+SUP Lightning Attunement               basic= +15.0% hit= -25.0% cd=4.03 poisonBase=  +0.0%
+SUP Master's Will                      basic=  +0.0% hit=  +0.0% cd=2.24 poisonBase=  +0.0%
+SUP Meat Shield I                      basic= -35.2% hit= -35.2% cd=4.03 poisonBase= -35.2%
+SUP Meat Shield II                     basic= -40.1% hit= -40.1% cd=4.03 poisonBase= -40.1%
+SUP Minion Mastery                     basic= +12.4% hit= +12.4% cd=4.03 poisonBase= +12.4%
+SUP Multishot I                        basic= -48.2% hit= -35.0% cd=4.03 poisonBase= -35.0%
+SUP Multishot II                       basic= -40.2% hit= -25.0% cd=4.03 poisonBase= -25.0%
+SUP Physical Mastery                   basic= +12.4% hit= +12.4% cd=4.03 poisonBase= +12.4%
+SUP Pinpoint Critical                  basic=  +0.6% hit=  +0.6% cd=4.03 poisonBase=  +0.6%
+SUP Pure Brutality                     basic= +30.0% hit=-100.0% cd=4.03 poisonBase= +30.0%
+SUP Rapid Attacks I                    basic= +10.9% hit=  +0.0% cd=4.03 poisonBase=  +0.0%
+SUP Rapid Attacks II                   basic= +14.5% hit=  +0.0% cd=4.03 poisonBase=  +0.0%
+SUP Relentless Stun                    basic= -50.0% hit= -50.0% cd=4.03 poisonBase= -50.0%
+SUP Searing Flame I                    basic= -10.0% hit= -10.0% cd=4.03 poisonBase= -10.0%
+SUP Searing Flame II                   basic= -20.0% hit= -20.0% cd=4.03 poisonBase= -20.0%
+SUP Supercritical                      basic=  +1.9% hit=  +1.9% cd=4.03 poisonBase=  +1.9%
+SUP Uhtred's Augury                    basic= +26.2% hit= +26.2% cd=4.03 poisonBase= +26.2%
+SUP Xoph's Pyre                        basic=  +0.0% hit= +66.7% cd=4.03 poisonBase=  +0.0%

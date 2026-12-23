@@ -1,0 +1,14 @@
+lvl	+1 to Level of all Minion Skills
+spirit	+30 to Spirit
+mdmg	Minions deal 40% increased Damage
+mspd	Minions have 10% increased Attack and Cast Speed
+esflat	+100 to maximum Energy Shield
+esinc	40% increased maximum Energy Shield
+life	+100 to maximum Life
+maxres	+1% to all Maximum Elemental Resistances
+mlife	Minions have 40% increased maximum Life
+mres	Minions have +20% to all Elemental Resistances
+mchaos	Minions have +20% to Chaos Resistance
+manareg	40% increased Mana Regeneration Rate
+str	+100 to Strength
+rech	40% increased Energy Shield Recharge Rate

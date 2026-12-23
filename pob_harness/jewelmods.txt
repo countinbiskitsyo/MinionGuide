@@ -1,0 +1,191 @@
+JewelAccuracy:Prefix	9% increased Accuracy Rating
+JewelAilmentChance:Suffix	12% increased chance to inflict Ailments
+JewelAilmentEffect:Prefix	12% increased Magnitude of Ailments you inflict
+JewelAilmentThreshold:Suffix	18% increased Elemental Ailment Threshold
+JewelAreaofEffect:Prefix	6% increased Area of Effect
+JewelArmour:Prefix	18% increased Armour
+JewelArmourBreak:Prefix	Break 12% increased Armour
+JewelArmourBreakDuration:Suffix	18% increased Armour Break Duration
+JewelAttackCriticalChance:Suffix	12% increased Critical Hit Chance for Attacks
+JewelAttackCriticalDamage:Suffix	18% increased Critical Damage Bonus for Attack Damage
+JewelAttackDamage:Prefix	12% increased Attack Damage
+JewelAttackSpeed:Suffix	4% increased Attack Speed
+JewelAuraEffect:Prefix	Aura Skills have 6% increased Magnitudes
+JewelAxeDamage:Prefix	12% increased Damage with Axes
+JewelAxeSpeed:Suffix	4% increased Attack Speed with Axes
+JewelBleedingChance:Prefix	6% chance to inflict Bleeding
+JewelBleedingDuration:Suffix	9% increased Bleeding Duration
+JewelBlindEffect:Prefix	9% increased Blind Effect
+JewelBlindonHit:Suffix	6% chance to Blind Enemies on Hit with Attacks
+JewelBlock:Prefix	6% increased Block chance
+JewelDamageVsRareOrUnique:Prefix	18% increased Damage with Hits against Rare and Unique Enemies
+JewelBowAccuracyRating:Prefix	12% increased Accuracy Rating with Bows
+JewelBowDamage:Prefix	12% increased Damage with Bows
+JewelBowSpeed:Suffix	4% increased Attack Speed with Bows
+JewelCastSpeed:Suffix	4% increased Cast Speed
+JewelChainFromTerrain:Suffix	Projectiles have 5% chance to Chain an additional time from terrain
+JewelCharmDuration:Suffix	12% increased Charm Effect Duration
+JewelCharmChargesGained:Suffix	12% increased Charm Charges gained
+JewelCharmDamageWhileUsing:Prefix	18% increased Damage while you have an active Charm
+JewelChaosDamage:Prefix	12% increased Chaos Damage
+JewelChillDuration:Suffix	24% increased Chill Duration on Enemies
+JewelColdDamage:Prefix	12% increased Cold Damage
+JewelColdPenetration:Prefix	Damage Penetrates 9% Cold Resistance
+JewelCooldownSpeed:Suffix	5% increased Cooldown Recovery Rate
+JewelCorpses:Prefix	18% increased Damage if you have Consumed a Corpse Recently
+JewelCriticalAilmentEffect:Prefix	18% increased Magnitude of Damaging Ailments you inflict with Critical Hits
+JewelCriticalChance:Suffix	12% increased Critical Hit Chance
+JewelCriticalDamage:Suffix	18% increased Critical Damage Bonus
+JewelSpellCriticalDamage:Suffix	18% increased Critical Spell Damage Bonus
+JewelCrossbowDamage:Prefix	12% increased Damage with Crossbows
+JewelCrossbowReloadSpeed:Suffix	15% increased Crossbow Reload speed
+JewelCrossbowSpeed:Suffix	4% increased Attack Speed with Crossbows
+JewelCurseArea:Prefix	12% increased Area of Effect of Curses
+JewelCurseDelay:Suffix	8% faster Curse Activation
+JewelCurseDuration:Suffix	24% increased Curse Duration
+JewelCurseEffect:Prefix	4% increased Curse Magnitudes
+JewelDaggerCriticalChance:Suffix	12% increased Critical Hit Chance with Daggers
+JewelDaggerDamage:Prefix	12% increased Damage with Daggers
+JewelDaggerSpeed:Suffix	6% increased Attack Speed with Daggers
+JewelDamagefromMana:Suffix	6% of Damage is taken from Mana before Life
+JewelDamagevsArmourBrokenEnemies:Prefix	24% increased Damage against Enemies with Fully Broken Armour
+JewelDamagingAilmentDuration:Suffix	9% increased Duration of Damaging Ailments on Enemies
+JewelDazeBuildup:Suffix	9% chance to Daze on Hit
+JewelDebuffExpiry:Suffix	Debuffs on you expire 9% faster
+JewelElementalAilmentDuration:Suffix	9% increased Duration of Ignite, Shock and Chill on Enemies
+JewelElementalDamage:Prefix	12% increased Elemental Damage
+JewelEmpoweredAttackDamage:Prefix	Empowered Attacks deal 18% increased Damage
+JewelEnergy:Suffix	Meta Skills gain 8% increased Energy
+JewelEnergyShield:Prefix	18% increased maximum Energy Shield
+JewelEnergyShieldDelay:Prefix	15% faster start of Energy Shield Recharge
+JewelEnergyShieldRecharge:Prefix	18% increased Energy Shield Recharge Rate
+JewelEvasion:Prefix	18% increased Evasion Rating
+JewelFasterAilments:Suffix	Damaging Ailments deal damage 6% faster
+JewelFireDamage:Prefix	12% increased Fire Damage
+JewelFirePenetration:Prefix	Damage Penetrates 9% Fire Resistance
+JewelFlailCriticalChance:Suffix	12% increased Critical Hit Chance with Flails
+JewelFlailDamage:Prefix	12% increased Damage with Flails
+JewelFlaskChargesGained:Suffix	9% increased Flask Charges gained
+JewelFlaskDuration:Suffix	9% increased Flask Effect Duration
+JewelFocusEnergyShield:Prefix	48% increased Energy Shield from Equipped Focus
+JewelForkingProjectiles:Suffix	Projectiles have 15% chance for an additional Projectile when Forking
+JewelFreezeAmount:Suffix	18% increased Freeze Buildup
+JewelFreezeThreshold:Suffix	30% increased Freeze Threshold
+JewelHeraldDamage:Prefix	Herald Skills deal 24% increased Damage
+JewelIgniteChance:Suffix	18% increased Flammability Magnitude
+JewelIgniteEffect:Prefix	12% increased Ignite Magnitude
+JewelIncreasedDuration:Suffix	9% increased Skill Effect Duration
+JewelKnockback:Suffix	12% increased Knockback Distance
+JewelLifeCost:Suffix	6% of Skill Mana Costs Converted to Life Costs
+JewelLifeFlaskRecovery:Suffix	12% increased Life Recovery from Flasks
+JewelLifeFlaskChargeGen:Suffix	18% increased Life Flask Charges gained
+JewelLifeLeech:Suffix	12% increased amount of Life Leeched
+JewelLifeonKill:Suffix	Recover 2% of maximum Life on Kill
+JewelLifeRecoup:Suffix	3% of Damage taken Recouped as Life
+JewelLifeRegeneration:Suffix	9% increased Life Regeneration rate
+JewelLightningDamage:Prefix	12% increased Lightning Damage
+JewelLightningPenetration:Prefix	Damage Penetrates 9% Lightning Resistance
+JewelMaceDamage:Prefix	12% increased Damage with Maces
+JewelMaceStun:Suffix	24% increased Stun Buildup with Maces
+JewelManaFlaskRecovery:Suffix	12% increased Mana Recovery from Flasks
+JewelManaFlaskChargeGen:Suffix	18% increased Mana Flask Charges gained
+JewelManaLeech:Suffix	12% increased amount of Mana Leeched
+JewelManaonKill:Suffix	Recover 2% of maximum Mana on Kill
+JewelManaRegeneration:Suffix	12% increased Mana Regeneration Rate
+JewelMarkCastSpeed:Suffix	Mark Skills have 12% increased Use Speed
+JewelMarkDuration:Suffix	Mark Skills have 30% increased Skill Effect Duration
+JewelMarkEffect:Prefix	8% increased Effect of your Mark Skills
+JewelMaximumColdResistance:Suffix	+1% to Maximum Cold Resistance
+JewelMaximumFireResistance:Suffix	+1% to Maximum Fire Resistance
+JewelMaximumLightningResistance:Suffix	+1% to Maximum Lightning Resistance
+JewelMaximumRage:Prefix	+2 to Maximum Rage
+JewelMeleeDamage:Prefix	12% increased Melee Damage
+JewelMinionAccuracy:Prefix	18% increased Minion Accuracy Rating
+JewelMinionArea:Prefix	Minions have 8% increased Area of Effect
+JewelMinionAttackandCastSpeed:Suffix	Minions have 4% increased Attack and Cast Speed
+JewelMinionChaosResistance:Suffix	Minions have +12% to Chaos Resistance
+JewelMinionCriticalChance:Suffix	Minions have 18% increased Critical Hit Chance
+JewelMinionCriticalMultiplier:Suffix	Minions have 24% increased Critical Damage Bonus
+JewelMinionDamage:Prefix	Minions deal 12% increased Damage
+JewelMinionLife:Prefix	Minions have 12% increased maximum Life
+JewelMinionPhysicalDamageReduction:Suffix	Minions have 12% additional Physical Damage Reduction
+JewelMinionResistances:Suffix	Minions have +9% to all Elemental Resistances
+JewelMinionReviveSpeed:Suffix	Minions Revive 12% faster
+JewelMovementSpeed:Suffix	2% increased Movement Speed
+JewelOfferingDuration:Suffix	Offering Skills have 24% increased Duration
+JewelOfferingLife:Prefix	Offerings have 24% increased Maximum Life
+JewelPhysicalDamage:Prefix	12% increased Global Physical Damage
+JewelPiercingProjectiles:Suffix	+18% Surpassing chance to Pierce a target
+JewelPinBuildup:Suffix	18% increased Pin Buildup
+JewelPoisonChance:Suffix	9% chance to Poison on Hit
+JewelPoisonDamage:Prefix	12% increased Magnitude of Poison you inflict
+JewelPoisonDuration:Suffix	9% increased Poison Duration
+JewelProjectileDamage:Prefix	12% increased Projectile Damage
+JewelProjectileSpeed:Prefix	8% increased Projectile Speed
+JewelQuarterstaffDamage:Prefix	12% increased Damage with Quarterstaves
+JewelQuarterstaffFreezeBuildup:Suffix	18% increased Freeze Buildup with Quarterstaves
+JewelQuarterstaffSpeed:Suffix	4% increased Attack Speed with Quarterstaves
+JewelQuiverEffect:Prefix	6% increased bonuses gained from Equipped Quiver
+JewelRageonHit:Suffix	Gain 1 Rage on Melee Hit
+JewelRagewhenHit:Suffix	Gain 3 Rage when Hit by an Enemy
+JewelShieldDefences:Prefix	30% increased Armour, Evasion and Energy Shield from Equipped Shield
+JewelShockChance:Suffix	18% increased chance to Shock
+JewelShockDuration:Suffix	24% increased Shock Duration
+JewelShockEffect:Prefix	15% increased Magnitude of Shock you inflict
+JewelSlowEffectOnSelf:Suffix	6% reduced Slowing Potency of Debuffs on You
+JewelSpearAttackSpeed:Suffix	4% increased Attack Speed with Spears
+JewelSpearCriticalDamage:Suffix	18% increased Critical Damage Bonus with Spears
+JewelSpearDamage:Prefix	12% increased Damage with Spears
+JewelSpellCriticalChance:Suffix	12% increased Critical Hit Chance for Spells
+JewelSpellDamage:Prefix	12% increased Spell Damage
+JewelStunBuildup:Suffix	18% increased Stun Buildup
+JewelStunThreshold:Suffix	12% increased Stun Threshold
+JewelStunThresholdfromEnergyShield:Suffix	Add 12% of maximum Energy Shield to your Stun Threshold
+JewelAilmentThresholdfromEnergyShield:Suffix	Add 12% of maximum Energy Shield to your Ailment Threshold
+JewelStunThresholdIfNotStunnedRecently:Suffix	24% increased Stun Threshold if you haven't been Stunned Recently
+JewelBleedingEffect:Prefix	12% increased Magnitude of Bleeding you inflict
+JewelSwordDamage:Prefix	12% increased Damage with Swords
+JewelSwordSpeed:Suffix	4% increased Attack Speed with Swords
+JewelThorns:Prefix	18% increased Thorns damage
+JewelTotemDamage:Prefix	16% increased Totem Damage
+JewelTotemLife:Prefix	18% increased Totem Life
+JewelTotemPlacementSpeed:Suffix	18% increased Totem Placement speed
+JewelTrapDamage:Prefix	12% increased Trap Damage
+JewelTriggeredSpellDamage:Prefix	Triggered Spells deal 16% increased Spell Damage
+JewelUnarmedDamage:Prefix	12% increased Damage with Unarmed Attacks
+JewelWarcryBuffEffect:Prefix	12% increased Warcry Buff Effect
+JewelWarcryCooldown:Suffix	12% increased Warcry Cooldown Recovery Rate
+JewelWarcryDamage:Prefix	18% increased Damage with Warcries
+JewelWarcrySpeed:Suffix	18% increased Warcry Speed
+JewelWeaponSwapSpeed:Suffix	25% increased Weapon Swap Speed
+JewelWitheredEffect:Prefix	9% increased Withered Magnitude
+JewelUnarmedAttackSpeed:Suffix	4% increased Unarmed Attack Speed
+JewelProjectileDamageIfMeleeHitRecently:Prefix	18% increased Projectile Damage if you've dealt a Melee Hit in the past eight seconds
+JewelMeleeDamageIfProjectileHitRecently:Prefix	18% increased Melee Damage if you've dealt a Projectile Attack Hit in the past eight seconds
+JewelParryDamage:Prefix	24% increased Parry Damage
+JewelParriedDebuffDuration:Suffix	15% increased Parried Debuff Duration
+JewelStunThresholdDuringParry:Suffix	24% increased Stun Threshold while Parrying
+JewelVolatilityOnKillChance:Suffix	3% chance to gain Volatility on Kill
+JewelCompanionDamage:Prefix	Companions deal 18% increased Damage
+JewelCompanionLife:Prefix	Companions have 18% increased maximum Life
+JewelHazardDamage:Prefix	18% increased Hazard Damage
+JewelIncisionChance:Prefix	24% chance for Attack Hits to apply Incision
+JewelBannerValourGained:Suffix	21% increased Glory generation for Banner Skills
+JewelBannerArea:Prefix	Banner Skills have 12% increased Area of Effect
+JewelBannerDuration:Suffix	Banner Skills have 24% increased Duration
+JewelPresenceRadius:Prefix	24% increased Presence Area of Effect
+JewelAmbushDamage:Prefix	15% increased Damage with Ambushing Skills
+JewelTrapCooldownRecovery:Suffix	10% increased Cooldown Recovery Rate for throwing Traps
+JewelImpaleMagnitude:Prefix	12% increased Impale Magnitude
+JewelImpaleSurpassingExtract:Prefix	10% Surpassing chance to extract an additional Impale
+JewelAdditionalMaximumImpale:Suffix	You can apply +2 Maximum Impales on targets
+JewelShadeLife:Suffix	Shades have 15% increased maximum Life
+JewelShadeDuration:Suffix	15% increased Shade duration
+JewelHazardRearmChance:Suffix	Hazards have 6% Surpassing Chance to Rearm
+JewelFragmentDamage:Prefix	Fragment Skills deal 15% increased Damage
+JewelSanddiskArea:Suffix	Sand Disks have 6% increased Area of Effect
+JewelSanddiskTravelDistance:Suffix	6% increased Sand Disk Travel Distance
+JewelSurpassingFissure:Suffix	10% Surpassing Chance to create an additional Fissure
+JewelShapeshiftSpeed:Suffix	4% increased Skill Speed while Shapeshifted
+JewelShapeshiftDamage:Prefix	15% increased Damage while Shapeshifted
+JewelPlantDamage:Prefix	15% increased Damage with Plant Skills

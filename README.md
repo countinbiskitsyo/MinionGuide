@@ -41,7 +41,7 @@ The print files in `dev/source/print/` still hold the old 0.5.5 Infernalist buil
 
 ## About the numbers
 
-Every recommendation is measured in Path of Building (PoE2) with its 1.0 data (dev branch, December 11, 2026) on the finished tree with an example gear set. PoB has three 1.0 bugs that matter here (the Muster support, spectre spell damage shown about 3× too high, and the charm-slot cap still at 3 instead of 6 — so stock PoB shows 400 Spirit instead of 520); the numbers use a locally patched copy with all three fixed.
+Every recommendation is measured in Path of Building (PoE2) dev branch of December 23, 2026 (1.0 data, Pure Brutality fix, quest rewards as passive nodes) on the finished tree with an example gear set. One PoB bug still matters (spectre spell damage shown about 3× too high), so the numbers use a locally patched copy. Use an up-to-date PoB and pick Clan Relics → +1 Charm Slot on the tree, or it shows 490 Spirit instead of 530.
 
 ## Repository layout
 
