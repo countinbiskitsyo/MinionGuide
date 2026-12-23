@@ -57,7 +57,7 @@
     "Tier 5 support: cut it from an Uncut Support Gem of level 5 or higher, which start dropping in zones of area level 55+. Supports have no character level requirement."
    ]
   ],
-  "note": "7,357 DPS (41 Spirit). One stays in the front line with the Boars: it keeps the Brute Muster kind and gives you Shattering Roar. Its command (Q) has a 3 s cooldown: Intimidate = +10% army damage. Gem tier 13.",
+  "note": "7,702 DPS (41 Spirit). One stays in the front line with the Boars: it keeps the Brute Muster kind and gives you Shattering Roar. Its command (Q) has a 3 s cooldown: Intimidate = +10% army damage. Gem tier 13.",
   "lv": "Uncut 13 · zone 53+ · char 52",
   "lvtip": "Tier 13 skill gem: cut it from an Uncut Skill Gem of level 13 or higher. Those start dropping in zones of area level 53+. Equipping it needs character level 52."
  },
@@ -119,7 +119,7 @@
     "Tier 2 support: cut it from an Uncut Support Gem of level 2 or higher, which start dropping in zones of area level 16+. Supports have no character level requirement."
    ]
   ],
-  "note": "Each fire spell cast spawns up to 2; Flame Wall always spawns 2. Limit 12, 6.3 s each (the tree adds +2 limit and duration). 4,274 DPS per spirit → about 51,283 with all 12 alive while you hold E (Flame Wall) — your best damage per Spirit by far. Gem tier 4.",
+  "note": "Each fire spell cast spawns up to 2; Flame Wall always spawns 2. Limit 12, 6.3 s each (the tree adds +2 limit and duration). 4,482 DPS per spirit → about 53,787 with all 12 alive while you hold E (Flame Wall) — your best damage per Spirit by far. Gem tier 4.",
   "lv": "Uncut 4 · zone 11+ · char 10",
   "lvtip": "Tier 4 skill gem: cut it from an Uncut Skill Gem of level 4 or higher. Those start dropping in zones of area level 11+. Equipping it needs character level 10."
  },
@@ -142,14 +142,14 @@
   "sub": "3–5 permanent swarms, untargetable",
   "sup": [
    [
-    "Feeding Frenzy II",
-    "int",
+    "Pure Brutality",
+    "str",
     null,
     null,
     null,
-    "35% more minion damage; they take 30% more damage. In every minion's best measured set. Gem tier 4: cut it from an Uncut Support Gem of level 4+. Until then: Feeding Frenzy I.",
-    "Uncut 4 · zone 45+",
-    "Tier 4 support: cut it from an Uncut Support Gem of level 4 or higher, which start dropping in zones of area level 45+. Supports have no character level requirement."
+    "Gain extra Physical damage, less elemental (the 1.0 name of Brutality III). Gem tier 5: cut it from an Uncut Support Gem of level 5+. Until then: Brutality II (or I).",
+    "Uncut 5 · zone 55+",
+    "Tier 5 support: cut it from an Uncut Support Gem of level 5 or higher, which start dropping in zones of area level 55+. Supports have no character level requirement."
    ],
    [
     "Concentrated Area",
@@ -192,7 +192,7 @@
     "Tier 5 support: cut it from an Uncut Support Gem of level 5 or higher, which start dropping in zones of area level 55+. Supports have no character level requirement."
    ]
   ],
-  "note": "5,993 DPS per swarm in PoB, which counts only one; you get 5 at gem level 17+ (unverified in game — guides call it utility). Breaks armour and poisons. Not Undead. Gem tier 4.",
+  "note": "4,889 DPS per swarm in PoB, which counts only one; you get 5 at gem level 17+ (unverified in game — guides call it utility). Breaks armour and poisons. Not Undead. Gem tier 4. <b>1.0.1:</b> the game now counts the Swarm as undamageable minions, so Feeding Frenzy (and Meat Shield, Elemental Army) can no longer support it — Pure Brutality is the best of every support PoB knows (+30% vs Feeding Frenzy II's +35%).",
   "lv": "Uncut 4 · zone 11+ · char 10",
   "lvtip": "Tier 4 skill gem: cut it from an Uncut Skill Gem of level 4 or higher. Those start dropping in zones of area level 11+. Equipping it needs character level 10."
  },
@@ -201,7 +201,7 @@
   "name": "Skeletal Sniper",
   "kind": "spirit",
   "spirit": "26",
-  "sub": "×4 — Muster kind + Gas Arrow (combo key 1, see ⑤ How to play)",
+  "sub": "×2 — Muster kind + Gas Arrow (combo key 1, see ⑤ How to play)",
   "sup": [
    [
     "Feeding Frenzy II",
@@ -254,7 +254,7 @@
     "Tier 1 support: cut it from an Uncut Support Gem of level 1 or higher, which start dropping in zones of area level 1+. Supports have no character level requirement."
    ]
   ],
-  "note": "2,721 DPS each with their arrows, 10,885 for all 4 (26 Spirit each), and a Muster kind. Their real job is the command: Gas Arrow — each Sniper drops a poison gas cloud. In 1.0 a cloud explodes only when a Detonator hits it (Flame Wall and ignited enemies no longer do): your Arsonist's Explosive Demise. Each cloud explodes for 630% attack damage, all fire: 24,134 to everything in it. 4 clouds per combo = 96,535 damage; at most one combo every 3.1 s, and in practice as often as your mana allows (Gas Arrow costs ~124 mana). Fire supports on purpose: never Pure Brutality here — it makes the Sniper deal no elemental damage, so the explosion would do 0. Gem quality adds up to 50% more fire damage on the command (PoB doesn't count it — worth a Gemcutter's Prism).",
+  "note": "2,849 DPS each with their arrows, 5,699 for all 2 (26 Spirit each), and a Muster kind. Their real job is the command: Gas Arrow — each Sniper drops a poison gas cloud. In 1.0 a cloud explodes only when a Detonator hits it (Flame Wall and ignited enemies no longer do): your Arsonist's Explosive Demise. Each cloud explodes for 630% attack damage, all fire: 25,297 to everything in it. 2 clouds per combo = 50,593 damage; at most one combo every 3.1 s, and in practice as often as your mana allows (Gas Arrow costs ~124 mana). Fire supports on purpose: never Pure Brutality here — it makes the Sniper deal no elemental damage, so the explosion would do 0. Gem quality adds up to 50% more fire damage on the command (PoB doesn't count it — worth a Gemcutter's Prism). <b>To test (1.0.1):</b> the new Toxic Residue support lets projectiles passing through a poison cloud poison, with more poison magnitude — PoB doesn't have it yet. If you get it, try it in place of Fire Attunement (which only helps the combo) and compare your damage on a boss.",
   "lv": "Uncut 1 · zone 1+ · char 1",
   "lvtip": "Tier 1 skill gem: cut it from an Uncut Skill Gem of level 1 or higher. Those start dropping in zones of area level 1+. Equipping it needs character level 1."
  },
@@ -316,7 +316,7 @@
     "Tier 1 support: cut it from an Uncut Support Gem of level 1 or higher, which start dropping in zones of area level 1+. Supports have no character level requirement."
    ]
   ],
-  "note": "The detonator. Its command, Explosive Demise, blows up one of your minions — your Skeletal Warrior, because Sacrificial Lamb II makes it the target — and since 1.0 that exploding minion counts as a Detonator: every gas cloud within 2.4 m explodes. The blast itself hits for 6,973 (~114 mana a press). Its bombs add 2,521 DPS and it is a sixth Muster kind. 34 Spirit. Gem tier 3.",
+  "note": "The detonator. Its command, Explosive Demise, blows up one of your minions — your Skeletal Warrior, because Sacrificial Lamb II makes it the target — and since 1.0 that exploding minion counts as a Detonator: every gas cloud within 2.4 m explodes. The blast itself hits for 7,309 (~114 mana a press). Its bombs add 2,641 DPS and it is a sixth Muster kind. 34 Spirit. Gem tier 3.",
   "lv": "Uncut 3 · zone 7+ · char 6",
   "lvtip": "Tier 3 skill gem: cut it from an Uncut Skill Gem of level 3 or higher. Those start dropping in zones of area level 7+. Equipping it needs character level 6."
  },
@@ -325,7 +325,7 @@
   "name": "Summon Spectre",
   "kind": "spirit",
   "spirit": "66",
-  "sub": "→ ×4 Diretusk Boar · Act 3 Chimeral Wetlands / Infested Barrens · skill 1 · your main army",
+  "sub": "→ ×5 Diretusk Boar · Act 3 Chimeral Wetlands / Infested Barrens · skill 1 · your main army",
   "sup": [
    [
     "Muster",
@@ -378,7 +378,7 @@
     "Tier 1 support: cut it from an Uncut Support Gem of level 1 or higher, which start dropping in zones of area level 1+. Supports have no character level requirement."
    ]
   ],
-  "note": "14,136 DPS each, 56,543 for all 4 (66 Spirit each) — 226 damage per Spirit fully supported, the best of every minion and spectre tested (Brute 192, Sun Clan Scavenger 222, Tombshrieker 180, Excavator 157). Tankiest front line too (14,656 EHP each). Bind one, then add copies with Spirit.",
+  "note": "14,850 DPS each, 74,250 for all 5 (66 Spirit each) — 226 damage per Spirit fully supported, the best of every minion and spectre tested (Brute 192, Sun Clan Scavenger 222, Tombshrieker 180, Excavator 157). Tankiest front line too (14,656 EHP each). Bind one, then add copies with Spirit.",
   "lv": "Uncut 7 · zone 23+ · char 22",
   "lvtip": "Tier 7 skill gem: cut it from an Uncut Skill Gem of level 7 or higher. Those start dropping in zones of area level 23+. Equipping it needs character level 22. (Spectre tier from the 1.0 patch notes — the gem is not in PoB's data yet.)"
  },
@@ -440,7 +440,7 @@
     "Tier 4 support: cut it from an Uncut Support Gem of level 4 or higher, which start dropping in zones of area level 45+. Supports have no character level requirement."
    ]
   ],
-  "note": "3,129 DPS for 0 Spirit. Front-line body — and the minion your Arsonist explodes inside the gas (Sacrificial Lamb II in place of Hulking Minions). It revives a few seconds later.",
+  "note": "3,275 DPS for 0 Spirit. Front-line body — and the minion your Arsonist explodes inside the gas (Sacrificial Lamb II in place of Hulking Minions). It revives a few seconds later.",
   "lv": "from sceptre",
   "lvtip": "Not a gem drop: every Sceptre grants it (implicit \"Grants Skill: Skeletal Warrior Minion\"), so you have it at character level 1."
  },
@@ -483,7 +483,7 @@
   "spirit": null,
   "sub": "W — targets a skeleton, no corpse",
   "sup": [],
-  "note": "Biggest button: +49% army damage. Gem tier 5.",
+  "note": "Biggest button: +48% army damage. Gem tier 5.",
   "lv": "Uncut 5 · zone 15+ · char 14",
   "lvtip": "Tier 5 skill gem: cut it from an Uncut Skill Gem of level 5 or higher. Those start dropping in zones of area level 15+. Equipping it needs character level 14."
  },
@@ -494,7 +494,7 @@
   "spirit": null,
   "sub": "Right-click — on rares and bosses",
   "sup": [],
-  "note": "+12% army damage. Gem tier 7.",
+  "note": "+11% army damage. Gem tier 7.",
   "lv": "Uncut 7 · zone 23+ · char 22",
   "lvtip": "Tier 7 skill gem: cut it from an Uncut Skill Gem of level 7 or higher. Those start dropping in zones of area level 23+. Equipping it needs character level 22."
  }
