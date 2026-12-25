@@ -131,3 +131,5 @@ support, Spirit gem, ascendancy node and passive must win a fresh measurement.
   PoB code and compare numbers. Update HANDOFF (START HERE + history) and README. Zip and deliver.
 - Tell Adam plainly what was NOT measured and what to check in game.
 - Command skills cost mana and PoB ignores it: read the costs off the in-game tooltip (or Data/Skills levels) and budget mana per second for the whole boss rotation (curses + spam skill + commands) against regen before valuing a combo or cooldown supports.
+- After every patch: git fetch PoB and diff (gem fixes like Pure Brutality and tree/quest data change the army choice); read patch notes for support-restriction changes (e.g. undamageable minions).
+- Bump GAME ('1.0.1') in the patch-notes watch script (checklist_template.html) to the PoE2 version the guide now covers; ask Adam for the watch's "Copy summary for Claude" text.

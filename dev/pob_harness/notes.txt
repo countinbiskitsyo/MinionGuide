@@ -1,13 +1,12 @@
-MinionGuide v3.25 (guide and PoB code share one version number) - Druid / Shaman mass summoner (PoE2 1.0)
-Measured in PoB-PoE2 dev (2026-12-12, 868135a) with three local 1.0 fixes:
- 1) Muster counts Undead kinds (PoB still uses the old stat).
- 2) Spectre hidden damage scaling applies to attacks only (1.0 bugfix) - PoB overstates spell spectres ~3x.
- 3) Charm slot cap raised from 3 to 6 (1.0) - PoB still caps at 3, which hides Sacred Flow Spirit above 3 slots.
+MinionGuide v3.27 (guide and PoB code share one version number) - Druid / Shaman mass summoner (PoE2 1.0)
+Measured in PoB-PoE2 dev (2026-12-23, 253ac8a - includes the Pure Brutality fix and 1.0 quest-reward passives) with one local fix:
+ Spectre hidden damage scaling applies to attacks only (1.0 bugfix) - PoB overstates spell spectres ~3x.
+Quest rewards are now passive-tree nodes: all fixed ones allocated (+110 Spirit incl. Uhtred's Boon); Clan Relics = +1 Charm Slot.
 Gear here is an EXAMPLE full Energy Shield set plus a rare Energy Shield shield in the off-hand with realistic top rolls (ES beat Life by measurement). Config caps all resistances at 75% - that is your gear's job.
-Charm slots (6 = max): Bijouborne belt (3 + 2) + Act 2 Valley of the Titans relic reward (+1, set in Config > Quest Rewards). Sacred Flow = +240 Spirit. No Bijouborne: rare 3-slot belt + Rune of Liberation in the sceptre = 5 slots.
+Charm slots (6 = max): Bijouborne belt (3 + 2) + Act 2 Clan Relics (+1 Charm Slot - pick it on the tree). Sacred Flow = +240 Spirit. No Bijouborne: rare 3-slot belt + Rune of Liberation in the sceptre = 5 slots.
 
-Army: 4x Diretusk Boar spectre (bind in Act 3), 1x Skeletal Brute, Raging Spirits (spawned by holding Flame Wall), Ravenous Swarm,
-4x Skeletal Sniper (Gas Arrow command; fire supports - never Pure Brutality, it makes the explosion deal 0), 1x Skeletal Arsonist (detonator),
+Army: 5x Diretusk Boar spectre (bind in Act 3), 1x Skeletal Brute, Raging Spirits (spawned by holding Flame Wall), Ravenous Swarm (Pure Brutality - Feeding Frenzy can't support it since 1.0.1),
+2x Skeletal Sniper (Gas Arrow command; fire supports - never Pure Brutality, it makes the explosion deal 0), 1x Skeletal Arsonist (detonator),
 Skeletal Warrior (granted by the sceptre - Sacrificial Lamb II makes it the minion the Arsonist explodes; supports are in the sceptre's skill group), Skeletal Cleric.
 Keys (6): E hold Flame Wall (gem level 1: 2 Raging Spirits per cast) - W Pain Offering - Q Shattering Roar - Right-click Vulnerability
 - combo: Gas Arrow (Snipers) then Explosive Demise (Arsonist). In 1.0 gas clouds explode ONLY when a Detonator hits them (not Flame Wall/ignite);

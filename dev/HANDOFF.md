@@ -6,7 +6,7 @@
 **Session start:** `git clone https://github.com/countinbiskitsyo/MinionGuide`, read this file, rebuild with `python3 dev/source/build_index.py`.
 Ask which version the site shows before assuming earlier zips were uploaded.
 
-**Current versions:** Guide **v3.25** (see the v3.21/v3.22 sections at the end) (PoE2 1.0, Druid / Shaman; the Boss guide is now a TAB inside index.html) · PoB code = same number (v3.25; separate PoB numbering dropped).
+**Current versions:** Guide **v3.27** (see the v3.21/v3.22 sections at the end) (PoE2 1.0, Druid / Shaman; the Boss guide is now a TAB inside index.html) · PoB code = same number (v3.27; separate PoB numbering dropped).
 
 **NEW LEAGUE / NEW PATCH:** follow `dev/LEAGUE_START.md` step by step (full re-evaluation: class, army, supports, buttons, tree incl.
 minion survival and notables PoB can't measure). Adam's page has a **New league kit ⤓** button (page footer, next to Clear all ticks) that
@@ -925,3 +925,34 @@ progress.json, dev/HANDOFF.md, README.md, dev/pob_harness/* (fetched from GitHub
   priority (W > Vulnerability > combo), first-hours check, gear (mana regen on rings #2, amulet #4, sceptre #3 as DAMAGE; mana
   flask required), stat priority manareg row = 1.020 (combo value of +6.4 mana/s), army table shows per-combo damage, boss tip.
   ENV46 = ENV45 with Bidding II. notes.txt has the mana paragraph.
+
+## v3.26 (2026-12-23) — 1.0.1 patch + PoB update
+- PoB: new worktree /home/claude/pob2n at origin/dev 253ac8a (106 commits newer: Muster undead count + 6 charm slots fixed upstream,
+  Pure Brutality MORE restored, quest rewards are tree nodes). Only local change: hidden level scaling ModFlag.Attack (CalcPerform:1314).
+  final.lua: QUESTN=1 allocates all non-multiple-choice quest nodes (+10 Spirit Uhtred's Boon, Vorana +5% res, Medved 5% life/mana) and
+  adds "+1 Charm Slot / 30% increased Charm Charges Gained" (Clan Relics) via customMods. SWSUP env for Swarm supports. ENV47.
+- 1.0.1: Ravenous Swarm now counts as undamageable -> Feeding Frenzy can't support it. swsup.lua: Pure Brutality best (+30.4% vs FF2 +35%).
+- 1.0.1: Puppet Master suffix on sceptres (8 s stacks; +10% command dmg, +3% minion skill speed per stack) — combos too rare (mana) -> skip.
+- 1.0.1: Toxic Residue (projectiles through poison clouds poison, more magnitude) — not in PoB; guide says test vs Fire Attunement on Sniper.
+- Mind Over Matter = 50% less Mana Recovery Rate (mom3.lua: regen 29.8 -> 59.6 without it; EHP -4.4%, max hit -7.4%) -> keep, gear fixes mana.
+- armymix3 (new PoB, mana-limited combo at +10.3 mana/s surplus): 5 Boars + 1 Brute + 2 Snipers + Arsonist + Swarm = 152,242 + ~2.5k
+  vs v3.25 mix 147,783 (+4.7%). 490 Spirit: B5 R1 S1 A1 (-6%); 450: B4 R2 S1 A1 (-10%). Free-mana best would be B4 R2 S4 A1 W0.
+- Final: Spirit 528/530, EHP 111,772, Life 1,503, mana 828, regen 29.8. statprio.tsv still from old PoB (2026-12-14).
+- 1.0.1 items with no effect here: Prospero's Coin mod buffs (incl. a Turning of the Seasons coin mod — not the ascendancy node), ring
+  fire/chaos damage buffs (player only), Herald of Plague/Contagion (player poison), trap changes, Intimidate skill. Tree notables added
+  in 1.0.1 (Harmony of Elements +1% max res, Burnout +1 fire skill level) are NOT in PoB yet — re-check when PoB ships 1.0.1 tree data.
+
+## Delivery rule (from v3.27 on)
+- GitHub's web upload takes at most 100 files per commit. Zips are now cumulative vs the LAST UPLOADED version (baseline snapshot
+  /home/claude/mg_base = v3.26 as uploaded 2026-12-23), not vs v2.42. After each confirmed upload, refresh mg_base.
+- Hard cap: 99 files per zip. If a delivery would exceed it, pack the dev/pob_harness changes into one file (dev/pob_harness_update.zip).
+
+## v3.27 (2026-12-25) — patch-notes watch
+- checklist_template.html: own <script> block (IIFE) + #pnVer header pill, #pnBanner, #pnDlg. Reuses MirrorFilter's Cloudflare worker
+  https://mirrorfilter-patchnotes.adamandlisag.workers.dev?src=<encoded posts URL> ({ok,json:{data:[{id,title,createTime,content}]}}).
+- localStorage: mg-pn-seen (last-seen id), mg-pn-last (last fetch ms, 3 h throttle), mg-pn-off ('1' = watch off),
+  mg-pn-cache ({checked,latest,unread:[{id,title,time,text}] max 6,error}). First run marks newest as seen. Never edits the guide.
+- Keywords from guide data: gems + supports (base name without I/II/III too), spectres (lev rows), ascendancy nodes, tree notables,
+  named uniques/items, build terms + generic terms. GAME constant ('1.0.1') in the script = PoE2 version the guide was written for — bump it.
+- Test: dev harness pntest.py style (Playwright route-mocking the worker); window.__PN_DELAY__ overrides the 5 s delay.
+- Fixed: army table "4 copies" -> 2 Snipers; footer PoB date.

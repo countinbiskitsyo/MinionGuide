@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>MinionGuide — Minion Army Shaman v3.26</title>
+<title>MinionGuide — Minion Army Shaman v3.27</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
@@ -237,6 +237,29 @@ details.boss>summary::before{transform:none!important}details.boss[open]>summary
 @media print{html,body.plist{background:#fff!important}body.plist>*:not(#shopPrint){display:none!important}body.plist #shopPrint{display:flex!important;height:9.9in;align-items:center;justify-content:center;flex-direction:column}#shopPrint table{border-collapse:collapse;font:10.5pt Helvetica,Arial,sans-serif}#shopPrint td,#shopPrint th{border-bottom:1px solid #bbb;padding:3px 10px;text-align:left}#shopPrint h1{font:bold 17pt Helvetica,Arial,sans-serif;margin:0 0 2px}#shopPrint p{font:9pt Helvetica,Arial,sans-serif;margin:0 0 10px;color:#444}@page{size:letter;margin:.4in}}
 #shopPrint{display:none}
 table.shop{width:100%;border-collapse:collapse;font-size:15px}table.shop th,table.shop td{text-align:left;padding:6px 10px;border-bottom:1px solid rgba(0,0,0,.1);vertical-align:top}table.shop th{font-family:Cinzel,Georgia,serif;font-size:13px}table.shop td:first-child,table.shop th:first-child{width:2em;text-align:center}@media (max-width:600px){table.shop{font-size:13px}table.shop th,table.shop td{padding:5px 4px}table.shop td:nth-child(3),table.shop th:nth-child(3){display:none}}
+
+.hero .pnver{display:inline-block;margin:8px 0 0 6px;font-size:13px;border:1px solid var(--line);border-radius:20px;padding:1px 10px;background:transparent;color:inherit;cursor:pointer;font:inherit;font-size:13px;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;vertical-align:bottom}
+.hero .pnver.amber{border-color:#d08a12;background:#f6c24333;color:inherit}
+.hero .pnver.off{opacity:.6}
+#pnBanner{position:fixed;right:16px;bottom:16px;z-index:60;max-width:min(420px,calc(100vw - 32px));background:var(--surface);color:var(--ink);border:1px solid #d08a12;border-left:6px solid #d08a12;border-radius:10px;padding:10px 12px;box-shadow:0 6px 24px #0004;font-size:14px}
+#pnBanner .row{display:flex;gap:8px;margin-top:8px;justify-content:flex-end}
+#pnDlg{max-width:min(860px,94vw);width:860px;max-height:88vh;padding:0}
+#pnDlg .pnhead{position:sticky;top:0;background:var(--surface);padding:12px 16px;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px;align-items:center;z-index:1}
+#pnDlg .pnhead h3{margin:0;flex:1 1 220px;font-size:17px}
+#pnDlg .pnbody{padding:10px 16px 16px}
+#pnDlg .pnpost{border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:10px 0}
+#pnDlg .pnpost h4{margin:0 0 2px;font-size:15px}
+#pnDlg .pnmeta{font-size:12.5px;color:var(--muted);margin-bottom:6px}
+#pnDlg .pnmeta a{color:var(--focus)}
+#pnDlg ul.pnl{margin:4px 0 0;padding-left:0;list-style:none}
+#pnDlg ul.pnl li{padding:5px 0;border-top:1px dashed var(--line);font-size:14px;line-height:1.4}
+#pnDlg mark{background:#f6c24366;color:inherit;border-radius:3px;padding:0 1px}
+#pnDlg .pnchip{display:inline-block;font-size:11.5px;border-radius:10px;padding:0 7px;margin:0 4px 2px 0;background:var(--surface2);border:1px solid var(--line);white-space:nowrap}
+#pnDlg .pnchip.g{border-color:var(--gold)}
+#pnDlg .pnfoot{font-size:12.5px;color:var(--muted);margin-top:8px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+#pnDlg label{display:inline-flex;gap:6px;align-items:center;font-weight:400;font-size:13px;margin:0;white-space:nowrap}
+#pnDlg input[type=checkbox]{width:auto;margin:0;padding:0}
+@media (max-width:600px){ #pnDlg .pnhead h3{flex-basis:100%} #pnDlg{width:94vw} .hero .pnver{margin-left:0} }
 </style>
 </head>
 <body>
@@ -244,27 +267,28 @@ table.shop{width:100%;border-collapse:collapse;font-size:15px}table.shop th,tabl
   <header class="hero">
     <h1>Minion Army Druid — Shaman</h1>
     <p>Path of Exile 2 1.0 guide and checklist. Tick each gem, support, ascendancy point and tree phase as you get it.</p>
-    <span class="ver" data-tip="Guide version — the PoB code always matches it."><b>Guide v3.26</b> <span class="dim">· updated 2026-12-23</span></span>
+    <span class="ver" data-tip="Guide version — the PoB code always matches it."><b>Guide v3.27</b> <span class="dim">· updated 2026-12-25</span></span>
+    <button type="button" class="pnver" id="pnVer" data-tip="Patch-notes watch: checks the official PoE2 patch notes and lists only the lines that touch this build. Click to review or switch it off.">Guide for PoE2 1.0.1</button>
     <div class="total"><div class="label"><span id="totText">Collected 0 of 0</span><span id="totPct">0%</span></div><div class="bar"><i id="totBar"></i></div></div>
   </header>
   <div class="tabs" role="tablist" aria-label="Guide"><button type="button" role="tab" id="tabBuild" aria-selected="true" aria-controls="main">Build guide</button><button type="button" role="tab" id="tabBoss" aria-selected="false" aria-controls="bossMain" data-tip="Fight-by-fight boss tactics for this build.">Boss guide</button></div>
   <nav class="top" aria-label="Sections">
     <div class="navscroll" id="nav"></div><div class="navscroll" id="bossNav" hidden></div>
-    <button class="tog" id="pobBtn" type="button" aria-expanded="false" aria-controls="pobPanel" data-tip="Copies the Path of Building code (guide v3.26) to your clipboard.">Copy PoB code</button>
+    <button class="tog" id="pobBtn" type="button" aria-expanded="false" aria-controls="pobPanel" data-tip="Copies the Path of Building code (guide v3.27) to your clipboard.">Copy PoB code</button>
     <button class="tog" id="openAll" type="button" data-tip="Open every boss on this page.">Expand all</button>
     <button class="tog" id="closeAll" type="button" data-tip="Close every boss on this page.">Collapse all</button>
     <button class="tog" id="hideBtn" type="button" aria-pressed="false" data-tip="Hide everything you have already ticked, leaving only what you still need.">Hide collected</button>
     <button class="tog" id="syncBtn" type="button" data-tip="Optional: back up your ticks to your GitHub account.">Sync</button>
   </nav>
   <div class="status" id="status" role="status">Saved on this device only.</div>
-  <dialog id="pobDlg" aria-label="Path of Building code"><b>Path of Building code — guide v3.26</b><div class="meta">Copied to your clipboard. If not, it's selected below: press Ctrl+C. In PoB: Import/Export Build → paste → Import.</div><textarea id="pobText" readonly aria-label="Path of Building code"></textarea><button type="button" class="tog" id="pobClose">Close</button></dialog>
+  <dialog id="pobDlg" aria-label="Path of Building code"><b>Path of Building code — guide v3.27</b><div class="meta">Copied to your clipboard. If not, it's selected below: press Ctrl+C. In PoB: Import/Export Build → paste → Import.</div><textarea id="pobText" readonly aria-label="Path of Building code"></textarea><button type="button" class="tog" id="pobClose">Close</button></dialog>
   <div id="toast" role="status" aria-live="polite"></div>
   <main id="main"></main>
   <main id="bossMain" hidden>
 __BOSS__
   </main>
   <div class="foot">
-    <p>Measured in Path of Building PoE2 1.0 (dev, 2026-12-12) with three 1.0 fixes applied · fan-made, not affiliated with Grinding Gear Games</p>
+    <p>Measured in Path of Building PoE2 1.0 (dev, 2026-12-23) with one 1.0 fix applied · fan-made, not affiliated with Grinding Gear Games</p>
     <button class="tog" id="kitBtn" type="button" data-tip="Starting a new league or patch? Download this zip and send it to Claude: the full re-evaluation procedure, the handoff, the measurement scripts, a snapshot of the current build, the PoB code and your progress.">New league kit ⤓</button>
     <button class="danger" id="resetBtn" type="button">Clear all ticks</button>
   </div>
@@ -278,6 +302,9 @@ __BOSS__
   <div class="drow"><button class="danger" id="tokForget">Remove token from this device</button><button class="tog" id="dlgClose">Close</button></div>
   <p class="dnote">The token is stored only in this browser. Your ticks are kept in a secret Gist on your GitHub account.</p>
 </dialog>
+
+<div id="pnBanner" hidden role="status" aria-live="polite"><b>New PoE2 patch notes</b><div id="pnBanTxt"></div><div class="row"><button class="tog" id="pnBanReview" type="button">Review</button><button class="tog" id="pnBanClose" type="button">Later</button></div></div>
+<dialog id="pnDlg" aria-labelledby="pnTitle"><div class="pnhead"><h3 id="pnTitle">Patch notes vs this guide</h3><button class="tog" id="pnCopy" type="button">Copy summary for Claude</button><button class="tog" id="pnRead" type="button">Mark all read</button><button class="tog" id="pnClose" type="button">Close</button></div><div class="pnbody"><div id="pnList"></div><div class="pnfoot"><label><input type="checkbox" id="pnOn"> Watch for new patch notes</label><button class="tog" id="pnCheck" type="button">Check now</button><span id="pnStat"></span></div></div></dialog>
 <div id="tip" role="tooltip" hidden></div>
 <script id="guide-data" type="application/json">__DATA__</script>
 <script>
@@ -530,6 +557,99 @@ document.getElementById('tokSave').addEventListener('click',async()=>{
 document.getElementById('syncNow').addEventListener('click',async()=>{ if(!token){dlgMsg.textContent='Not connected yet.';return;} dlgMsg.textContent='Syncing…'; await pull(); dlgMsg.textContent=statusEl.textContent; });
 document.getElementById('tokForget').addEventListener('click',()=>{ token=null; gistId=null; connected=false; try{localStorage.removeItem(TK); localStorage.removeItem(GK);}catch(e){} dlgMsg.textContent='Token removed from this device. Your ticks stay on GitHub and on this device.'; setStatus('Saved on this device only.'); });
 if(token) pull(); else setStatus('Saved on this device only. Tap “Sync” to connect GitHub.');
+})();
+</script>
+<script>
+(function(){
+const WORKER='https://mirrorfilter-patchnotes.adamandlisag.workers.dev';
+const POSTS='https://pathofexile2.com/internal-api/community/posts?limit=40&offset=0&sort=new&tags[]=patch-notes';
+const POST_URL=id=>'https://pathofexile2.com/community/post/'+id;
+const GAME='1.0.1', GUIDE=(document.querySelector('.hero .ver b')||{}).textContent||'Guide';
+const K={seen:'mg-pn-seen',last:'mg-pn-last',off:'mg-pn-off',cache:'mg-pn-cache'};
+const THROTTLE=3*3600e3, DELAY=window.__PN_DELAY__!=null?window.__PN_DELAY__:5000, MAXP=6;
+const ls={g:k=>{try{return localStorage.getItem(k)}catch(e){return null}},s:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}},r:k=>{try{localStorage.removeItem(k)}catch(e){}}};
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const strip=h=>{const d=document.createElement('div');d.innerHTML=h;return d.textContent||''};
+const rx=t=>t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+const D=JSON.parse(document.getElementById('guide-data').textContent);
+const items=new Map();
+const add=(name,group,generic)=>{name=strip(name).replace(/\s+/g,' ').trim();if(name.length<3||items.has(name.toLowerCase()))return;items.set(name.toLowerCase(),{name,group,generic})};
+(D.gems||[]).forEach(g=>{add(g.name,'gem');(g.sup||[]).forEach(x=>add(x[0],'support'))});
+(D.lev||[]).forEach(r=>{const m=/<b>([^<]+)<\/b>/.exec(r[1]||'');if(m&&!/none/i.test(m[1]))add(m[1],'spectre')});
+['Tombshrieker'].forEach(n=>{if(JSON.stringify(D.lev||'').includes(n))add(n,'spectre')});
+(D.asc||[]).forEach(r=>{const m=/<b>([^<]+)<\/b>/.exec(r[1]||'');if(m)add(m[1],'ascendancy')});
+(D.tree||[]).forEach(r=>{const m=/<b>([^<]+)<\/b>/.exec(r[2]||'');if(m)add(m[1],'notable')});
+const all=JSON.stringify(D);
+['Bijouborne','Silks of Veneration','Elevore','Oakswarn','Rune of Liberation'].forEach(n=>{if(all.includes(n))add(n,'item')});
+['Flame Wall','Pain Offering','Vulnerability','Shattering Roar','Sacrificial Lamb','Gas Arrow','Explosive Demise','Mind Over Matter','Detonator','Sceptre','Energy Shield'].forEach(n=>{if(all.includes(n))add(n,'build')});
+['minion','spectre','skeleton','skeletal','zombie','companion','spirit','reservation','command','druid','shaman','offering','persistent buff','undead','poison cloud','sceptre'].forEach(n=>{if(!items.has(n))items.set(n,{name:n,group:'term',generic:true})});
+const MATCH=[...items.values()].map(it=>({it,re:new RegExp('\\b'+rx(it.name)+(it.generic?'\\w*':'\\b'),'gi')}));
+[...items.values()].forEach(it=>{const m=/^(.+?) (I|II|III)$/.exec(it.name);if(m&&!items.has(m[1].toLowerCase()))MATCH.push({it,re:new RegExp('\\b'+rx(m[1])+'\\b(?! I)','gi')})});
+function flat(n){if(n==null)return'';if(typeof n==='string')return n;if(Array.isArray(n))return n.map(flat).join('');
+ const t=n.type,c=flat(n.content);
+ if(t==='text')return n.text||'';if(t==='hardBreak')return'\n';if(t==='listItem')return'\n• '+c.replace(/^\n+/,'');
+ if(t==='doc')return c;return'\n'+c+'\n'}
+function postText(p){let c=p.content;if(typeof c==='string'){try{c=JSON.parse(c)}catch(e){return strip(c)}}return flat(c)}
+function hits(text){const out=[];const seen=new Set();
+ text.split('\n').map(l=>l.replace(/\s+/g,' ').trim()).filter(l=>l.length>2).forEach(l=>{if(seen.has(l))return;const on=[];
+  MATCH.forEach(m=>{m.re.lastIndex=0;if(m.re.test(l))on.push(m.it)});
+  const spec=[...new Set(on.filter(x=>!x.generic))];const gen=on.filter(x=>x.generic&&!spec.some(s2=>s2.name.toLowerCase().includes(x.name)));
+  if(on.length){seen.add(l);out.push({line:l,items:spec.concat(gen)})}});return out}
+function mark(l){const r=[];MATCH.forEach(m=>{m.re.lastIndex=0;let x;while((x=m.re.exec(l))){r.push([x.index,x.index+x[0].length]);if(!x[0].length)break}});r.sort((a,b)=>a[0]-b[0]||b[1]-a[1]);let o='',p=0;r.forEach(([a,b])=>{if(a<p)return;o+=esc(l.slice(p,a))+'<mark>'+esc(l.slice(a,b))+'</mark>';p=b});return o+esc(l.slice(p))}
+const btn=document.getElementById('pnVer'),ban=document.getElementById('pnBanner'),dlg=document.getElementById('pnDlg'),list=document.getElementById('pnList'),stat=document.getElementById('pnStat'),onBox=document.getElementById('pnOn');
+let cache=null;try{cache=JSON.parse(ls.g(K.cache)||'null')}catch(e){}
+const isOff=()=>ls.g(K.off)==='1';
+function analysed(){return (cache&&cache.unread||[]).map(p=>Object.assign({},p,{hits:hits(p.text)}))}
+function header(){const u=analysed(),m=u.filter(p=>p.hits.length);
+ let t='Guide for PoE2 '+GAME;if(cache&&cache.latest)t+=' · latest: '+cache.latest.title;
+ if(isOff())t+=' · watch off';else if(u.length)t+=' · '+u.length+' unread'+(m.length?' ('+m.length+' touch the build)':'');
+ btn.textContent=t;btn.classList.toggle('amber',!isOff()&&m.length>0);btn.classList.toggle('off',isOff());}
+function toast(t){const e=document.getElementById('toast');if(!e)return;e.textContent=t;e.style.opacity=1;clearTimeout(toast.t);toast.t=setTimeout(()=>e.style.opacity=0,4000)}
+function showBanner(){const u=(cache&&cache.unread)||[];if(!u.length||isOff()){ban.hidden=true;return}
+ document.getElementById('pnBanTxt').textContent=u.map(p=>p.title).join(' · ');ban.hidden=false}
+function render(){const u=analysed();onBox.checked=!isOff();
+ if(!u.length){list.innerHTML='<p class="sub">No unread patch notes.'+(cache&&cache.latest?' Latest: <a href="'+POST_URL(cache.latest.id)+'" target="_blank" rel="noopener">'+esc(cache.latest.title)+' ↗</a>':'')+'</p>';}
+ else list.innerHTML=u.map(p=>'<div class="pnpost"><h4>'+esc(p.title)+'</h4><div class="pnmeta">'+(p.time?new Date(p.time*1000).toLocaleDateString()+' · ':'')+'<a href="'+POST_URL(p.id)+'" target="_blank" rel="noopener">Open post ↗</a> · '+p.hits.length+' line'+(p.hits.length===1?'':'s')+' touch the guide</div>'+
+  (p.hits.length?'<ul class="pnl">'+p.hits.map(h=>'<li>'+h.items.map(i=>'<span class="pnchip'+(i.generic?'':' g')+'">'+esc(i.name)+'</span>').join('')+'<br>'+mark(h.line)+'</li>').join('')+'</ul>':'<p class="sub" style="margin:4px 0 0">Nothing in this post touches the guide.</p>')+'</div>').join('');
+ stat.textContent=cache&&cache.checked?'Last checked '+new Date(cache.checked).toLocaleString():'Not checked yet';
+ if(cache&&cache.error)stat.textContent+=' · last error: '+cache.error;}
+function summary(){const u=analysed();let o='PoE2 patch notes vs MinionGuide ('+GUIDE+', written for PoE2 '+GAME+')\n';
+ if(!u.length)return o+'\nNo unread posts.\n';
+ u.forEach(p=>{o+='\n## '+p.title+'\n'+POST_URL(p.id)+'\n';if(!p.hits.length){o+='(no lines touch the guide)\n';return}
+  const g=new Map();p.hits.forEach(h=>h.items.forEach(i=>{if(!g.has(i.name))g.set(i.name,[]);g.get(i.name).push(h.line.replace(/^• /,''))}));
+  [...g.entries()].sort((a,b)=>(items.get(a[0].toLowerCase())||{}).generic-(items.get(b[0].toLowerCase())||{}).generic).forEach(([n,ls2])=>{o+='\n['+n+']\n'+ls2.map(l=>'- '+l).join('\n')+'\n'})});
+ return o}
+function save(){ls.s(K.cache,JSON.stringify(cache))}
+async function check(force){if(isOff()&&!force)return;const now=Date.now(),last=+ls.g(K.last)||0;if(!force&&now-last<THROTTLE)return;ls.s(K.last,String(now));
+ let r;try{const ac=new AbortController();const t=setTimeout(()=>ac.abort(),15000);
+  const res=await fetch(WORKER+'?src='+encodeURIComponent(POSTS),{signal:ac.signal});clearTimeout(t);r=await res.json();}catch(e){r={ok:false,error:String(e&&e.message||e)}}
+ cache=cache||{};cache.checked=now;
+ if(!r||!r.ok||!r.json||!Array.isArray(r.json.data)){cache.error=(r&&r.error)||'bad response';save();header();if(force)render();return}
+ delete cache.error;
+ const posts=r.json.data.filter(p=>p&&p.id!=null).map(p=>({id:+p.id,title:p.title||('Post '+p.id),time:p.createTime,raw:p})).sort((a,b)=>b.id-a.id);
+ if(!posts.length){save();header();return}
+ cache.latest={id:posts[0].id,title:posts[0].title};
+ const seen=ls.g(K.seen);
+ if(seen==null){ls.s(K.seen,String(posts[0].id));cache.unread=[];save();header();toast('Patch-notes watch is on · latest: '+posts[0].title);if(force)render();return}
+ const newer=posts.filter(p=>p.id>+seen).slice(0,MAXP);
+ const known=new Set((cache.unread||[]).map(p=>p.id));
+ cache.unread=newer.map(p=>({id:p.id,title:p.title,time:p.time,text:postText(p.raw)}));
+ save();header();if(cache.unread.some(p=>!known.has(p.id))||force)showBanner();if(force)render();}
+function markRead(){if(cache&&cache.latest)ls.s(K.seen,String(Math.max(cache.latest.id,...(cache.unread||[]).map(p=>p.id))));if(cache)cache.unread=[];save();ban.hidden=true;header();render()}
+function open(){ban.hidden=true;render();dlg.showModal()}
+btn.addEventListener('click',open);
+document.getElementById('pnBanReview').addEventListener('click',open);
+document.getElementById('pnBanClose').addEventListener('click',()=>ban.hidden=true);
+document.getElementById('pnClose').addEventListener('click',()=>dlg.close());
+document.getElementById('pnRead').addEventListener('click',markRead);
+document.getElementById('pnCheck').addEventListener('click',()=>{stat.textContent='Checking…';check(true)});
+document.getElementById('pnCopy').addEventListener('click',async()=>{const t=summary();let ok=false;try{await navigator.clipboard.writeText(t);ok=true}catch(e){}
+ if(!ok){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{ok=document.execCommand('copy')}catch(e){}a.remove()}
+ toast(ok?'Summary copied — paste it to Claude':'Copy failed');});
+onBox.addEventListener('change',()=>{if(onBox.checked){ls.r(K.off);check(true)}else{ls.s(K.off,'1');ban.hidden=true}header()});
+window.__PN__={flat,hits,summary,check,items};
+header();if(!isOff()&&cache&&cache.unread&&cache.unread.length)showBanner();
+setTimeout(()=>check(false),DELAY);
 })();
 </script>
 </body>
